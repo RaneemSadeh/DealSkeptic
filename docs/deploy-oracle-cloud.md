@@ -1,57 +1,45 @@
-# Run DealSkeptic on Oracle Cloud
+# Put DealSkeptic online on Oracle Cloud
 
-> **Status:** these steps are written but have not been run yet. GitHub builds and starts the app container after the tests and the gate pass. The Oracle parts below (server, Vault, Object Storage) are untested.
+> **Status:** not run on a real Oracle server yet. GitHub rehearses the server part (`deploy/setup.sh`) on every push, on an Arm machine with the same version of Ubuntu. The Oracle part (`deploy/oracle.sh`) was tested against a stand-in for Oracle's command line tool.
 
-You get a public HTTPS address on a free Arm server. Only the web page is exposed; the MCP server stays inside the private Docker network.
+You get a public web page with the saved reports, at a free `https://` address. It costs nothing, and there are no keys or passwords on the server.
 
-## 1. Create the server
+**Visitors cannot start a review there.** A free server has no graphics card, so a review would need a paid model. To review a company, run the project on your own computer.
 
-1. Create an **Ampere (Arm)** VM with Ubuntu 24.04, 2 OCPUs and 12 GB of memory. Free servers must be in your home region.
-2. In the subnet's security list, allow inbound TCP **80** and **443** only. Keep SSH (22) limited to your own address.
-3. Point a domain or a free dynamic DNS name at the server's public address.
+## 1. Create an Oracle account
 
-## 2. Install Docker and get the code
+Sign up at [signup.oraclecloud.com](https://signup.oraclecloud.com).
 
-```bash
-curl -fsSL https://get.docker.com | sudo sh
-sudo iptables -I INPUT 6 -p tcp -m multiport --dports 80,443 -j ACCEPT
-git clone https://github.com/RaneemSadeh/DealSkeptic.git && cd DealSkeptic
-```
+- **Home region: choose carefully.** Free servers exist only in your home region, and Oracle says you cannot change it later.
+- **Card.** Oracle uses it to check who you are. It says the card is not charged unless you upgrade the account. A small temporary hold can appear. Do not choose "Upgrade" or "Pay as you go".
 
-## 3. Keys from Vault
+## 2. Paste one line
 
-Store `ANTHROPIC_API_KEY` and `QDRANT_API_KEY` as secrets in OCI Vault, and allow the server to read them through an instance principal. Then write them into `.env`:
+In the Oracle Console, open **Cloud Shell**: the `>_` button at the top right, then **Cloud Shell**. When the prompt appears, paste this and press Enter:
 
 ```bash
-secret() { oci secrets secret-bundle get --auth instance_principal --secret-id "$1" \
-  --query 'data."secret-bundle-content".content' --raw-output | base64 -d; }
-umask 077
-{
-  echo "LLM_PROVIDER=anthropic"
-  echo "ANTHROPIC_API_KEY=$(secret "$ANTHROPIC_SECRET_OCID")"
-  echo "QDRANT_URL=$QDRANT_URL"
-  echo "QDRANT_API_KEY=$(secret "$QDRANT_SECRET_OCID")"
-  echo "SITE_ADDRESS=your-name.example.com"
-  echo "DAILY_BUDGET_USD=3"
-} > .env
+curl -fsSL https://raw.githubusercontent.com/RaneemSadeh/DealSkeptic/live/deploy/oracle.sh | bash
 ```
 
-A free Arm server has no graphics card, so use Claude there rather than a local model.
+It creates one small server, one disk and one network, all from the Always Free list. After 10 to 20 minutes it prints your web address.
 
-## 4. Reports from Object Storage
+| If you see | Do this |
+| --- | --- |
+| Nothing happens, or `Could not resolve host` | At the top of Cloud Shell, set **Network** to **Public network**, and paste the line again |
+| "Oracle has no free server left" | Paste the same line again in a few hours. This is common |
+| "Not answering yet" | Open the address again after a few minutes |
 
-```bash
-oci os object bulk-download --auth instance_principal --bucket-name filings --download-dir data/filings
-docker compose build
-docker compose run --rm mcp dealskeptic ingest
-```
+## What runs there
 
-## 5. Start it
+- **Two containers:** the web page, and [Caddy](https://caddyserver.com), which gets the HTTPS certificate by itself.
+- **Open to the internet:** ports 80 and 443 only. Nobody can log in to the server from outside.
+- **Updates:** every 30 minutes the server looks at the `live` branch. GitHub moves that branch only after the tests, the quality gate and the rehearsal pass.
+- **Size:** 1 processor and 3 GB of memory. Oracle may take back a free server that uses less than 20% of its processor, network **and** memory for 7 days, so a small server that is really used is safer than a large empty one.
 
-```bash
-docker compose --profile https up -d
-```
+## Remove everything
 
-Open the address on your phone. To check cost and time, read `runs/ledger.jsonl`: every review adds one line with its time, cost, tool calls and skeptic decisions.
+In the Console, open **Compute → Instances → dealskeptic → Terminate** and tick **Permanently delete the attached boot volume**. Then open **Networking → Virtual cloud networks → dealskeptic → Delete**.
 
-**Keep it alive.** Oracle can reclaim a server that stays idle for 7 days. Qdrant Cloud suspends a free cluster after 1 unused week and deletes it after 4. `dealskeptic ingest` rebuilds the database from the reports.
+## Later: live reviews
+
+A server that also reviews companies needs a paid model key, the search database and the MCP server. `compose.yaml` in the main folder starts all of them. The key belongs in OCI Vault, not in a file. That setup is not written or tested yet.

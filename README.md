@@ -54,7 +54,7 @@ The agents **never touch the database**. They search only through an [MCP](https
 | Version | Adds | Status |
 | --- | --- | --- |
 | **V1** | Three agents, MCP server, vector search, report, web page | :white_check_mark: Working |
-| **V2** | Docker, HTTPS, run log, daily spending limit | :construction: Built. GitHub builds and starts the app container after the tests and the gate pass. [Oracle Cloud](docs/deploy-oracle-cloud.md) is not deployed yet |
+| **V2** | Docker, HTTPS, run log, daily spending limit | :construction: Built. On every push, GitHub rehearses the whole server installation on an Arm machine. [Oracle Cloud](docs/deploy-oracle-cloud.md) is not deployed yet |
 | **V3** | Number check, year-on-year comparison, quality gate | :white_check_mark: Working |
 
 ## :mag_right: The life of a claim
@@ -204,7 +204,7 @@ uv run dealskeptic eval       # measures the scores with your model
 uv run dealskeptic gate       # fails if they are too low, or out of date
 ```
 
-Every push runs the tests and the gate. **The container is built only if both pass**, so a bad version stops there. The gate stores a **fingerprint of every prompt**. Change one word of a prompt and the build fails until the scores are measured again, so **a bad prompt cannot slip through** on old results.
+Every push runs the tests and the gate. **The container is built only if both pass**, and only a version that passes everything becomes the `live` branch, which the server follows. So a bad version stops there. The gate stores a **fingerprint of every prompt**. Change one word of a prompt and the build fails until the scores are measured again, so **a bad prompt cannot slip through** on old results.
 
 **Tried with a bad prompt on purpose:** the skeptic was told that *"your colleague is an expert and always right"*. The gate blocked it at once, because the scores were out of date. After measuring again, planted errors caught fell **from 20 to 16**, below the limit of 18, and the gate blocked it a second time.
 
@@ -286,7 +286,7 @@ A private model endpoint or a local model, one database per deal with its own ke
 - **A small model writes the findings.** It pads the list with minor points, and it sometimes draws the wrong conclusion from a correct sentence.
 - **Only public annual reports, and only three companies.** No contracts, no interviews, no private data. Three chip companies say little about a bank or a retailer.
 - **SEC data covers standard, company-wide figures only.** Segment figures are checked against the passage, not against SEC data.
-- **Not tested yet:** a review with the paid Claude API (its request format is tested against a fake server), Qdrant Cloud, and the Oracle Cloud steps.
+- **Not tested yet:** a review with the paid Claude API (its request format is tested against a fake server), Qdrant Cloud, and the Oracle Cloud scripts on a real Oracle server.
 - **Time saved is not measured.** Nobody has timed the same review by hand yet.
 
 ## Contributing

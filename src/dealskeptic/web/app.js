@@ -30,6 +30,7 @@ const RISE_IS_BAD = new Set(["inventory", "long_term_debt"]);
 const VERDICTS = { confirmed: "Skeptic: confirmed", unproven: "Skeptic: unproven", rejected: "Skeptic: rejected" };
 
 let companies = [];
+let canReview = true;
 let selected = null;
 let timer = null;
 
@@ -57,7 +58,7 @@ function drawEmpty(company, message) {
     h("h1", {}, `${company.name} has not been reviewed yet`),
     h("p", { class: "lead" }, `Two specialists read the fiscal ${company.fiscal_year} report, code checks every figure, and a skeptic tries to prove each finding wrong.`),
     message && h("p", { class: "error" }, message),
-    h("button", { class: "button primary", type: "button", onclick: () => start(company) }, "Review this company"));
+    canReview && h("button", { class: "button primary", type: "button", onclick: () => start(company) }, "Review this company"));
 }
 
 async function start(company) {
@@ -153,8 +154,10 @@ function drawReport(r, company) {
     h("h1", {}, `${plural(r.findings.length, "red flag")} in ${owner(r.company_name)} fiscal ${r.fiscal_year} report`),
     h("p", { class: "lead" }, `The team rejected ${plural(r.rejected.length, "other claim")} of its own. Model: ${r.model}. Report made ${new Date(r.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.`),
     h("div", { class: "row" },
-      h("button", { class: "button primary", type: "button", onclick: () => start(company) }, "Review again"),
-      h("a", { class: "button", href: `/api/reports/${r.run_id}/markdown`, download: `${r.run_id}.md` }, "Download as text")),
+      canReview && h("button", { class: "button primary", type: "button", onclick: () => start(company) }, "Review again"),
+      h("a", { class: "button", href: `/api/reports/${r.run_id}/markdown`, download: `${r.run_id}.md` }, "Download as text"),
+      !canReview && h("a", { class: "button", href: "https://github.com/RaneemSadeh/DealSkeptic", target: "_blank", rel: "noopener" }, "Code and test results on GitHub")),
+    !canReview && h("p", { class: "lead" }, "This public copy shows saved reports. To review a company yourself, run the project on your own computer."),
     h("h2", {}, "Official figures, from SEC data"),
     h("div", { class: "figures" }, h("table", {},
       h("thead", {}, h("tr", {}, h("th", {}, "Figure"), h("th", {}, `Fiscal ${r.fiscal_year}`), h("th", {}, `Fiscal ${r.previous_year}`), h("th", {}, "Change"))),
@@ -167,7 +170,9 @@ function drawReport(r, company) {
 }
 
 try {
-  companies = await api("/api/companies");
+  const [health, list] = await Promise.all([api("/healthz"), api("/api/companies")]);
+  canReview = health.reviews;
+  companies = list;
   const wanted = location.hash.slice(1);
   const first = companies.find((c) => c.ticker === wanted) || companies.find((c) => c.latest_report) || companies[0];
   await choose(first.ticker);

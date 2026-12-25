@@ -39,6 +39,8 @@ class Settings(BaseSettings):
     # Web app
     api_host: str = "127.0.0.1"
     api_port: int = 8000
+    # Set to false on a public server: visitors read the saved reports but cannot start a review.
+    reviews_enabled: bool = True
 
     # Stop starting new reviews once this much has been spent today (Claude only).
     daily_budget_usd: float = 5.0

@@ -81,3 +81,12 @@ def test_the_example_reports_are_the_ones_that_were_scored(client):
     runs = client.get("/api/scores").json()["runs"]
     shown = {c["ticker"]: c["latest_report"] for c in client.get("/api/companies").json()}
     assert {ticker: run["run_id"] for ticker, run in runs.items()} == shown
+
+
+def test_a_public_copy_shows_reports_but_starts_no_reviews(client, monkeypatch):
+    assert client.get("/healthz").json()["reviews"] is True
+    monkeypatch.setattr(api.get_settings(), "reviews_enabled", False)
+    assert client.get("/healthz").json()["reviews"] is False
+    assert client.post("/api/reviews", json={"company": "SWKS"}).status_code == 403
+    assert not api.jobs
+    assert all(c["latest_report"] for c in client.get("/api/companies").json())

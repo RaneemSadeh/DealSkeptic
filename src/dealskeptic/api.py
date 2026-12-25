@@ -61,7 +61,8 @@ def _report(run_id: str):
 
 @app.get("/healthz")
 def health() -> dict:
-    return {"status": "ok", "model": get_settings().model_name}
+    settings = get_settings()
+    return {"status": "ok", "model": settings.model_name, "reviews": settings.reviews_enabled}
 
 
 @app.get("/api/companies")
@@ -83,6 +84,8 @@ def companies() -> list[dict]:
 
 @app.post("/api/reviews", status_code=202)
 async def start_review(request: ReviewRequest) -> Job:
+    if not get_settings().reviews_enabled:
+        raise HTTPException(403, "This public copy only shows saved reports.")
     ticker = request.company.upper()
     if ticker not in load_companies():
         raise HTTPException(404, "Unknown company")

@@ -18,7 +18,10 @@ jobs:
           enable-cache: true
       - run: uv sync --frozen
       - name: Code style
-        run: uv run ruff check . && uv run ruff format --check .
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+          shellcheck deploy/*.sh
       - name: Tests
         run: uv run pytest -q
       - name: Scores must be current and within the limits
@@ -36,3 +39,54 @@ jobs:
           for i in $(seq 1 30); do curl -fs localhost:8000/healthz && break || sleep 1; done
           curl -fs localhost:8000/api/companies | grep -q SWKS
           docker logs app
+
+  server:
+    needs: tests
+    # The same processor type and system as the free server on Oracle Cloud.
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install it the way the real server does
+        run: |
+          sudo git config --system --add safe.directory '*'
+          git clone -q --bare . /tmp/repo.git
+          git -C /tmp/repo.git branch -f live HEAD
+          sudo REPO=file:///tmp/repo.git SITE_ADDRESS=localhost bash deploy/setup.sh
+      - name: The public page works over HTTPS, and nobody can start a review
+        run: |
+          curl -fsk https://localhost/ | grep -q DealSkeptic
+          test "$(curl -sk https://localhost/api/companies | grep -o '"latest_report":"[A-Z]*-' | wc -l)" = 3
+          code=$(curl -sk -o /dev/null -w '%{http_code}' https://localhost/api/reviews \
+            -H 'Content-Type: application/json' -d '{"company": "SWKS"}')
+          test "$code" = 403
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://localhost/)" = 308
+      - name: The server updates itself, but only when there is something new
+        run: |
+          systemctl is-active dealskeptic-update.timer
+          before=$(sudo git -C /opt/dealskeptic rev-parse HEAD)
+          sudo systemctl start dealskeptic-update.service
+          test "$(sudo git -C /opt/dealskeptic rev-parse HEAD)" = "$before"
+          git -c user.name=test -c user.email=test@example.com commit -q --allow-empty -m "Newer"
+          git push -q -f /tmp/repo.git HEAD:live
+          sudo systemctl start dealskeptic-update.service
+          test "$(sudo git -C /opt/dealskeptic rev-parse HEAD)" = "$(git rev-parse HEAD)"
+          curl -fsk https://localhost/healthz
+      - name: What went wrong
+        if: failure()
+        run: |
+          sudo journalctl -u dealskeptic-update.service --no-pager | tail -50
+          sudo docker ps -a
+          sudo docker compose -p dealskeptic-public logs --tail 50
+
+  live:
+    needs: [container, server]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # to move the "live" branch, which the server follows
+    concurrency: live
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git push origin "$GITHUB_SHA:refs/heads/live"
