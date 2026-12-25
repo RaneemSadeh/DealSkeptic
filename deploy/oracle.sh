@@ -6,6 +6,7 @@
 #
 # It only uses Always Free resources: one small server, one 50 GB disk and one network. Only the
 # web ports (80 and 443) are open. Running it again changes nothing that already exists.
+# shellcheck disable=SC2016 # the backticks belong to the query language of the "oci" command
 set -euo pipefail
 
 NAME="dealskeptic"
