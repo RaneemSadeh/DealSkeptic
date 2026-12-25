@@ -6,7 +6,7 @@ import re
 import uuid
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
@@ -20,6 +20,14 @@ WEB = Path(__file__).parent / "web"
 RUN_ID = re.compile(r"^[A-Z]{1,6}-\d{8}-\d{6}$")
 
 app = FastAPI(title="DealSkeptic", version="1.0.0")
+
+
+@app.middleware("http")
+async def always_fresh(request: Request, call_next):
+    """Browsers may keep the files, but must ask first whether there is a newer version."""
+    response = await call_next(request)
+    response.headers.setdefault("Cache-Control", "no-cache")
+    return response
 
 
 class Job(BaseModel):

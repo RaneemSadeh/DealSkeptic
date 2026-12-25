@@ -153,11 +153,11 @@ function drawReport(r, company) {
   show(
     h("h1", {}, `${plural(r.findings.length, "red flag")} in ${owner(r.company_name)} fiscal ${r.fiscal_year} report`),
     h("p", { class: "lead" }, `The team rejected ${plural(r.rejected.length, "other claim")} of its own. Model: ${r.model}. Report made ${new Date(r.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.`),
+    !canReview && h("p", { class: "lead" }, "DealSkeptic is a team of AI agents that finds red flags in annual reports and then tries to prove its own findings wrong. This public copy shows saved reports."),
     h("div", { class: "row" },
       canReview && h("button", { class: "button primary", type: "button", onclick: () => start(company) }, "Review again"),
       h("a", { class: "button", href: `/api/reports/${r.run_id}/markdown`, download: `${r.run_id}.md` }, "Download as text"),
       !canReview && h("a", { class: "button", href: "https://github.com/RaneemSadeh/DealSkeptic", target: "_blank", rel: "noopener" }, "Code and test results on GitHub")),
-    !canReview && h("p", { class: "lead" }, "This public copy shows saved reports. To review a company yourself, run the project on your own computer."),
     h("h2", {}, "Official figures, from SEC data"),
     h("div", { class: "figures" }, h("table", {},
       h("thead", {}, h("tr", {}, h("th", {}, "Figure"), h("th", {}, `Fiscal ${r.fiscal_year}`), h("th", {}, `Fiscal ${r.previous_year}`), h("th", {}, "Change"))),

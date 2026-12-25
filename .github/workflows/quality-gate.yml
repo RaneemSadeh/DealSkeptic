@@ -12,7 +12,7 @@ jobs:
   tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v6
         with:
           enable-cache: true
@@ -31,7 +31,7 @@ jobs:
     needs: tests  # no container is built when a test or the gate fails
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: docker build -t dealskeptic .
       - name: The container starts and shows a report
         run: |
@@ -45,13 +45,15 @@ jobs:
     # The same processor type and system as the free server on Oracle Cloud.
     runs-on: ubuntu-24.04-arm
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install it the way the real server does
         run: |
           sudo git config --system --add safe.directory '*'
           git clone -q --bare . /tmp/repo.git
           git -C /tmp/repo.git branch -f live HEAD
-          sudo REPO=file:///tmp/repo.git SITE_ADDRESS=localhost bash deploy/setup.sh
+          set -o pipefail
+          sudo REPO=file:///tmp/repo.git SITE_ADDRESS=localhost bash deploy/setup.sh 2>&1 \
+            | tee /tmp/setup.log
       - name: The public page works over HTTPS, and nobody can start a review
         run: |
           curl -fsk https://localhost/ | grep -q DealSkeptic
@@ -74,9 +76,14 @@ jobs:
       - name: What went wrong
         if: failure()
         run: |
-          sudo journalctl -u dealskeptic-update.service --no-pager | tail -50
-          sudo docker ps -a
-          sudo docker compose -p dealskeptic-public logs --tail 50
+          sudo journalctl -u dealskeptic-update.service --no-pager | tail -20 > /tmp/update.log
+          sudo docker ps -a --format '{{.Names}} {{.Status}}' > /tmp/ps.log
+          sudo docker compose -p dealskeptic-public logs --no-color --tail 25 > /tmp/app.log 2>&1
+          for log in setup update ps app; do
+            echo "== $log"; cat "/tmp/$log.log"
+            # Also as a note on the run, which can be read without signing in to GitHub.
+            echo "::error title=$log::$(tail -c 1500 "/tmp/$log.log" | tr -d '\r' | sed ':a;N;$!ba;s/\n/%0A/g')"
+          done
 
   live:
     needs: [container, server]
@@ -86,7 +93,7 @@ jobs:
       contents: write # to move the "live" branch, which the server follows
     concurrency: live
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
       - run: git push origin "$GITHUB_SHA:refs/heads/live"

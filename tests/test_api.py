@@ -14,6 +14,13 @@ def client(monkeypatch, tmp_path):
     return TestClient(api.app)
 
 
+def test_browsers_ask_for_a_newer_version(client):
+    first = client.get("/static/app.js")
+    assert first.headers["cache-control"] == "no-cache"
+    again = client.get("/static/app.js", headers={"If-None-Match": first.headers["etag"]})
+    assert again.status_code == 304
+
+
 def test_page_and_companies(client):
     assert "DealSkeptic" in client.get("/").text
     assert [c["ticker"] for c in client.get("/api/companies").json()] == ["CRUS", "SWKS", "QRVO"]
