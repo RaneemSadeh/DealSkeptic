@@ -19,6 +19,10 @@ if [ "$(id -u)" -ne 0 ]; then
   exit 1
 fi
 
+# Only one run at a time: the timer may start while the first installation is still busy.
+exec 9>/run/dealskeptic.lock
+flock -n 9 || { echo "Another run is busy." && exit 0; }
+
 if ! command -v docker >/dev/null; then
   # Oracle's Ubuntu images only let SSH in. Open the web ports in the server's own firewall.
   if command -v netfilter-persistent >/dev/null; then
@@ -63,11 +67,7 @@ fi
 SITE_ADDRESS="$(cat "$SETTINGS/site")"
 export SITE_ADDRESS
 
-docker compose -f "$DIR/deploy/compose.public.yaml" up -d --build --force-recreate \
-  --wait --wait-timeout 300
-docker image prune -f >/dev/null
-git -C "$DIR" rev-parse HEAD >"$SETTINGS/version"
-
+# The timer comes first: if the start below fails, the server tries again by itself.
 cat >/etc/systemd/system/dealskeptic-update.service <<UNIT
 [Unit]
 Description=Update DealSkeptic when a new version is live
@@ -90,5 +90,10 @@ WantedBy=timers.target
 UNIT
 systemctl daemon-reload
 systemctl enable -q --now dealskeptic-update.timer
+
+docker compose -f "$DIR/deploy/compose.public.yaml" up -d --build --force-recreate \
+  --wait --wait-timeout 300
+docker image prune -f >/dev/null
+git -C "$DIR" rev-parse HEAD >"$SETTINGS/version"
 
 echo "DealSkeptic is running at https://$SITE_ADDRESS"

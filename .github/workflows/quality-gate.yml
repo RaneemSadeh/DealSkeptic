@@ -46,12 +46,10 @@ jobs:
     runs-on: ubuntu-24.04-arm
     steps:
       - uses: actions/checkout@v5
-      - name: Free the web ports, which GitHub's machine may use itself
+      - name: Who uses the web ports on GitHub's machine?
         run: |
-          echo "::notice title=ports::$(sudo ss -ltnpH '( sport = :80 or sport = :443 )' | tr -s ' ' | paste -sd'|')"
-          sudo fuser -k 80/tcp 443/tcp || true
-          sleep 2
-          ! sudo ss -ltnH '( sport = :80 or sport = :443 )' | grep .
+          held="$(sudo ss -ltnpH '( sport = :80 or sport = :443 )' | tr -s ' ' | paste -sd'|')"
+          echo "::notice title=ports before::${held:-nobody}"
       - name: Install it the way the real server does
         run: |
           sudo git config --system --add safe.directory '*'
@@ -85,7 +83,8 @@ jobs:
           sudo journalctl -u dealskeptic-update.service --no-pager | tail -20 > /tmp/update.log
           sudo docker ps -a --format '{{.Names}} {{.Status}}' > /tmp/ps.log
           sudo docker compose -p dealskeptic-public logs --no-color --tail 25 > /tmp/app.log 2>&1
-          for log in setup update ps app; do
+          sudo ss -ltnp '( sport = :80 or sport = :443 )' > /tmp/ports.log
+          for log in setup update ps app ports; do
             echo "== $log"; cat "/tmp/$log.log"
             # Also as a note on the run, which can be read without signing in to GitHub.
             echo "::error title=$log::$(tail -c 1500 "/tmp/$log.log" | tr -d '\r' | sed ':a;N;$!ba;s/\n/%0A/g')"
