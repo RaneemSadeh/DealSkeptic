@@ -46,6 +46,12 @@ jobs:
     runs-on: ubuntu-24.04-arm
     steps:
       - uses: actions/checkout@v5
+      - name: Free the web ports, which GitHub's machine may use itself
+        run: |
+          echo "::notice title=ports::$(sudo ss -ltnpH '( sport = :80 or sport = :443 )' | tr -s ' ' | paste -sd'|')"
+          sudo fuser -k 80/tcp 443/tcp || true
+          sleep 2
+          ! sudo ss -ltnH '( sport = :80 or sport = :443 )' | grep .
       - name: Install it the way the real server does
         run: |
           sudo git config --system --add safe.directory '*'
