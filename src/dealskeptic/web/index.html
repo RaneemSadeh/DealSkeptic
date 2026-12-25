@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSkeptic</title>
+<meta name="description" content="Ranked red flags from annual reports, each one challenged by a skeptic agent.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/static/icon.svg" alt="" width="30" height="30"> DealSkeptic</a>
+  <nav id="companies" class="tabs" aria-label="Companies"></nav>
+</header>
+<main id="main" aria-live="polite"></main>
+<dialog id="passage" aria-labelledby="passage-title">
+  <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
+  <p id="passage-where" class="where"></p>
+  <h2 id="passage-title"></h2>
+  <div id="passage-text"></div>
+  <a id="passage-link" class="button" target="_blank" rel="noopener">Open in the SEC filing</a>
+</dialog>
+<footer>
+  <p>DealSkeptic reads public annual reports only. It finds and checks risks; a person makes every judgement. It is not investment advice.</p>
+</footer>
+<script src="/static/app.js" type="module"></script>
+</body>
+</html>

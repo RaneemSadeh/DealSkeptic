@@ -1,0 +1,293 @@
+{
+  "about": "20 correct findings. A good skeptic does not reject them.",
+  "findings": [
+    {
+      "id": "T01",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "title": "Heavy dependence on one customer",
+      "statement": "Apple represented approximately 91 percent of total net sales in fiscal 2026, up from 87 percent in fiscal 2024.",
+      "evidence_quotes": [
+        "represented approximately 91 percent, 89 percent"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T02",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "suppliers",
+      "title": "Committed wafer purchases",
+      "statement": "The company estimates it still has to buy approximately $180 million of wafers from GlobalFoundries under the Capacity Reservation Agreement.",
+      "evidence_quotes": [
+        "remaining purchase obligation to be approximately $180 million"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T03",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "title": "Large purchase commitments due soon",
+      "statement": "Unconditional purchase commitments were $354.2 million at March 28, 2026, of which $322.2 million fall in fiscal 2027.",
+      "evidence_quotes": [
+        "354,230"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T04",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "title": "Profit helped by a lower tax rate",
+      "statement": "The effective tax rate fell to 16.6 percent in fiscal 2026 from 25.5 percent in fiscal 2025.",
+      "evidence_quotes": [
+        "yielding an effective tax rate of 16.6 percent",
+        "yielding an effective tax rate of 25.5 percent"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T05",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "title": "Ten customers bring in almost all sales",
+      "statement": "The ten largest end customers represented approximately 96 percent of net sales in fiscal 2026.",
+      "evidence_quotes": [
+        "represented approximately 91 percent, 89 percent"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T06",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "strategic",
+      "title": "Almost all sales are international",
+      "statement": "International sales represented 99 percent of net sales in fiscal 2026.",
+      "evidence_quotes": [
+        "representing 99 percent of net sales"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T07",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "title": "Operating cash flow fell sharply",
+      "statement": "Net cash provided by operating activities fell to $549.9 million in fiscal 2026 from $1,300.8 million in fiscal 2025.",
+      "evidence_quotes": [
+        "Net cash provided by operating activities | 549.9"
+      ],
+      "figures": [
+        {
+          "metric": "operating_cash_flow",
+          "value": 549.9,
+          "unit": "millions",
+          "fiscal_year": 2026
+        },
+        {
+          "metric": "operating_cash_flow",
+          "value": 1300.8,
+          "unit": "millions",
+          "fiscal_year": 2025
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "working_capital",
+      "title": "Inventory is building up",
+      "statement": "Inventory rose to $1,070.0 million in fiscal 2026 from $754.7 million in fiscal 2025.",
+      "evidence_quotes": [
+        "Finished goods | 317.7 | 169.3"
+      ],
+      "figures": [
+        {
+          "metric": "inventory",
+          "value": 1070.0,
+          "unit": "millions",
+          "fiscal_year": 2026
+        },
+        {
+          "metric": "inventory",
+          "value": 754.7,
+          "unit": "millions",
+          "fiscal_year": 2025
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "title": "Losing share at a major customer",
+      "statement": "Net revenue fell 3.1% in fiscal 2026, driven primarily by a decrease in market share at a significant customer.",
+      "evidence_quotes": [
+        "decrease in market share at a significant customer"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T10",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "legal",
+      "title": "Securities class action continues",
+      "statement": "On May 6, 2026 the court denied the motion to dismiss a securities class action against the company and certain former officers.",
+      "evidence_quotes": [
+        "the Court denied the Company’s motion to dismiss"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T11",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "title": "Large restructuring and impairment charges",
+      "statement": "Restructuring, impairment, and other charges were $124.2 million in fiscal 2026, up from $24.2 million in fiscal 2025.",
+      "evidence_quotes": [
+        "$124.2 | 413.2%"
+      ],
+      "figures": [
+        {
+          "metric": "restructuring",
+          "value": 124.2,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "title": "Dependence on Apple",
+      "statement": "Apple accounted for 61% of net revenue in fiscal 2026.",
+      "evidence_quotes": [
+        "in the aggregate accounted for 61%, 67%, and 69%"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T13",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "title": "New debt for the Qorvo deal",
+      "statement": "The company issued $2,000.0 million of senior notes in August 2026 to help fund the cash portion of the Qorvo mergers.",
+      "evidence_quotes": [
+        "aggregate of $2,000.0 million in senior notes"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T14",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "title": "Dividends stopped",
+      "statement": "In July 2026 the board decided not to declare quarterly cash dividends going forward.",
+      "evidence_quotes": [
+        "decided not to declare quarterly cash dividends"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T15",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "title": "Dependence on Apple",
+      "statement": "Apple accounted for approximately 50% of total revenue in fiscal 2026, up from 47% in fiscal 2025.",
+      "evidence_quotes": [
+        "approximately 50%, 47% and 46% of total revenue"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T16",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "title": "Goodwill impairment in CSG",
+      "statement": "Qorvo recorded a goodwill impairment of $36.5 million in the CSG segment in fiscal 2026 after revising its forecasts.",
+      "evidence_quotes": [
+        "impairments of goodwill and intangible assets (developed technology) of approximately $36.5 million"
+      ],
+      "figures": [
+        {
+          "metric": "goodwill_impairment",
+          "value": 36.5,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "title": "Most cash is held outside the US",
+      "statement": "Of $1,219.0 million in cash at March 28, 2026, $1,008.8 million was held by foreign subsidiaries.",
+      "evidence_quotes": [
+        "includes $1,008.8 million held by our foreign subsidiaries"
+      ],
+      "figures": [
+        {
+          "metric": "cash",
+          "value": 1219.0,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "title": "A segment that loses money",
+      "statement": "The Connectivity and Sensors Group made an operating loss of $42.3 million in fiscal 2026, and its revenue fell 10.8%.",
+      "evidence_quotes": [
+        "Operating loss | (42,253)"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T19",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "strategic",
+      "title": "Merger needs regulatory approval",
+      "statement": "The FTC issued a Second Request on the proposed Skyworks merger, which extends the waiting period.",
+      "evidence_quotes": [
+        "The Second Request was issued under notification requirements"
+      ],
+      "figures": []
+    },
+    {
+      "id": "T20",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "title": "More restructuring costs to come",
+      "statement": "The company expects further charges of approximately $10.0 million to $20.0 million from its 2026 Restructuring Initiatives.",
+      "evidence_quotes": [
+        "additional charges associated with the 2026 Restructuring Initiatives"
+      ],
+      "figures": []
+    }
+  ]
+}

@@ -1,0 +1,1856 @@
+{
+ "run_id": "QRVO-20261225-142233",
+ "created_at": "2026-12-25T14:22:33+00:00",
+ "company": "QRVO",
+ "company_name": "Qorvo",
+ "fiscal_year": 2026,
+ "previous_year": 2025,
+ "model": "qwen3:4b",
+ "fingerprint": "c5ea58a5d58014b5",
+ "findings": [
+  {
+   "id": "QRVO-2026-cash_flow-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "cash_flow",
+   "title": "No dividends and large stock buyback",
+   "statement": "Qorvo has not paid any dividends and repurchased $532.6 million of common stock in fiscal 2026.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0136",
+     "section": "Item 5. Market for registrant's common equity, related stockholder matters and issuer purchases of equity securities",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 39,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20following%20graph%20and%20table%20compare%20the%20cumulative",
+     "text": "Our common stock is traded on the Nasdaq Global Select Market under the symbol \"QRVO.\" As of May 1, 2026, there were 583 holders of record of our common stock, which does not include beneficial owners of stock held in street name (i.e., through a brokerage firm, bank, broker-dealer, trust or other similar organization).\nWe have never declared or paid any dividends on our common stock. We currently intend to retain any future earnings to invest in the growth and operation of our business and do not intend to pay any dividends for the foreseeable future. Any future determination related to our dividend policy will be made at the discretion of our Board of Directors.\nThe following graph and table compare the cumulative total shareholder return of our common stock, the S&P 500 Index and the S&P 500 Semiconductors Index for the five years ended March 28, 2026. The graph and table assume an initial investment of $100 was made on April 3, 2021 in each of our common stock and the indexes, reflecting compounded daily returns as well as reinvestment of all dividends. The indexes are reweighted daily using the market capitalization on the previous trading day. The comparisons in the graph and table are based on historical data and are not indicative of, or intended to forecast, the possible future performance of our common stock."
+    },
+    {
+     "id": "QRVO-2026-0172",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Cash Flows from Financing Activities",
+     "fiscal_year": 2026,
+     "page": 48,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Net%20cash%20used%20in%20financing%20activities%20in%20fiscal",
+     "text": "Net cash used in financing activities in fiscal 2026 was $566.5 million, compared to net cash used in financing activities of $684.4 million in fiscal 2025. During fiscal 2026, we repurchased stock for $532.6 million and we repurchased inventory in connection with a supply agreement for $11.7 million. During fiscal 2025, we repurchased stock for $356.3 million, we received proceeds of $130.2 million for inventory (subject to repurchase) in connection with a supply agreement (refer to Note 5 of the Notes to Consolidated Financial Statements for additional information), and we repaid $439.1 million of the principal amount of our 2024 Notes, which matured in December 2024."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "stock_compensation",
+     "value": 532552.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Is the stock buyback sustainable without future earnings?",
+   "checks": [
+    {
+     "claim": "stock compensation 532552 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($136.1 million). Probably a part of it",
+     "sec_value": 136070000.0,
+     "sec_tag": "ShareBasedCompensation"
+    },
+    {
+     "claim": "$532.6 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state that Qorvo has never paid dividends and repurchased $532.552 million (rounded to $532.6 million) of common stock in fiscal 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report dividend payments",
+     "Qorvo 2026 share repurchases total amount"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0200",
+      "section": "Item 8. Financial statements",
+      "heading": "(In thousands)",
+      "fiscal_year": 2026,
+      "page": 59,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Cash%20flows%20from%20operating%20activities%3A",
+      "text": "Fiscal Year\n2026 | 2025 | 2024\nCash flows from operating activities:\nNet income (loss) | $338,989 | $55,615 | $( 70,322 )\nAdjustments to reconcile net income (loss) to net cash provided by operating activities:\nDepreciation | 151,338 | 163,222 | 193,035\nIntangible assets amortization | 111,051 | 133,614 | 127,898\nDeferred income taxes | ( 39,384 ) | ( 84,737 ) | 19,405\nGoodwill and intangible asset impairment | 82,369 | 192,569 | 221,414\nStock-based compensation expense | 136,070 | 136,346 | 120,834\nOther, net | ( 13,421 ) | 31,966 | 78,521\nChanges in operating assets and liabilities:\nAccounts receivable, net | 3,154 | 26,807 | ( 105,776 )\nInventories | 86,616 | 18,188 | 92,909\nPrepaid expenses and other assets | ( 18,510 ) | ( 24,348 ) | ( 23,174 )\nAccounts payable | ( 4,886 ) | 7,178 | 89,139\nAccrued liabilities | ( 45,325 ) | ( 45,777 ) | 130,979\nIncome taxes payable and receivable | 942 | ( 4,103 ) | 8,681\nOther liabilities | 19,628 | 15,662 | ( 50,354 )\nNet cash provided by operating activities | 808,631 | 622,202 | 833,189\nCash flows from investing activities:\nPurchases of property and equipment | ( 129,070 ) | ( 137,600 ) | ( 127,230 )\nProceeds from sales of property and equipment | 51,711 | 7,059 | 49,548\nPurchases of businesses, net of cash acquired | — | ( 791 ) | ( 82,974 )\nProceeds from sales of businesses | 21,472 | 173,117 | 20,000\nOther investing activities | 12,287 | ( 5,230 ) | 4,186\nNet cash (used in) provided by investing activities | ( 43,600 ) | 36,555 | ( 136,470 )\nCash flows from financing activities:\nPayment and repurchase of debt | — | ( 439,124 ) | ( 58,309 )\nNet (payments) proceeds from purchase and sale of inventories subject to repurchase | ( 11,711 ) | 130,204 | —\nRepurchase of common stock, including transaction costs | ( 532,552 ) | ( 356,336 ) | ( 400,054 )\nProceeds from the issuance of common stock | 35,492 | 35,741 | 36,918\nTax withholding paid on behalf of employees for restricted stock units | ( 32,018 ) | ( 31,250 ) | ( 27,111 )\nOther financing activities | ( 25,737 ) | ( 23,597 ) | ( 11,018 )\nNet cash used in financing activities | ( 566,526 ) | ( 684,362 ) | ( 459,574 )\nEffect of exchange rate changes on cash, cash equivalents and restricted cash | ( 666 ) | ( 2,477 ) | 3,170\nNet increase (decrease) in cash, cash equivalents and restricted cash | 197,839 | ( 28,082 ) | 240,315\nCash, cash equivalents and restricted cash at the beginning of the period | 1,021,176 | 1,049,258 | 808,943\nCash, cash equivalents and restricted cash at the end of the period | $1,219,015 | $1,021,176 | $1,049,258\nReconciliation of cash, cash equivalents and restricted cash:\nCash and cash equivalents | $1,219,015 | $1,021,176 | $1,029,258\nRestricted cash included in \"Other current assets\" | — | — | 20,000\nTotal cash, cash equivalents and restricted cash | $1,219,015 | $1,021,176 | $1,049,258\nSupplemental disclosure of cash flow information:\nCash paid during the year for interest, net of amounts capitalized | $73,169 | $76,336 | $55,270\nCapital expenditures included in liabilities | $24,740 | $65,221 | $70,127"
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-customers-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "customers",
+   "title": "Customer concentration risk",
+   "statement": "Qorvo's two largest end customers accounted for 59% of total revenue in fiscal 2026, up from 57% in fiscal 2025.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0065",
+     "section": "Item 1A. Risk factors",
+     "heading": "Our operating results fluctuate on a quarterly and annual basis.",
+     "fiscal_year": 2026,
+     "page": 20,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=A%20substantial%20portion%20of%20our%20revenue%20comes%20from",
+     "text": "A substantial portion of our revenue comes from several large customers. Our future operating results will be affected by both the success of our largest customers and our success in diversifying our products and customer base. Collectively, our two largest end customers accounted for an aggregate of approximately 59%, 57% and 58% of our revenue for fiscal years 2026, 2025 and 2024, respectively. If demand for their products increases, they may increase the purchases of our products and our results may be favorably impacted, while if demand for their products decreases, they may reduce their purchases or stop purchasing our products and our operating results will suffer. Even if we achieve a design win, our customers can delay or cancel the release of a new device for any reason. Most of our customers can cease incorporating our products into their devices with little notice to us and with little or no penalty. The loss of a large customer or loss of share at a large customer, failure to add new customers to replace lost revenue, a shift in consumer demand to refurbished or secondhand devices, or a decline in consumers' rates of replacement of smartphones or other devices, could have a material adverse effect on our business, financial condition and results of operations."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "revenue",
+     "value": 59.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "revenue",
+     "value": 57.0,
+     "unit": "percent",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Is the concentration risk due to a single customer or a few customers?",
+   "checks": [
+    {
+     "claim": "59%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "57%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 20, page 43, and page 68 all state that Qorvo's two largest end customers (Apple and Samsung) accounted for 59% in fiscal 2026 and 57% in fiscal 2025.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 revenue breakdown by top two customers percentage",
+     "Qorvo 2025-2026 customer concentration risk mitigation"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "High concentration risk"
+   },
+   "attempt": 2,
+   "first_version": "Qorvo's largest end customer, Apple, accounted for 50% of total revenue in fiscal 2026, down from 47% in fiscal 2025.",
+   "first_rejection": "50% of total revenue in fiscal 2026, down from 47%. Wrong direction: this is a rise."
+  },
+  {
+   "id": "QRVO-2026-debt-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "debt",
+   "title": "Foreign cash repatriation risk",
+   "statement": "As of March 28, 2026, Qorvo has $1,008.8 million in cash held by foreign subsidiaries, of which $808.7 million is held by Qorvo International Pte. Ltd. in Singapore, and the company may need to pay taxes to repatriate these earnings if required.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0164",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "LIQUIDITY AND CAPITAL RESOURCES",
+     "fiscal_year": 2026,
+     "page": 47,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=We%20may%2C%20from%20time%20to%20time%2C%20seek%20to",
+     "text": "Cash generated by operations is our primary source of liquidity. As of March 28, 2026, we had working capital of approximately $1,593.6 million, including $1,219.0 million in cash and cash equivalents, compared to working capital of approximately $1,384.1 million, including $1,021.2 million in cash and cash equivalents, as of March 29, 2025.\nOur $1,219.0 million of total cash and cash equivalents as of March 28, 2026, includes $1,008.8 million held by our foreign subsidiaries, of which $808.7 million is held by Qorvo International Pte. Ltd. in Singapore. If the undistributed earnings of our foreign subsidiaries are needed in the U.S., we may be required to pay state income and/or foreign local withholding taxes to repatriate these earnings.\nWe may, from time to time, seek to retire or make additional optional payments on our outstanding debt obligations through repurchases or exchanges of our outstanding notes, which may be effected through privately negotiated transactions, market transactions, tender offers, redemptions or otherwise. Such tenders, exchanges, purchases, or other transactions, if any, will be upon such terms and at such prices as we may determine, and will depend on prevailing market conditions, our liquidity requirements, contractual restrictions and other factors. The amounts involved may be material."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "cash",
+     "value": 1008800.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "cash",
+     "value": 808700.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the estimated tax cost for repatriating the $1,008.8 million in foreign cash?",
+   "checks": [
+    {
+     "claim": "cash 1.0088e+06 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,219.0 million). Probably a part of it",
+     "sec_value": 1219015000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "cash 808700 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,219.0 million). Probably a part of it",
+     "sec_value": 1219015000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "$1,008.8 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$808.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state all facts in the claim exactly. page 47 confirms the cash amounts and the tax repatriation risk. page 82 and page 66 provide context but don't contradict the claim.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report cash held by foreign subsidiaries",
+     "Qorvo 2026 annual report Singapore subsidiary tax liabilities"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "worse",
+    "basis": "Severity went from medium to high",
+    "previous_title": "Foreign cash repatriation risk"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-earnings-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "earnings",
+   "title": "CSG revenue and loss decline",
+   "statement": "CSG revenue decreased by $48.7 million in fiscal 2026, driven by strategic narrowing of focus on higher margin portfolio. CSG operating loss decreased from $15.4 million in fiscal 2025 to $9.9 million in fiscal 2026, partially offset by lower revenue.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0154",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Connectivity and Sensors Group",
+     "fiscal_year": 2026,
+     "page": 45,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20decrease%20in%20CSG%20operating%20loss%20was%20due",
+     "text": "The decrease in CSG revenue was attributable primarily to a $48.7 million decrease in revenue for our Wi-Fi components and UWB solutions, driven by our decision to strategically narrow our focus on a higher margin portfolio.\nThe decrease in CSG operating loss was due to improved product costs, favorable product mix and a decrease in operating expenses of $14.3 million, partially offset by the impact of lower revenue. The decrease in operating expenses was driven by lower product development costs, as well as lower expenses following the divestiture of the MEMS-based sensing solutions business in October 2025. CSG results for fiscal years 2026 and 2025 include operating losses of $9.9 million and $15.4 million, respectively, from the MEMS-based sensing solutions business."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "revenue",
+     "value": 48700.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "operating_income",
+     "value": 9900.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "operating_income",
+     "value": 15400.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did the CSG segment's revenue decrease by $48.7 million in fiscal 2026?",
+   "checks": [
+    {
+     "claim": "revenue 48700 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($3,678.5 million). Probably a part of it",
+     "sec_value": 3678517000.0,
+     "sec_tag": "Revenues"
+    },
+    {
+     "claim": "operating income 9900 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($411.4 million). Probably a part of it",
+     "sec_value": 411424000.0,
+     "sec_tag": "OperatingIncomeLoss"
+    },
+    {
+     "claim": "operating income 15400 thousands, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($95.5 million). Probably a part of it",
+     "sec_value": 95527000.0,
+     "sec_tag": "OperatingIncomeLoss"
+    },
+    {
+     "claim": "$48.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$15.4 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$9.9 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 45, page 42, page 70, page 43, and page 86 all confirm the revenue decrease, the cause, the operating loss change, and the partial offset by lower revenue.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report CSG revenue 2026 vs 2025",
+     "Qorvo 2026 annual report CSG operating loss trend"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0144",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Fiscal 2026 Overview",
+      "fiscal_year": 2026,
+      "page": 42,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=%E2%80%A2Gross%20margin%20for%20fiscal%202026%20was%2045.9%25%2C%20compared",
+      "text": "•Revenue decreased 1.1% in fiscal 2026 to $3,678.5 million, compared to $3,719.0 million in fiscal 2025, resulting from decreases in ACG and CSG revenue, partially offset by an increase in HPA revenue.\n•Gross margin for fiscal 2026 was 45.9%, compared to 41.3% in fiscal 2025, driven by our strategy within the ACG segment to reduce exposure to lower margin, mass-market Android smartphones, as well as favorable business mix within the HPA segment.\n•Operating income was $411.4 million in fiscal 2026, compared to $95.5 million in fiscal 2025, driven by higher gross margin and lower goodwill and intangible asset impairment charges.\n•Net income per diluted share was $3.62 for fiscal 2026, compared to net income per diluted share of $0.58 for fiscal 2025.\n•Operating activities in fiscal 2026 generated cash of $808.6 million, compared to $622.2 million in fiscal 2025.\n•Capital expenditures were $129.1 million in fiscal 2026, compared to $137.6 million in fiscal 2025.\n•We repurchased 6.6 million shares of our common stock for $536.7 million in fiscal 2026, compared to repurchases of 4.0 million shares of our common stock for $358.8 million in fiscal 2025."
+     },
+     {
+      "id": "QRVO-2026-0248",
+      "section": "Item 8. Financial statements",
+      "heading": "Note 7. GOODWILL AND INTANGIBLE ASSETS",
+      "fiscal_year": 2026,
+      "page": 70,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=In%20the%20second%20quarter%20of%20fiscal%202026%2C%20the",
+      "text": "(1) The Company’s goodwill balance is presented net of accumulated impairment losses totaling $1,084.1 million and $1,047.6 million as of March 28, 2026 and March 29, 2025, respectively.\nThe Company operates under three segments with a total of five reporting units as of March 28, 2026.\nIn the second quarter of fiscal 2026, the Company consolidated its CSG organizational structure and realigned reporting units within CSG in order to align resources, improve efficiency and narrow its focus on a higher margin portfolio. The Company performed a goodwill impairment assessment for CSG's reporting units immediately before and after the realignment and concluded that goodwill was not impaired."
+     },
+     {
+      "id": "QRVO-2026-0147",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Revenue",
+      "fiscal_year": 2026,
+      "page": 43,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=We%20provide%20products%20to%20our%20largest%20end%20customer",
+      "text": "The decrease in consolidated revenue resulted from decreases in revenue of $58.0 million and $50.9 million in ACG and CSG, respectively, and an increase in revenue of $68.4 million in HPA, which are further discussed in our Operating Segments results below.\nWe provide products to our largest end customer (Apple) through sales to multiple contract manufacturers, which in the aggregate accounted for approximately 50% and 47% of total revenue in fiscal years 2026 and 2025, respectively. Samsung accounted for approximately 10% of total revenue in both fiscal years 2026 and 2025. These customers primarily purchase RF solutions for a variety of mobile devices.\nInternational shipments amounted to $1,362.8 million in fiscal 2026 (approximately 37% of revenue) compared to $1,491.8 million in fiscal 2025 (approximately 40% of revenue). Shipments to Asia totaled $1,264.5 million in fiscal 2026 (approximately 34% of revenue) compared to $1,405.9 million in fiscal 2025 (approximately 38% of revenue)."
+     },
+     {
+      "id": "QRVO-2026-0319",
+      "section": "Item 8. Financial statements",
+      "heading": "Note 17. OPERATING SEGMENT AND GEOGRAPHIC INFORMATION",
+      "fiscal_year": 2026,
+      "page": 86,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=CSG%20is%20a%20leading%20global%20supplier%20of%20connectivity",
+      "text": "The Company is organized into three operating and reportable segments that align technologies and applications with customers and end markets: HPA, CSG and ACG.\nHPA is a leading global supplier of RF, analog mixed signal and power management solutions. HPA leverages a diverse portfolio of differentiated process technologies and products to serve customers in consumer, defense and aerospace, infrastructure, and industrial and enterprise markets.\nCSG is a leading global supplier of connectivity solutions, with broad expertise spanning ultra-wideband, Matter®, Bluetooth® Low Energy, Zigbee®, Thread®, Wi-Fi® and cellular solutions for the Internet of Things to serve customers in automotive, consumer, industrial and enterprise, and mobile markets.\nACG is a leading global supplier of advanced cellular solutions for smartphones, wearables, laptops, tablets and other devices. ACG leverages world-class technology and systems-level expertise to deliver a broad portfolio of high-performance discrete and highly integrated cellular products.\nThe Company's three operating and reportable segments are based on the organizational structure and information reviewed by the Company's Chief Executive Officer, who is also the Company's chief operating decision maker (the \"CODM\"). The CODM primarily uses segment operating income (loss) to evaluate each segment's performance and"
+     }
+    ]
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Revenue decline due to smartphone mix shift"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-earnings-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "earnings",
+   "title": "Tax expense surge despite lower rate",
+   "statement": "The effective tax rate decreased from 15.6% in fiscal 2025 to 14.9% in fiscal 2026, but the tax expense increased from $10.3 million to $59.3 million due to global minimum taxes and GILTI.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0291",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 13. INCOME TAXES",
+     "fiscal_year": 2026,
+     "page": 79,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=A%20reconciliation%20of%20the%20U.S.%20federal%20statutory%20income",
+     "text": "A reconciliation of the U.S. federal statutory income tax rate to the Company's effective tax rate, pursuant to the disclosure requirements of ASU 2023-09, is as follows (dollars in thousands):\nFiscal 2026 | Fiscal 2025 | Fiscal 2024\nAmount | Percentage | Amount | Percentage | Amount | Percentage\nU.S. Federal Statutory Tax Rate | $83,637 | 21.0% | $13,839 | 21.0% | $15,448 | 21.0%\nState and Local Taxes, Net of Federal Tax Effect (1) | ( 1,086 ) | ( 0.3 )% | ( 400 ) | ( 0.6 )% | ( 1,213 ) | ( 1.6 )%\nForeign Tax Effects\nSingapore\nStatutory tax rate difference | ( 22,235 ) | ( 5.6 )% | ( 19,448 ) | ( 29.5 )% | ( 20,051 ) | ( 27.3 )%\nTax holiday and other rate differences | ( 57,069 ) | ( 14.3 )% | ( 48,891 ) | ( 74.2 )% | ( 45,580 ) | ( 62.0 )%\nRestructuring-related impact | ( 19,824 ) | ( 5.0 )% | — | —% | — | —%\nGlobal minimum taxes | 39,002 | 9.8% | — | —% | — | —%\nOther | 1,165 | 0.3% | 954 | 1.4% | 1,234 | 1.7%\nIreland\nStatutory tax rate difference | 6,569 | 1.6% | 3,828 | 5.8% | 16,596 | 22.6%\nChanges in valuation allowance | ( 4,948 ) | ( 1.2 )% | 2,784 | 4.2% | 5,251 | 7.1%\nRestructuring-related impact | 16,404 | 4.1% | — | —% | — | —%\nGoodwill impairment | — | —% | — | —% | 18,237 | 24.8%\nOther | ( 417 ) | ( 0.1 )% | ( 150 ) | ( 0.2 )% | ( 23 ) | —%\nFrance\nStatutory tax rate difference | ( 1,291 ) | ( 0.3 )% | ( 688 ) | ( 1.0 )% | ( 1,437 ) | ( 2.0 )%\nChanges in valuation allowance | 8,037 | 2.0% | 5,762 | 8.7% | 5,724 | 7.8%\nGoodwill impairment | — | —% | — | —% | 4,784 | 6.5%\nOther | 58 | —% | ( 688 ) | ( 1.0 )% | ( 909 ) | ( 1.2 )%\nChina\nStatutory tax rate difference | 47 | —% | 177 | 0.3% | 2,346 | 3.2%\nRestructuring-related impact | — | —% | ( 664 ) | ( 1.0 )% | 45,096 | 61.3%\nOther | 556 | 0.1% | ( 928 ) | ( 1.4 )% | 5,111 | 6.9%\nOther Foreign Jurisdictions\nStatutory tax rate difference | 8,233 | 2.1% | 3,632 | 5.5% | 4,025 | 5.5%\nOther | 139 | —% | 1,145 | 1.7% | ( 125 ) | ( 0.2 )%\nEffect of Cross-Border Tax Laws\nGlobal intangible low-taxed income | 71,418 | 17.9% | 70,132 | 106.4% | 110,572 | 150.3%\nSubpart F income | 12,731 | 3.2% | 9,599 | 14.6% | 19,121 | 26.0%\nForeign-derived intangible income | ( 4,486 ) | ( 1.1 )% | ( 4,848 ) | ( 7.4 )% | — | —%\nRestructuring-related impact | ( 6,461 ) | ( 1.6 )% | 5,034 | 7.6% | — | —%\nOther | ( 340 ) | ( 0.1 )% | ( 672 ) | ( 1.0 )% | 574 | 0.8%\nTax Credits\nResearch & development credits | ( 30,354 ) | ( 7.6 )% | ( 25,305 ) | ( 38.4 )% | ( 22,392 ) | ( 30.4 )%\nForeign tax credit | ( 77,588 ) | ( 19.5 )% | ( 32,142 ) | ( 48.8 )% | ( 46,940 ) | ( 63.8 )%\nRestructuring-related impact | 5,409 | 1.4% | ( 5,944 ) | ( 9.0 )% | ( 7,624 ) | ( 10.4 )%\nChanges in Federal Valuation Allowance | ( 41 ) | —% | 27,938 | 42.4% | 24 | —%\nNontaxable or Nondeductible Items\nDisallowed stock-based and officers' compensation | 14,634 | 3.7% | 11,793 | 17.9% | 10,148 | 13.8%\nRestructuring-related impact | — | —% | ( 2,093 ) | ( 3.2 )% | 5,388 | 7.3%\nGoodwill impairment | 3,987 | 1.0% | — | —% | 5,489 | 7.5%\nOther | 3,685 | 0.9% | 1,434 | 2.2% | 6,574 | 8.9%\nChanges in Unrecognized Tax Benefits | 9,603 | 2.4% | ( 5,016 ) | ( 7.6 )% | 8,451 | 11.5%\nOther Adjustments | 110 | 0.1% | 110 | 0.2% | ( 17 ) | —%\nEffective Tax Rate | $59,284 | 14.9% | $10,284 | 15.6% | $143,882 | 195.6%"
+    },
+    {
+     "id": "QRVO-2026-0289",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 13. INCOME TAXES",
+     "fiscal_year": 2026,
+     "page": 78,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20components%20of%20the%20income%20tax%20provision%20are",
+     "text": "The components of the income tax provision are as follows (in thousands):\nFiscal Year\n2026 | 2025 | 2024\nCurrent tax expense (benefit):\nFederal | $4,125 | $19,482 | $36,155\nState | 1,023 | 92 | 232\nForeign | 93,520 | 75,447 | 88,090\n98,668 | 95,021 | 124,477\nDeferred tax expense (benefit):\nFederal | ( 22,757 ) | ( 91,101 ) | 6,532\nState | ( 2,499 ) | 49 | ( 1,090 )\nForeign | ( 14,128 ) | 6,315 | 13,963\n( 39,384 ) | ( 84,737 ) | 19,405\nTotal | $59,284 | $10,284 | $143,882"
+    },
+    {
+     "id": "QRVO-2026-0161",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Income tax expense",
+     "fiscal_year": 2026,
+     "page": 46,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Income%20tax%20expense%20for%20fiscal%202025%20was%20%2410.3",
+     "text": "On January 5, 2026, the OECD released additional Pillar Two guidance introducing a new “side-by-side” system, which, upon adoption by local legislatures, will exclude U.S. headquartered companies from some aspects of minimum taxation. The guidance is not expected to have a material impact on our effective tax rate.\nIncome tax expense for fiscal 2025 was $10.3 million, which was primarily comprised of tax expense related to international operations generating pre-tax book income and the impact of GILTI, partially offset by a tax benefit related to domestic and international operations generating pre-tax book losses and domestic tax credits. During fiscal 2025, we also incurred incremental tax expense associated with various restructuring initiatives. The annual effective tax rate was 15.6% for fiscal 2025."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 10284.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 59284.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 15.6,
+     "unit": "percent",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 14.9,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How much of the $59,284 thousand tax expense in fiscal 2026 is attributable to global minimum taxes and GILTI?",
+   "checks": [
+    {
+     "claim": "$10,284 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$59,284 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "15.6%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "14.9%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The effective tax rate and tax expense figures match the passages exactly. The claim attributes the increase in tax expense to global minimum taxes and GILTI, which are explicitly mentioned in the passages as components of the tax expense for fiscal 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo fiscal 2026 effective tax rate 14.9% vs 2025 15.6%",
+     "Qorvo fiscal 2026 tax expense $59,284k vs 2025 $10,284k"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0157",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "INTEREST, OTHER INCOME AND INCOME TAXES",
+      "fiscal_year": 2026,
+      "page": 45,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm",
+      "text": "Fiscal Year\n(In thousands) | 2026 | 2025\nInterest expense | $(73,134) | $(78,328)\nOther income, net | 59,983 | 48,700\nIncome tax expense | (59,284) | (10,284)"
+     },
+     {
+      "id": "QRVO-2026-0160",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Income tax expense",
+      "fiscal_year": 2026,
+      "page": 46,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Income%20tax%20expense%20for%20fiscal%202026%20was%20%2459.3",
+      "text": "Income tax expense for fiscal 2026 was $59.3 million, which was primarily comprised of tax expense related to international operations generating pre-tax book income, global minimum taxes in foreign jurisdictions and the impact of Global Intangible Low-Taxed Income (\"GILTI\"), partially offset by tax benefits related to domestic and international operations generating pre-tax book losses and domestic tax credits. During fiscal 2026, we also recognized incremental tax benefits associated with various restructuring initiatives. The annual effective tax rate was 14.9% for fiscal 2026.\nOn July 4, 2025, the OBBBA was enacted in the United States. The OBBBA permanently extends several tax provisions originally introduced under the 2017 Tax Cuts and Jobs Act, and also repeals, modifies and introduces various other tax measures with varying effective dates. We have reflected the impact of the OBBBA on our consolidated financial statements. We are continuing to assess the potential impact of the OBBBA on future periods but do not currently expect the legislation to have a material effect on our consolidated financial statements."
+     },
+     {
+      "id": "QRVO-2026-0197",
+      "section": "Item 8. Financial statements",
+      "heading": "Qorvo, Inc. and SubsidiariesConsolidated Statements of Operations(In thousands, except per share data)",
+      "fiscal_year": 2026,
+      "page": 56,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm",
+      "text": "Fiscal Year\n2026 | 2025 | 2024\nRevenue | $3,678,517 | $3,718,971 | $3,769,506\nCost of goods sold | 1,990,415 | 2,183,382 | 2,281,011\nGross profit | 1,688,102 | 1,535,589 | 1,488,495\nOperating expenses:\nResearch and development | 726,122 | 747,709 | 682,249\nMarketing and selling | 215,485 | 231,912 | 217,273\nGeneral and administrative | 165,189 | 171,712 | 171,867\nGoodwill and intangible asset impairment | 82,369 | 192,569 | 221,414\nOther operating expense | 87,513 | 96,160 | 103,991\nTotal operating expenses | 1,276,678 | 1,440,062 | 1,396,794\nOperating income | 411,424 | 95,527 | 91,701\nInterest expense | ( 73,134 ) | ( 78,328 ) | ( 69,245 )\nOther income, net | 59,983 | 48,700 | 51,104\nIncome before income taxes | 398,273 | 65,899 | 73,560\nIncome tax expense | ( 59,284 ) | ( 10,284 ) | ( 143,882 )\nNet income (loss) | $338,989 | $55,615 | $( 70,322 )\nNet income (loss) per share\nBasic | $3.66 | $0.59 | $( 0.72 )\nDiluted | $3.62 | $0.58 | $( 0.72 )\nWeighted-average shares of common stock outstanding:\nBasic | 92,592 | 94,586 | 97,557\nDiluted | 93,547 | 95,450 | 97,557"
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 2,
+   "first_version": "Effective tax rate decreased from 15.6% in fiscal 2025 to 14.9% in fiscal 2026, but the tax expense increased from $10.3 million to $59.3 million due to significant tax holiday and other adjustments.",
+   "first_rejection": "The claim attributes the tax expense increase to 'significant tax holiday and other adjustments', but the passages show tax holiday and other rate differences were negative (reductions) in both years, with fiscal 2026 having a larger negative impact. The actual cause is the global minimum taxes and GILTI (as stated on page 46)."
+  },
+  {
+   "id": "QRVO-2026-one_off-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "one_off",
+   "title": "Goodwill impairment charges",
+   "statement": "In fiscal 2026, Qorvo recorded goodwill impairment charges of $36.5 million, compared to $96.5 million in fiscal 2025.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0184",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "CRITICAL ACCOUNTING ESTIMATES",
+     "fiscal_year": 2026,
+     "page": 51,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Identified%20Intangible%20Assets.%20We%20amortize%20definite-lived%20intangible%20assets",
+     "text": "If the carrying value of a reporting unit (including the value of goodwill) is greater than its estimated fair value, an impairment charge would be recorded for the amount that the carrying amount of the reporting unit exceeded its fair value, up to the total amount of goodwill allocated to that reporting unit.\nIn fiscal 2026, we recorded goodwill impairment charges of approximately $36.5 million. Refer to Note 7 of the Notes to Consolidated Financial Statements for additional information regarding our goodwill.\nIdentified Intangible Assets. We amortize definite-lived intangible assets (including developed technology, customer relationships, technology licenses and trade names) on a straight-line basis over their estimated useful lives. Upon completion of development, in-process R&D assets are transferred to developed technology and are amortized over their useful lives. The asset balances relating to abandoned projects are impaired and expensed to R&D."
+    },
+    {
+     "id": "QRVO-2026-0250",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 7. GOODWILL AND INTANGIBLE ASSETS",
+     "fiscal_year": 2026,
+     "page": 70,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=In%20fiscal%202025%2C%20the%20Company%20recorded%20goodwill%20and",
+     "text": "In fiscal 2025, the Company recorded goodwill and intangible asset impairment charges of approximately $96.5 million and $16.6 million, respectively, as a result of the expected divestiture of its SiC power device business, which constituted a reporting unit within the HPA segment. Additionally, the Company recorded goodwill and intangible asset impairment charges of approximately $47.8 million and $31.7 million, respectively, as a result of the expected divestiture of its MEMS-based sensing solutions business, which constituted a reporting unit within the CSG segment. In fiscal 2024, the Company recorded goodwill impairment charges totaling $221.4 million for a reporting unit within the CSG segment as a result of the Company's interim goodwill impairment assessments. These impairment charges are recorded in \"Goodwill and intangible asset impairment\" in the Consolidated Statements of Operations.\nThe following summarizes information regarding the gross carrying amounts and accumulated amortization of intangible assets (in thousands):"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "goodwill_impairment",
+     "value": 36500000.0,
+     "unit": "dollars",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "goodwill_impairment",
+     "value": 96500000.0,
+     "unit": "dollars",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did the goodwill impairment charge decrease from $96.5 million in 2025 to $36.5 million in 2026?",
+   "checks": [
+    {
+     "claim": "goodwill impairment 3.65e+07 dollars, fiscal 2026",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $36.5 million",
+     "sec_value": 36515000.0,
+     "sec_tag": "GoodwillImpairmentLoss"
+    },
+    {
+     "claim": "goodwill impairment 9.65e+07 dollars, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($144.2 million). Probably a part of it",
+     "sec_value": 144240000.0,
+     "sec_tag": "GoodwillImpairmentLoss"
+    },
+    {
+     "claim": "$36.5 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$96.5 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact figures for goodwill impairment charges in fiscal 2026 ($36.5 million) and fiscal 2025 ($96.5 million).",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report goodwill impairment charge amount",
+     "Qorvo 2026 annual report goodwill impairment charge trend"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Goodwill impairment fell 75% (SEC data)",
+    "previous_title": "Goodwill impairment decline"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-related_parties-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "No related party transactions disclosed",
+   "statement": "The Company has not disclosed any related party transactions in the 2026 proxy statement for the Annual Meeting of Stockholders.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0344",
+     "section": "Item 13. Certain relationships and related transactions, and director independence",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 95,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Information%20required%20by%20this%20Item%20may%20be%20found",
+     "text": "Information required by this Item may be found in our definitive proxy statement for our 2026 Annual Meeting of Stockholders under the captions \"Related Person Transactions\" and \"Corporate Governance,\" and the information therein is incorporated herein by reference."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 0.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Does the Company have any related party transactions that were not disclosed in the proxy statement?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 95 states that the proxy statement contains information on related person transactions and corporate governance, so the company did disclose related party transactions in the 2026 proxy statement.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 proxy statement related party transactions",
+     "Qorvo 2026 proxy statement risk mitigation measures"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "No related party transactions"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-strategic-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Merger completion timeline delay",
+   "statement": "Qorvo entered into a merger agreement with Skyworks on October 27, 2025, with the Mergers expected to be completed early in calendar year 2027, subject to regulatory approvals.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0002",
+     "section": "Item 1. Business",
+     "heading": "Proposed Mergers",
+     "fiscal_year": 2026,
+     "page": 5,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=On%20October%2027%2C%202025%2C%20we%20entered%20into%20an",
+     "text": "On October 27, 2025, we entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Skyworks Solutions, Inc., a Delaware corporation (“Skyworks”), the Company, Comet Acquisition Corp., a Delaware corporation and a wholly-owned subsidiary of Skyworks (“Merger Sub I”), and Comet Acquisition II, LLC, a Delaware limited liability company and a wholly-owned subsidiary of Skyworks (“Merger Sub II”). Pursuant to the Merger Agreement, and subject to the satisfaction or waiver of the conditions specified therein, (i) Merger Sub I will merge with and into the Company (the “First Merger”), with the Company surviving the First Merger as a wholly-owned subsidiary of Skyworks (the “Surviving Corporation”), and (ii) immediately following the First Merger, and as the second step in a single integrated transaction with the First Merger, the Surviving Corporation will merge with and into Merger Sub II (the “Second Merger,” and together with the First Merger, the “Mergers”), with Merger Sub II continuing as the surviving entity in the Second Merger and a wholly-owned subsidiary of Skyworks. The stockholders of both Qorvo and Skyworks approved the Merger Agreement at each company's special meeting of stockholders on February 11, 2026. Consummation of the Mergers is subject to required regulatory approvals, including certain antitrust and foreign investment approvals, and the satisfaction of other customary closing conditions. We currently anticipate the Mergers will be completed early in calendar year 2027. The foregoing summary of the Merger Agreement and the transactions contemplated thereby does not purport to be complete and is subject to, and qualified in its entirety by, the Merger Agreement, which was filed as Exhibit 2.1 to our Current Report on Form 8-K filed on October 28, 2025."
+    },
+    {
+     "id": "QRVO-2026-0143",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Proposed Mergers",
+     "fiscal_year": 2026,
+     "page": 41,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20Second%20Request%20was%20issued%20under%20notification%20requirements",
+     "text": "The Second Request was issued under notification requirements of the HSR Act. The effect of the Second Request is to extend the waiting period imposed by the HSR Act until 30 days after Qorvo and Skyworks have each substantially complied with the Second Request it received, unless the waiting period is voluntarily extended by the parties or terminated sooner by the FTC. The stockholders of both Qorvo and Skyworks approved the Merger Agreement at each company's special meeting of stockholders on February 11, 2026. Consummation of the Mergers is subject to required regulatory approvals, including certain antitrust and foreign investment approvals, and the satisfaction of other customary closing conditions. We currently anticipate the Mergers will be completed early in calendar year 2027. The foregoing summary of the Merger Agreement and the transactions contemplated thereby does not purport to be complete and is subject to, and qualified in its entirety by, the Merger Agreement, which was filed as Exhibit 2.1 to our Current Report on Form 8-K filed on October 28, 2025. Refer to Note 2 of the Notes to Consolidated Financial Statements for additional information regarding the transaction."
+    },
+    {
+     "id": "QRVO-2026-0232",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 2. PROPOSED MERGERS",
+     "fiscal_year": 2026,
+     "page": 67,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=On%20October%2027%2C%202025%2C%20the%20Company%20entered%20into",
+     "text": "On October 27, 2025, the Company entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Skyworks Solutions, Inc., a Delaware corporation (“Skyworks”), the Company, Comet Acquisition Corp., a Delaware corporation and a wholly-owned subsidiary of Skyworks (“Merger Sub I”), and Comet Acquisition II, LLC, a Delaware limited liability company and a wholly-owned subsidiary of Skyworks (“Merger Sub II”). Pursuant to the Merger Agreement, and subject to the satisfaction or waiver of the conditions specified therein, (i) Merger Sub I will merge with and into the Company (the “First Merger”), with the Company surviving the First Merger as a wholly-owned subsidiary of Skyworks (the “Surviving Corporation”), and (ii) immediately following the First Merger, and as the second step in a single integrated transaction with the First Merger, the Surviving Corporation will merge with and into Merger Sub II (the “Second Merger,” and together with the First Merger, the “Mergers”), with Merger Sub II continuing as the surviving entity in the Second Merger and a wholly-owned subsidiary of Skyworks."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 2027.0,
+     "unit": "thousands",
+     "fiscal_year": 2027
+    }
+   ],
+   "question": "When will the FTC complete its review of the Second Request?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "All facts in the claim are directly stated in the passages without contradiction.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report merger agreement date with Skyworks",
+     "Qorvo 2026 annual report merger completion timeline with Skyworks"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0235",
+      "section": "Item 8. Financial statements",
+      "heading": "Note 2. PROPOSED MERGERS",
+      "fiscal_year": 2026,
+      "page": 68,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20stockholders%20of%20both%20Qorvo%20and%20Skyworks%20approved",
+      "text": "The stockholders of both Qorvo and Skyworks approved the Merger Agreement at each company's special meeting of stockholders on February 11, 2026. Consummation of the Mergers is subject to required regulatory approvals, including certain antitrust and foreign investment approvals, and the satisfaction of other customary closing conditions. The Company currently anticipates the transaction will be completed early in calendar year 2027.\nThe foregoing summary of the Merger Agreement and the transactions contemplated thereby does not purport to be complete and is subject to, and qualified in its entirety by, the Merger Agreement, which was filed as Exhibit 2.1 to the Company's Current Report on Form 8-K filed on October 28, 2025.\nMerger-related costs for fiscal 2026 were approximately $23.5 million, primarily related to legal and professional fees."
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-strategic-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Termination fees for merger",
+   "statement": "Qorvo and Skyworks are subject to a $298.7 million termination fee if the merger is terminated, and Skyworks may owe Qorvo $100.0 million under specific conditions.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0234",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 2. PROPOSED MERGERS",
+     "fiscal_year": 2026,
+     "page": 67,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20Merger%20Agreement%20contains%20certain%20termination%20rights%20for",
+     "text": "The Merger Agreement contains certain termination rights for each of Skyworks and Qorvo. Under specified circumstances, each of Qorvo and Skyworks will be required to pay the other party a termination fee of $298.7 million, as more fully described in the Merger Agreement. Alternatively, under certain specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities, Skyworks will be required to pay Qorvo a termination fee of $100.0 million, as more fully described in the Merger Agreement.\nOn February 5, 2026, Qorvo and Skyworks each received a Request for Additional Information and Documentary Material (the “Second Request”) from the U.S. Federal Trade Commission (“FTC”) in connection with the transaction. The Second Request was issued under notification requirements of the HSR Act. The effect of the Second Request is to extend the waiting period imposed by the HSR Act until 30 days after Qorvo and Skyworks have each substantially complied with the Second Request it received, unless the waiting period is voluntarily extended by the parties or terminated sooner by the FTC.\nQorvo, Inc. and Subsidiaries Notes to Consolidated Financial Statements (continued)"
+    },
+    {
+     "id": "QRVO-2026-0046",
+     "section": "Item 1A. Risk factors",
+     "heading": "Risk Factors Relating to our Proposed Transaction with Skyworks",
+     "fiscal_year": 2026,
+     "page": 15,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Upon%20termination%20of%20the%20Merger%20Agreement%2C%20each%20of",
+     "text": "Upon termination of the Merger Agreement, each of the Company and Skyworks, under specified circumstances, may be required to pay the other party a termination fee of $298.7 million. Additionally, Skyworks, under specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities by the Outside Date (as defined in the Merger Agreement), will be required to pay the Company a termination fee of $100.0 million.\nAs a condition to granting the required clearance under the HSR Act, the Federal Trade Commission may impose limitations or costs, require divestitures or place restrictions on the conduct of the combined company after the closing of the Mergers; provided, however, that Skyworks and its subsidiaries will not be required to: (a) sell, assign, transfer, divest, restructure, hold separate or otherwise dispose of any assets, business or portion of business of the"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 298700.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 100000.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What are the specific conditions for the $100 million termination fee?",
+   "checks": [
+    {
+     "claim": "$298.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$100.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Both facts are explicitly stated on page 67, page 15, page 47, and page 41 with the same figures and conditions.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report termination fee amount for merger",
+     "Qorvo 2026 annual report Skyworks liability under merger terms"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0165",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "LIQUIDITY AND CAPITAL RESOURCES",
+      "fiscal_year": 2026,
+      "page": 47,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20Merger%20Agreement%20contains%20certain%20termination%20rights%20for",
+      "text": "The Merger Agreement contains certain termination rights for each of Skyworks and Qorvo. Under specified circumstances, each of Qorvo and Skyworks will be required to pay the other party a termination fee of $298.7 million, as more fully described in the Merger Agreement. Alternatively, under certain specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities, Skyworks will be required to pay Qorvo a termination fee of $100.0 million, as more fully described in the Merger Agreement."
+     },
+     {
+      "id": "QRVO-2026-0142",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Proposed Mergers",
+      "fiscal_year": 2026,
+      "page": 41,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=On%20October%2027%2C%202025%2C%20we%20entered%20into%20an",
+      "text": "On October 27, 2025, we entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Skyworks Solutions, Inc., a Delaware corporation (“Skyworks”), the Company, Comet Acquisition Corp., a Delaware corporation and a wholly-owned subsidiary of Skyworks (“Merger Sub I”), and Comet Acquisition II, LLC, a Delaware limited liability company and a wholly-owned subsidiary of Skyworks (“Merger Sub II”). Pursuant to the Merger Agreement, and subject to the satisfaction or waiver of the conditions specified therein, (i) Merger Sub I will merge with and into the Company (the “First Merger”), with the Company surviving the First Merger as a wholly-owned subsidiary of Skyworks (the “Surviving Corporation”), and (ii) immediately following the First Merger, and as the second step in a single integrated transaction with the First Merger, the Surviving Corporation will merge with and into Merger Sub II (the “Second Merger,” and together with the First Merger, the “Mergers”), with Merger Sub II continuing as the surviving entity in the Second Merger and a wholly-owned subsidiary of Skyworks. On February 5, 2026, Qorvo and Skyworks each received a Request for Additional Information and Documentary Material (the “Second Request”) from the U.S. Federal Trade Commission (“FTC”) in connection with the transaction."
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-suppliers-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "suppliers",
+   "title": "Facility sale and SAW transfer",
+   "statement": "Qorvo sold its North Carolina fabrication facility for $36.8 million net proceeds in Q4 2026, resulting in a $7.9 million net gain on sale, and is operating under a short-term supply agreement with the buyer until SAW filter production is transferred to its Texas facility.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0277",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 12. RESTRUCTURING",
+     "fiscal_year": 2026,
+     "page": 75,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=In%20the%20second%20quarter%20of%20fiscal%202026%2C%20the",
+     "text": "2026 Restructuring Initiatives\nIn the second quarter of fiscal 2026, the Company initiated further actions to reduce operating expenses, streamline its manufacturing footprint and accelerate its focus on long-term profitability objectives (the \"2026 Restructuring Initiatives\"). As part of these actions, the Company decided to close its North Carolina fabrication facility and transfer surface acoustic wave filter production to its Texas fabrication facility. In the fourth quarter of fiscal 2026, the Company completed the sale of its North Carolina fabrication facility for net proceeds of $36.8 million, resulting in a net gain on sale of $7.9 million, and is operating under a short-term supply agreement with the buyer until the Company completes the transfer of SAW filter production to its Texas facility. In addition, the Company consolidated the CSG organizational structure as it continues to align total Company resources, improve efficiency and narrow its focus on a higher margin portfolio.\nQorvo, Inc. and Subsidiaries Notes to Consolidated Financial Statements (continued)\nThe following table summarizes the charges resulting from the 2026 Restructuring Initiatives (in thousands):"
+    },
+    {
+     "id": "QRVO-2026-0071",
+     "section": "Item 1A. Risk factors",
+     "heading": "We face risks associated with the operation of our manufacturing facilities.",
+     "fiscal_year": 2026,
+     "page": 21,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=We%20operate%20wafer%20fabrication%20facilities%20in%20Oregon%20and",
+     "text": "We operate wafer fabrication facilities in Oregon and Texas. We use several international and domestic assembly suppliers, as well as internal assembly facilities in Germany and the U.S., to assemble and test our products. We currently have our own test and tape and reel facilities located in the U.S., and we also utilize contract suppliers and partners in Asia. During fiscal 2026, we completed the sale of our North Carolina fabrication facility and are operating under a short-term supply agreement with the buyer until we complete the transfer of SAW filter production to our Texas facility.\nA number of factors related to our facilities will affect our business and financial results, including the following:\n•our ability to adjust production capacity in a timely fashion, including the migration of production amongst our various factories, in response to changes in demand for our products;\n•the significant fixed costs of operating the facilities;\n•factory utilization rates;\n•our ability to qualify our facilities for new products and new technologies in a timely manner;\n•the availability of raw materials, the impact of the volatility of commodity pricing and tariffs imposed on raw materials, including substrates, gold, platinum and high-purity source materials such as gallium, aluminum, arsenic, indium, silicon, phosphorous and palladium;\n•our manufacturing cycle times;"
+    },
+    {
+     "id": "QRVO-2026-0134",
+     "section": "Item 2. Properties",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 38,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Our%20principal%20executive%20offices%20are%20located%20on%20our",
+     "text": "Our principal executive offices are located on our Greensboro, North Carolina campus, which also includes facilities for packaging, design, research and development, sales and support functions.\nThe following table sets forth our primary production facilities as of March 28, 2026:\nLocation Owned/Leased Primary Function Hillsboro, Oregon Owned Wafer fabrication Richardson, Texas Owned Wafer fabrication, assembly and test Nuremberg, Germany Leased Packaging and test\nIn the third quarter of fiscal 2026, we completed the sale of our Costa Rica facility. In the fourth quarter of fiscal 2026, we completed the sale of our North Carolina fabrication facility and are operating under a short-term supply agreement with the buyer until we complete the transfer of SAW filter production to our Texas facility.\nWe believe our properties have been well-maintained, are in sound operating condition and contain all equipment and facilities necessary to operate at present levels. While we believe all our facilities are suitable and adequate for our present purposes, we continually evaluate our business and facilities and may decide to expand, add or dispose of facilities in the future. The majority of our production facilities are shared by our operating segments."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "net_income",
+     "value": 7900.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "cash",
+     "value": 36800.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How long will it take to complete the transfer of SAW filter production to Texas facility?",
+   "checks": [
+    {
+     "claim": "net income 7900 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($339.0 million). Probably a part of it",
+     "sec_value": 338989000.0,
+     "sec_tag": "NetIncomeLoss"
+    },
+    {
+     "claim": "cash 36800 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,219.0 million). Probably a part of it",
+     "sec_value": 1219015000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "$36.8 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$7.9 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "All facts in the claim are explicitly stated in the passages without contradiction.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report: Q4 2026 sale of North Carolina facility net proceeds",
+     "Qorvo 2026 annual report: short-term supply agreement duration for SAW filters"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0171",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Cash Flows from Investing Activities",
+      "fiscal_year": 2026,
+      "page": 48,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Net%20cash%20used%20in%20investing%20activities%20in%20fiscal",
+      "text": "Net cash used in investing activities in fiscal 2026 was $43.6 million, compared to net cash provided by investing activities of $36.6 million in fiscal 2025. During fiscal 2026, we received proceeds of $36.8 million from the sale of our North Carolina fabrication facility, proceeds of $21.5 million from the divestiture of our MEMS-based sensing solutions business and proceeds of $13.5 million from investments. During fiscal 2025, we received proceeds of $117.5 million from the divestiture of our SiC power device business and proceeds of $55.6 million from the divestiture of our assembly and test operations in China."
+     },
+     {
+      "id": "QRVO-2026-0017",
+      "section": "Item 1. Business",
+      "heading": "Raw Materials and Manufacturing",
+      "fiscal_year": 2026,
+      "page": 8,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=In%20fiscal%202026%2C%20our%20fabrication%20facilities%20for%20the",
+      "text": "A substantial portion of our revenue comes from multi-chip modules utilizing multiple semiconductor and acoustic material processing technologies. These products have varying degrees of complexity and contain semiconductors and other components that are manufactured internally or sourced from outside supply chain partners. These individual components are combined and assembled into various, miniaturized packages and tested to ensure compliance with customer specifications.\nIn fiscal 2026, our fabrication facilities for the production of BAW, GaAs, GaN and SAW wafers were located in North Carolina, Oregon and Texas. We also use multiple silicon-based process technologies, including SOI, SiGe and bulk CMOS, which are sourced from leading silicon foundries located throughout the world. We have a global supply chain and ship millions of units per day. In the fourth quarter of fiscal 2026, we completed the sale of our North Carolina fabrication facility and are operating under a short-term supply agreement with the buyer until we complete the transfer of SAW filter production to our Texas facility."
+     },
+     {
+      "id": "QRVO-2026-0279",
+      "section": "Item 8. Financial statements",
+      "heading": "Note 12. RESTRUCTURING",
+      "fiscal_year": 2026,
+      "page": 76,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20Company%20expects%20to%20incur%20additional%20charges%20associated",
+      "text": "(1) \"Other Operating Expense\" includes a gain on sale of the North Carolina fabrication facility.\nThe Company expects to incur additional charges associated with the 2026 Restructuring Initiatives of approximately $10.0 million to $20.0 million, primarily related to employee termination benefits.\nThe following table summarizes the liability activity related to the 2026 Restructuring Initiative (in thousands):"
+     },
+     {
+      "id": "QRVO-2026-0016",
+      "section": "Item 1. Business",
+      "heading": "Raw Materials and Manufacturing",
+      "fiscal_year": 2026,
+      "page": 8,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Our%20procurement%20and%20supply%20chain%20functions%20are%20centralized",
+      "text": "We purchase numerous raw materials and parts, such as silicon, passive components and substrates for our manufacturing processes. In our GaN and GaAs manufacturing operations, we use several raw materials, including GaN on silicon carbide (\"SiC\") wafers and GaAs wafers. In our acoustic filter manufacturing operations, raw materials include silicon, lithium niobate and lithium tantalate.\nOur procurement and supply chain functions are centralized and serve all three operating segments. We procure our materials, parts and supplies from a large number of sources through established purchase contracts with suppliers or on a purchase order basis. We enter into supply agreements, for certain items, to address short-term and long-term supply requirements. We routinely qualify additional manufacturing sites and sources of supply to reduce the risk of supply interruptions or price increases, and we continuously monitor our suppliers’ key performance indicators."
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-debt-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "debt",
+   "title": "Unrecorded purchase obligations",
+   "statement": "As of March 28, 2026, Qorvo has $524.3 million in purchase obligations, $508.7 million of which is due within the next twelve months, and these are not recorded as liabilities because the company has not received the related goods or services.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0174",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "CONTRACTUAL OBLIGATIONS",
+     "fiscal_year": 2026,
+     "page": 48,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=As%20of%20March%2028%2C%202026%2C%20our%20purchase%20obligations",
+     "text": "As of March 28, 2026, our purchase obligations were approximately $524.3 million, of which $508.7 million is due within the next twelve months. Our purchase obligations represent payments due related to the purchase of materials and manufacturing services, a majority of which are not recorded as liabilities in our Consolidated Balance Sheet because we had not received the related goods or services as of March 28, 2026.\nAs of March 28, 2026, our capital commitments were approximately $50.8 million, all of which are due within the next twelve months. Our capital commitments represent obligations for the purchase of equipment and software, a majority of which are not recorded as liabilities in our Consolidated Balance Sheet because we had not received the related goods or services as of March 28, 2026.\nFor details of other contractual obligations, such as leases, debt, retirement benefit plans and income taxes, refer to Note 8, Note 9, Note 10 and Note 13, respectively, of the Notes to Consolidated Financial Statements."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "cash",
+     "value": 524300.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "cash",
+     "value": 508700.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How many of the $508.7 million in near-term purchase obligations are for materials that have been delivered?",
+   "checks": [
+    {
+     "claim": "cash 524300 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,219.0 million). Probably a part of it",
+     "sec_value": 1219015000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "cash 508700 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,219.0 million). Probably a part of it",
+     "sec_value": 1219015000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "$524.3 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$508.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact figures and the reason for not recording as liabilities.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report purchase obligations current liabilities",
+     "Qorvo 2026 annual report long-term contracts settlement improvements"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-legal-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Patent obsolescence risk",
+   "statement": "The Company has approximately 2,700 patents with expiration dates between 2026 and 2044, but there is no guarantee that patented technology for products will not become obsolete before patents expire.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0028",
+     "section": "Item 1. Business",
+     "heading": "Intellectual Property",
+     "fiscal_year": 2026,
+     "page": 10,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Patent%20applications%20are%20filed%20within%20the%20U.S.%20and",
+     "text": "Patent applications are filed within the U.S. and in other strategic countries where we have a market presence. On occasion, some applications do not mature into patents for various reasons including rejections based on prior art. We have approximately 2,700 patents that have expiration dates between 2026 and 2044. We also continue to acquire patents through acquisitions or direct prosecution efforts and engage in licensing transactions to secure the right to use third-party patents. In view of our rapid innovation and product development and the comparative pace of governments’ patenting processes, there is no guarantee that patented technology for our products and services will not be obsolete before the related patents expire or are granted. However, we believe the duration and scope of our most relevant patents are sufficient to support our business, which as a whole is not significantly dependent on any particular patent or other IP right. As we expand our products and offerings, we also seek to expand our patent prosecution efforts to cover such products."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 2700.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How many patents have expired or are expiring in 2026?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages directly state the number of patents and the expiration range, and explicitly state that there is no guarantee technology won't become obsolete before patents expire.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report patent count for 2026-2044 expiration",
+     "Qorvo 2026 annual report patent obsolescence risk mitigation"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-related_parties-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "No new ethics code amendments",
+   "statement": "The Company has not adopted any new Code of Business Conduct and Ethics provisions that require disclosure under applicable law in fiscal 2026.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0341",
+     "section": "Item 10. Directors, executive officers and corporate governance",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 95,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20Company%20has%20adopted%20its%20%22Code%20of%20Business",
+     "text": "Information required by this Item may be found in our definitive proxy statement for our 2026 Annual Meeting of Stockholders under the captions \"Committees and Meetings,\" \"Corporate Governance,\" \"Executive Officers,\" \"Procedures for Director Nominations,\" \"Securities Trading Policy and Prohibition on Hedging and Pledging,\" and \"Proposal 1 - Election of Directors,\" and the information therein is incorporated herein by reference.\nThe Company has adopted its \"Code of Business Conduct and Ethics,\" and a copy is posted on the Company’s website at www.qorvo.com, on the \"Corporate Governance\" tab under the \"Investor Relations\" page. In the event that we amend any of the provisions of the Code of Business Conduct and Ethics that requires disclosure under applicable law, we intend to disclose such amendment on our website. Any waiver of the Code of Business Conduct and Ethics for any executive officer or director must be approved by the Board and will be promptly disclosed in accordance with applicable law."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 0.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Has the Company amended its Code of Business Conduct and Ethics in fiscal 2026?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passage states the company has adopted its Code of Business Conduct and Ethics and that amendments requiring disclosure under applicable law would be disclosed on their website, but does not indicate any new provisions were adopted in fiscal 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report code of business conduct amendments",
+     "Qorvo 2026 annual report ethics compliance improvements"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-suppliers-2",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "suppliers",
+   "title": "Increased third-party reliance",
+   "statement": "Qorvo has increased reliance on third parties for manufacturing due to recent divestitures of assembly and test operations in China and Costa Rica, and the sale of its North Carolina fabrication facility.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0067",
+     "section": "Item 1A. Risk factors",
+     "heading": "We depend heavily on third parties.",
+     "fiscal_year": 2026,
+     "page": 20,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20use%20of%20external%20suppliers%20involves%20a%20number",
+     "text": "We purchase numerous component parts, substrates and silicon-based products from external suppliers. We also utilize third parties for numerous services, including die processing, wafer bumping, assembly, test and tape and reel. Our recent efforts to consolidate our manufacturing footprint, including the divestitures of assembly and test operations in both China and Costa Rica, as well as the sale of our North Carolina fabrication facility, have increased our reliance on third parties.\nThe use of external suppliers involves a number of risks, including the possibility of material disruptions in the supply of key components and the lack of control over delivery schedules, capacity constraints, manufacturing yields, product quality and cost increases. Furthermore, supply chain disruptions and labor market constraints have created heightened risk that external suppliers may be unable to meet their obligations to us. If we experience any significant difficulty in obtaining the materials or services used in the conduct of our business, these supply challenges may result in loss of share at our customers or limit our ability to fully satisfy customer demand."
+    },
+    {
+     "id": "QRVO-2026-0134",
+     "section": "Item 2. Properties",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 38,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Our%20principal%20executive%20offices%20are%20located%20on%20our",
+     "text": "Our principal executive offices are located on our Greensboro, North Carolina campus, which also includes facilities for packaging, design, research and development, sales and support functions.\nThe following table sets forth our primary production facilities as of March 28, 2026:\nLocation Owned/Leased Primary Function Hillsboro, Oregon Owned Wafer fabrication Richardson, Texas Owned Wafer fabrication, assembly and test Nuremberg, Germany Leased Packaging and test\nIn the third quarter of fiscal 2026, we completed the sale of our Costa Rica facility. In the fourth quarter of fiscal 2026, we completed the sale of our North Carolina fabrication facility and are operating under a short-term supply agreement with the buyer until we complete the transfer of SAW filter production to our Texas facility.\nWe believe our properties have been well-maintained, are in sound operating condition and contain all equipment and facilities necessary to operate at present levels. While we believe all our facilities are suitable and adequate for our present purposes, we continually evaluate our business and facilities and may decide to expand, add or dispose of facilities in the future. The majority of our production facilities are shared by our operating segments."
+    }
+   ],
+   "figures": [],
+   "question": "What is the current percentage of Qorvo's manufacturing that is outsourced to third parties?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages explicitly state that divestitures of assembly and test operations in China and Costa Rica, and the sale of North Carolina fabrication facility have increased reliance on third parties for manufacturing.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report third party manufacturing percentage",
+     "Qorvo 2026 annual report supply chain risk mitigation initiatives"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-legal-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Unresolved legal matters not material",
+   "statement": "The Company is involved in legal proceedings and claims that have not been fully adjudicated, with the aggregate range of reasonably possible losses in excess of accrued liabilities being not material.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0276",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 11. COMMITMENTS AND CONTINGENT LIABILITIES",
+     "fiscal_year": 2026,
+     "page": 75,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20Company%20is%20involved%20in%20various%20legal%20proceedings",
+     "text": "The Company is involved in various legal proceedings and claims that have arisen in the ordinary course of business that have not been fully adjudicated. The Company accrues a liability for legal contingencies when it believes that it is both probable that a liability has been incurred, and the amount of the loss can be reasonably estimated. The Company regularly evaluates developments in its legal matters that could affect the amount of the previously accrued liability and records adjustments as appropriate. Although it is not possible to predict with certainty the outcome of the unresolved legal matters, it is the opinion of management that these matters will not, individually or in the aggregate, have a material adverse effect on the Company’s consolidated financial position or results of operations. The aggregate range of reasonably possible losses in excess of accrued liabilities, if any, associated with these unresolved legal matters is not material."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 0.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the specific amount of accrued liabilities for legal matters as of 2026?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages directly state that the Company has unresolved legal matters that are not material in aggregate.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2026 annual report: legal proceedings aggregate loss range",
+     "Qorvo 2026 annual report: accrued liabilities vs. legal claims"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "rejected": [
+  {
+   "id": "QRVO-2026-cash_flow-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "cash_flow",
+   "title": "Operating cash flow increase",
+   "statement": "Net cash provided by operating activities was $808.6 million in fiscal 2026, compared to $622.2 million in fiscal 2025.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0170",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Cash Flows from Operating Activities",
+     "fiscal_year": 2026,
+     "page": 48,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Net%20cash%20provided%20by%20operating%20activities%20was%20%24808.6",
+     "text": "Net cash provided by operating activities was $808.6 million in fiscal 2026, attributable to the effects of net income adjusted for non-cash items (which includes depreciation, intangible assets amortization, deferred income taxes, goodwill and intangible asset impairment, stock-based compensation expense and other non-cash items) and changes in working capital. The changes in working capital were driven by the decrease in inventories.\nNet cash provided by operating activities was $622.2 million in fiscal 2025, attributable to the effects of net income adjusted for non-cash items (which includes depreciation, intangible assets amortization, deferred income taxes, goodwill and intangible asset impairment, stock-based compensation expense and other non-cash items)."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "cash",
+     "value": 808.6,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "cash",
+     "value": 622.2,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did operating cash flow increase despite a decrease in inventories?",
+   "checks": [
+    {
+     "claim": "cash 808.6 millions, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,219.0 million). Probably a part of it",
+     "sec_value": 1219015000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "cash 622.2 millions, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,021.2 million). Probably a part of it",
+     "sec_value": 1021176000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "$808.6 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$622.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "rejected",
+    "reason": "The passages state the exact figures for fiscal 2026 and 2025 in thousands, matching the claim when converted to millions.",
+    "decided_by": "skeptic",
+    "routine": true,
+    "searches": [
+     "Qorvo 2026 annual report net cash from operations figure",
+     "Qorvo 2026 fiscal year operating cash flow trend analysis"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0200",
+      "section": "Item 8. Financial statements",
+      "heading": "(In thousands)",
+      "fiscal_year": 2026,
+      "page": 59,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Cash%20flows%20from%20operating%20activities%3A",
+      "text": "Fiscal Year\n2026 | 2025 | 2024\nCash flows from operating activities:\nNet income (loss) | $338,989 | $55,615 | $( 70,322 )\nAdjustments to reconcile net income (loss) to net cash provided by operating activities:\nDepreciation | 151,338 | 163,222 | 193,035\nIntangible assets amortization | 111,051 | 133,614 | 127,898\nDeferred income taxes | ( 39,384 ) | ( 84,737 ) | 19,405\nGoodwill and intangible asset impairment | 82,369 | 192,569 | 221,414\nStock-based compensation expense | 136,070 | 136,346 | 120,834\nOther, net | ( 13,421 ) | 31,966 | 78,521\nChanges in operating assets and liabilities:\nAccounts receivable, net | 3,154 | 26,807 | ( 105,776 )\nInventories | 86,616 | 18,188 | 92,909\nPrepaid expenses and other assets | ( 18,510 ) | ( 24,348 ) | ( 23,174 )\nAccounts payable | ( 4,886 ) | 7,178 | 89,139\nAccrued liabilities | ( 45,325 ) | ( 45,777 ) | 130,979\nIncome taxes payable and receivable | 942 | ( 4,103 ) | 8,681\nOther liabilities | 19,628 | 15,662 | ( 50,354 )\nNet cash provided by operating activities | 808,631 | 622,202 | 833,189\nCash flows from investing activities:\nPurchases of property and equipment | ( 129,070 ) | ( 137,600 ) | ( 127,230 )\nProceeds from sales of property and equipment | 51,711 | 7,059 | 49,548\nPurchases of businesses, net of cash acquired | — | ( 791 ) | ( 82,974 )\nProceeds from sales of businesses | 21,472 | 173,117 | 20,000\nOther investing activities | 12,287 | ( 5,230 ) | 4,186\nNet cash (used in) provided by investing activities | ( 43,600 ) | 36,555 | ( 136,470 )\nCash flows from financing activities:\nPayment and repurchase of debt | — | ( 439,124 ) | ( 58,309 )\nNet (payments) proceeds from purchase and sale of inventories subject to repurchase | ( 11,711 ) | 130,204 | —\nRepurchase of common stock, including transaction costs | ( 532,552 ) | ( 356,336 ) | ( 400,054 )\nProceeds from the issuance of common stock | 35,492 | 35,741 | 36,918\nTax withholding paid on behalf of employees for restricted stock units | ( 32,018 ) | ( 31,250 ) | ( 27,111 )\nOther financing activities | ( 25,737 ) | ( 23,597 ) | ( 11,018 )\nNet cash used in financing activities | ( 566,526 ) | ( 684,362 ) | ( 459,574 )\nEffect of exchange rate changes on cash, cash equivalents and restricted cash | ( 666 ) | ( 2,477 ) | 3,170\nNet increase (decrease) in cash, cash equivalents and restricted cash | 197,839 | ( 28,082 ) | 240,315\nCash, cash equivalents and restricted cash at the beginning of the period | 1,021,176 | 1,049,258 | 808,943\nCash, cash equivalents and restricted cash at the end of the period | $1,219,015 | $1,021,176 | $1,049,258\nReconciliation of cash, cash equivalents and restricted cash:\nCash and cash equivalents | $1,219,015 | $1,021,176 | $1,029,258\nRestricted cash included in \"Other current assets\" | — | — | 20,000\nTotal cash, cash equivalents and restricted cash | $1,219,015 | $1,021,176 | $1,049,258\nSupplemental disclosure of cash flow information:\nCash paid during the year for interest, net of amounts capitalized | $73,169 | $76,336 | $55,270\nCapital expenditures included in liabilities | $24,740 | $65,221 | $70,127"
+     }
+    ]
+   },
+   "change": null,
+   "attempt": 2,
+   "first_version": "Net cash provided by operating activities decreased from $622.2 million in fiscal 2025 to $808.6 million in fiscal 2026.",
+   "first_rejection": "decreased from $622.2 million in fiscal 2025 to $808.6 million. Wrong direction: this is a rise."
+  },
+  {
+   "id": "QRVO-2026-working_capital-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "working_capital",
+   "title": "Inventory decrease but cash flow increase",
+   "statement": "Inventories decreased from $641.0 million in fiscal 2025 to $553.7 million in fiscal 2026, but net cash provided by operating activities increased from $622.2 million in fiscal 2025 to $808.6 million in fiscal 2026, driven by the decrease in inventories.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0239",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 4. INVENTORIES",
+     "fiscal_year": 2026,
+     "page": 68,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=The%20components%20of%20inventories%2C%20net%20of%20reserves%2C%20are",
+     "text": "The components of inventories, net of reserves, are as follows (in thousands):\nMarch 28, 2026 | March 29, 2025\nRaw materials | $162,588 | $184,695\nWork in process | 265,250 | 322,814\nFinished goods | 125,880 | 133,483\nTotal inventories | $553,718 | $640,992"
+    },
+    {
+     "id": "QRVO-2026-0170",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Cash Flows from Operating Activities",
+     "fiscal_year": 2026,
+     "page": 48,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Net%20cash%20provided%20by%20operating%20activities%20was%20%24808.6",
+     "text": "Net cash provided by operating activities was $808.6 million in fiscal 2026, attributable to the effects of net income adjusted for non-cash items (which includes depreciation, intangible assets amortization, deferred income taxes, goodwill and intangible asset impairment, stock-based compensation expense and other non-cash items) and changes in working capital. The changes in working capital were driven by the decrease in inventories.\nNet cash provided by operating activities was $622.2 million in fiscal 2025, attributable to the effects of net income adjusted for non-cash items (which includes depreciation, intangible assets amortization, deferred income taxes, goodwill and intangible asset impairment, stock-based compensation expense and other non-cash items)."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "inventory",
+     "value": 640992.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "inventory",
+     "value": 553718.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "net_income",
+     "value": 808631.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "net_income",
+     "value": 622202.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did inventories decrease while net cash provided by operating activities increased?",
+   "checks": [
+    {
+     "claim": "inventory 640992 thousands, fiscal 2025",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $641.0 million",
+     "sec_value": 640992000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "inventory 553718 thousands, fiscal 2026",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $553.7 million",
+     "sec_value": 553718000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "net income 808631 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($339.0 million). Probably a part of it",
+     "sec_value": 338989000.0,
+     "sec_tag": "NetIncomeLoss"
+    },
+    {
+     "claim": "net income 622202 thousands, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($55.6 million). Probably a part of it",
+     "sec_value": 55615000.0,
+     "sec_tag": "NetIncomeLoss"
+    },
+    {
+     "claim": "$640,992 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$553,718 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$622.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$808.6 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "rejected",
+    "reason": "The passages confirm both inventory figures and net cash provided by operating activities with the exact numbers and years stated in the claim. The cause (decrease in inventories) is explicitly stated on page 48.",
+    "decided_by": "skeptic",
+    "routine": true,
+    "searches": [
+     "Qorvo 2026 annual report: inventories figure for fiscal 2026",
+     "Qorvo 2026 annual report: net cash from operations fiscal 2026"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2026-0200",
+      "section": "Item 8. Financial statements",
+      "heading": "(In thousands)",
+      "fiscal_year": 2026,
+      "page": 59,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Cash%20flows%20from%20operating%20activities%3A",
+      "text": "Fiscal Year\n2026 | 2025 | 2024\nCash flows from operating activities:\nNet income (loss) | $338,989 | $55,615 | $( 70,322 )\nAdjustments to reconcile net income (loss) to net cash provided by operating activities:\nDepreciation | 151,338 | 163,222 | 193,035\nIntangible assets amortization | 111,051 | 133,614 | 127,898\nDeferred income taxes | ( 39,384 ) | ( 84,737 ) | 19,405\nGoodwill and intangible asset impairment | 82,369 | 192,569 | 221,414\nStock-based compensation expense | 136,070 | 136,346 | 120,834\nOther, net | ( 13,421 ) | 31,966 | 78,521\nChanges in operating assets and liabilities:\nAccounts receivable, net | 3,154 | 26,807 | ( 105,776 )\nInventories | 86,616 | 18,188 | 92,909\nPrepaid expenses and other assets | ( 18,510 ) | ( 24,348 ) | ( 23,174 )\nAccounts payable | ( 4,886 ) | 7,178 | 89,139\nAccrued liabilities | ( 45,325 ) | ( 45,777 ) | 130,979\nIncome taxes payable and receivable | 942 | ( 4,103 ) | 8,681\nOther liabilities | 19,628 | 15,662 | ( 50,354 )\nNet cash provided by operating activities | 808,631 | 622,202 | 833,189\nCash flows from investing activities:\nPurchases of property and equipment | ( 129,070 ) | ( 137,600 ) | ( 127,230 )\nProceeds from sales of property and equipment | 51,711 | 7,059 | 49,548\nPurchases of businesses, net of cash acquired | — | ( 791 ) | ( 82,974 )\nProceeds from sales of businesses | 21,472 | 173,117 | 20,000\nOther investing activities | 12,287 | ( 5,230 ) | 4,186\nNet cash (used in) provided by investing activities | ( 43,600 ) | 36,555 | ( 136,470 )\nCash flows from financing activities:\nPayment and repurchase of debt | — | ( 439,124 ) | ( 58,309 )\nNet (payments) proceeds from purchase and sale of inventories subject to repurchase | ( 11,711 ) | 130,204 | —\nRepurchase of common stock, including transaction costs | ( 532,552 ) | ( 356,336 ) | ( 400,054 )\nProceeds from the issuance of common stock | 35,492 | 35,741 | 36,918\nTax withholding paid on behalf of employees for restricted stock units | ( 32,018 ) | ( 31,250 ) | ( 27,111 )\nOther financing activities | ( 25,737 ) | ( 23,597 ) | ( 11,018 )\nNet cash used in financing activities | ( 566,526 ) | ( 684,362 ) | ( 459,574 )\nEffect of exchange rate changes on cash, cash equivalents and restricted cash | ( 666 ) | ( 2,477 ) | 3,170\nNet increase (decrease) in cash, cash equivalents and restricted cash | 197,839 | ( 28,082 ) | 240,315\nCash, cash equivalents and restricted cash at the beginning of the period | 1,021,176 | 1,049,258 | 808,943\nCash, cash equivalents and restricted cash at the end of the period | $1,219,015 | $1,021,176 | $1,049,258\nReconciliation of cash, cash equivalents and restricted cash:\nCash and cash equivalents | $1,219,015 | $1,021,176 | $1,029,258\nRestricted cash included in \"Other current assets\" | — | — | 20,000\nTotal cash, cash equivalents and restricted cash | $1,219,015 | $1,021,176 | $1,049,258\nSupplemental disclosure of cash flow information:\nCash paid during the year for interest, net of amounts capitalized | $73,169 | $76,336 | $55,270\nCapital expenditures included in liabilities | $24,740 | $65,221 | $70,127"
+     }
+    ]
+   },
+   "change": null,
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2026-controls-1",
+   "company": "QRVO",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "controls",
+   "title": "Effective controls",
+   "statement": "The Company's internal control over financial reporting was effective as of March 28, 2026, with no changes in internal control that materially affected reporting during the quarter ended March 28, 2026.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "QRVO-2026-0337",
+     "section": "Item 9A. Controls and procedures",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 93,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=Management%20assessed%20the%20effectiveness%20of%20our%20internal%20control",
+     "text": "Management assessed the effectiveness of our internal control over financial reporting as of March 28, 2026. Management based this assessment on criteria for effective internal control over financial reporting described in Internal Control-Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (\"COSO\").\nBased on this assessment, management concluded that the Company's internal control over financial reporting was effective as of March 28, 2026, based on the criteria in the Internal Control-Integrated Framework (2013) issued by the COSO.\nErnst & Young LLP, an independent registered public accounting firm, has issued an unqualified opinion on the effectiveness of the Company’s internal control over financial reporting, as of March 28, 2026, which is included in this Annual Report on Form 10-K under Part II, Item 8, \"Financial Statements and Supplementary Data.\"\n(c) Changes in internal control over financial reporting\nThere were no changes in our Company's internal control over financial reporting during the quarter ended March 28, 2026 that have materially affected, or are reasonably likely to materially affect, our internal control over financial reporting."
+    },
+    {
+     "id": "QRVO-2026-0335",
+     "section": "Item 9A. Controls and procedures",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 93,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm#:~:text=As%20of%20the%20end%20of%20the%20period%20covered",
+     "text": "As of the end of the period covered by this report, the Company’s management, including our Chief Executive Officer and Chief Financial Officer, evaluated the effectiveness of the Company’s disclosure controls and procedures in accordance with Rule 13a-15 under the Exchange Act. Based on this evaluation, our Chief Executive Officer and Chief Financial Officer concluded that the Company’s disclosure controls and procedures were effective, as of such date, to enable the Company to record, process, summarize and report in a timely manner the information that the Company is required to disclose in its Exchange Act reports. Our Chief Executive Officer and Chief Financial Officer also concluded that the Company’s disclosure controls and procedures were effective, as of the end of the period covered by this report, in ensuring that information required to be disclosed by the Company in the reports that it files or submits under the Exchange Act is accumulated and communicated to the Company’s management, including our Chief Executive Officer and Chief Financial Officer, as appropriate, to allow timely decisions regarding required disclosure.\n(b) Management's assessment of internal control over financial reporting"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Is the internal control over financial reporting effective for the entire fiscal year 2026, or only as of March 28, 2026?",
+   "checks": [],
+   "verdict": {
+    "label": "rejected",
+    "reason": "Page 93 states management concluded internal control was effective as of March 28, 2026, and page 93 also states there were no changes in internal control that materially affected reporting during the quarter ended March 28, 2026.",
+    "decided_by": "skeptic",
+    "routine": true,
+    "searches": [
+     "Qorvo 2026 annual report effective internal control date",
+     "Qorvo 2026 annual report material control changes"
+    ],
+    "counter_evidence": []
+   },
+   "change": null,
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "gone": [
+  {
+   "id": "QRVO-2025-suppliers-1",
+   "company": "QRVO",
+   "fiscal_year": 2025,
+   "agent": "risk",
+   "topic": "suppliers",
+   "title": "High cost charges from supplier agreements",
+   "statement": "In fiscal 2023, Qorvo recorded $181.0 million in charges to 'Cost of goods sold' due to minimum purchase commitments exceeding forecasted demand from a long-term capacity reservation agreement with a foundry supplier, and in fiscal 2024, they recorded $38.4 million in charges to 'Cost of goods sold' primarily due to a contract termination fee.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "QRVO-2025-0060",
+     "section": "Item 1A. Risk factors",
+     "heading": "If we experience poor manufacturing yields, our operating results may suffer.",
+     "fiscal_year": 2025,
+     "page": 19,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000160477825000041/rfmd-20250329.htm#:~:text=In%20fiscal%202022%2C%20amidst%20industry-wide%20supply%20constraints%2C%20we",
+     "text": "In fiscal 2022, amidst industry-wide supply constraints, we entered into a long-term capacity reservation agreement with a foundry supplier to purchase a certain number of silicon wafers for each year over a term of five years. In periods subsequent to fiscal 2022, we experienced unexpectedly weakened demand for 5G handsets in China and EMEA resulting, in part, from measures taken in China to control the COVID-19 pandemic, and the war in Ukraine. As a result, the minimum purchase commitments in the agreement exceeded our forecasted demand and we recorded total charges of $181.0 million to \"Cost of goods sold\" over the course of fiscal 2023 based on the actual and estimated purchase shortfalls. During fiscal 2024, the agreement was terminated effective December 31, 2023, and we are no longer obligated to order silicon wafers from the foundry supplier. Total charges of $38.4 million were recorded to \"Cost of goods sold\" in fiscal 2024, primarily due to a contract termination fee. Future circumstances may warrant us to enter into similar agreements, and to the extent management's estimates of anticipated future demand are incorrect, we may incur charges which would have a negative impact on our gross margin and other operating results."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 181000000.0,
+     "unit": "dollars",
+     "fiscal_year": 2023
+    },
+    {
+     "metric": "other",
+     "value": 38400000.0,
+     "unit": "dollars",
+     "fiscal_year": 2024
+    }
+   ],
+   "question": "What is the current status of the long-term capacity reservation agreement with the foundry supplier after termination in December 2023?",
+   "checks": [
+    {
+     "claim": "$181.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$38.4 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 19 and page 71 confirm the exact figures and causes for both fiscal years. page 19 states the $181.0 million charge in fiscal 2023 due to purchase shortfalls and the $38.4 million charge in fiscal 2024 from a contract termination fee.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2023 cost of goods sold charges for minimum purchase commitments",
+     "Qorvo 2024 contract termination fees in cost of goods sold"
+    ],
+    "counter_evidence": [
+     {
+      "id": "QRVO-2025-0263",
+      "section": "Item 8. Financial statements",
+      "heading": "Note 12. RESTRUCTURING",
+      "fiscal_year": 2025,
+      "page": 71,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000160477825000041/rfmd-20250329.htm#:~:text=The%20following%20tables%20summarize%2C%20by%20fiscal%20year%2C%20the",
+      "text": "The following tables summarize, by fiscal year, the charges resulting from the 2024 Restructuring Initiative (in thousands):\nFiscal 2025\nCost of Goods Sold | Other Operating Expense | Total\nContract termination and other costs | $— | $4,309 | $4,309\nAsset impairment costs | 1,754 | 5,718 | 7,472\nOne-time employee termination benefits | — | 6,484 | 6,484\nTotal | $1,754 | $16,511 | $18,265\nFiscal 2024\nCost of Goods Sold | Other Operating Expense | Total\nContract termination and other costs | $— | $7,213 | $7,213\nAsset impairment costs | 1,213 | 35,733 | 36,946\nOne-time employee termination benefits | — | 8,887 | 8,887\nTotal | $1,213 | $51,833 | $53,046"
+     }
+    ]
+   },
+   "change": {
+    "label": "gone",
+    "basis": "This year's report has no passage like it",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "QRVO-2025-legal-2",
+   "company": "QRVO",
+   "fiscal_year": 2025,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Restructuring costs",
+   "statement": "Qorvo has $6.4 million in termination costs, $27.7 million in ongoing contract costs, and $15.8 million in software asset impairments related to restructuring actions in Q3 2025.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "QRVO-2025-0257",
+     "section": "Item 8. Financial statements",
+     "heading": "Note 12. RESTRUCTURING",
+     "fiscal_year": 2025,
+     "page": 70,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1604778/000160477825000041/rfmd-20250329.htm#:~:text=In%20addition%2C%20the%20Company%20took%20actions%20in%20the",
+     "text": "In addition, the Company took actions in the third quarter of fiscal 2025 to streamline its manufacturing footprint and reduce operating expenses, which included workforce reductions primarily targeting the Company's mass-market Android business and the cancellation of certain multiyear projects to update the Company's core business systems. In accordance with ASC 420, \"Exit or Disposal Cost Obligations,\" the Company recorded $6.4 million related to the termination of a contract before the end of its term, $27.7 million for costs that will continue to be incurred under a contract for its remaining term without economic benefit to the Company and asset impairments of $15.8 million related to the write-off of capitalized software costs in accordance with ASC 360 (all of which are included in \"Other operating expense\" in the Consolidated Statement of Operations)."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 6.4,
+     "unit": "millions",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 27.7,
+     "unit": "millions",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 15.8,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "How will these restructuring costs affect Qorvo's financial flexibility and future capital allocation?",
+   "checks": [
+    {
+     "claim": "$6.4 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$27.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$15.8 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages explicitly state the exact figures and Q3 2025 timing for all three costs as part of restructuring actions.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Qorvo 2025 annual report termination costs Q3 2025",
+     "Qorvo 2025 annual report software asset impairments Q3 2:15"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "gone",
+    "basis": "This year's report has no passage like it",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "key_figures": [
+  {
+   "metric": "revenue",
+   "label": "Revenue",
+   "current": 3678517000.0,
+   "previous": 3718971000.0,
+   "change_pct": -1.1
+  },
+  {
+   "metric": "gross_profit",
+   "label": "Gross profit",
+   "current": 1688102000.0,
+   "previous": 1535589000.0,
+   "change_pct": 9.9
+  },
+  {
+   "metric": "operating_income",
+   "label": "Operating income",
+   "current": 411424000.0,
+   "previous": 95527000.0,
+   "change_pct": 330.7
+  },
+  {
+   "metric": "net_income",
+   "label": "Net income",
+   "current": 338989000.0,
+   "previous": 55615000.0,
+   "change_pct": 509.5
+  },
+  {
+   "metric": "operating_cash_flow",
+   "label": "Operating cash flow",
+   "current": 808631000.0,
+   "previous": 622202000.0,
+   "change_pct": 30.0
+  },
+  {
+   "metric": "inventory",
+   "label": "Inventory",
+   "current": 553718000.0,
+   "previous": 640992000.0,
+   "change_pct": -13.6
+  },
+  {
+   "metric": "long_term_debt",
+   "label": "Long-term debt",
+   "current": 1549154000.0,
+   "previous": 1549215000.0,
+   "change_pct": -0.0
+  },
+  {
+   "metric": "cash",
+   "label": "Cash",
+   "current": 1219015000.0,
+   "previous": 1021176000.0,
+   "change_pct": 19.4
+  }
+ ],
+ "notes": [],
+ "usage": {
+  "calls": 70,
+  "input_tokens": 142583,
+  "output_tokens": 16767,
+  "cost_usd": 0.0,
+  "tool_calls": 135,
+  "seconds": 2148.2952108000754
+ }
+}

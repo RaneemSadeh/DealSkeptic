@@ -1,0 +1,45 @@
+# docker compose up                  the app on http://localhost:8000
+# docker compose --profile https up  the same, behind HTTPS on SITE_ADDRESS
+services:
+  mcp:
+    build: .
+    image: dealskeptic
+    command: dealskeptic mcp
+    env_file: [{ path: .env, required: false }]
+    environment:
+      MCP_HOST: 0.0.0.0
+      MCP_ALLOWED_HOSTS: mcp:9000
+    volumes: ["./data:/app/data"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('127.0.0.1', 9000), 3)"]
+      interval: 10s
+      retries: 12
+    restart: unless-stopped
+
+  app:
+    image: dealskeptic
+    command: dealskeptic serve
+    env_file: [{ path: .env, required: false }]
+    environment:
+      API_HOST: 0.0.0.0
+      MCP_URL: http://mcp:9000/mcp
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["./runs:/app/runs"]
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      mcp: { condition: service_healthy }
+    restart: unless-stopped
+
+  proxy:
+    image: caddy:2
+    profiles: [https]
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-localhost}
+    ports: ["80:80", "443:443"]
+    volumes: ["./deploy/Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data"]
+    depends_on: [app]
+    restart: unless-stopped
+
+volumes:
+  caddy:

@@ -1,0 +1,140 @@
+{
+ "what": "Every claim of the three example reports, read against the text of the filings. 'Not backed' means that at least one fact or conclusion is wrong or is not in the cited passages.",
+ "read_by": "Claude (AI assistant), on 2026-12-25. Not yet reviewed by a person.",
+ "total": {
+  "first_drafts": 59,
+  "first_drafts_not_backed": 18,
+  "in_report": 50,
+  "in_report_not_backed": 12
+ },
+ "by_company": {
+  "CRUS": {
+   "first_drafts": 19,
+   "first_drafts_not_backed": 5,
+   "in_report": 16,
+   "in_report_not_backed": 4
+  },
+  "SWKS": {
+   "first_drafts": 21,
+   "first_drafts_not_backed": 4,
+   "in_report": 19,
+   "in_report_not_backed": 2
+  },
+  "QRVO": {
+   "first_drafts": 19,
+   "first_drafts_not_backed": 9,
+   "in_report": 15,
+   "in_report_not_backed": 6
+  }
+ },
+ "not_backed": [
+  {
+   "id": "CRUS-2026-one_off-1",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says the company recorded a $168.3 million tax adjustment. The report says the IRS asserted it and the company disputes it."
+  },
+  {
+   "id": "CRUS-2026-one_off-2",
+   "stopped_by": "code",
+   "in_final_report": false,
+   "why": "Said $382 million. The table is in thousands, so it is $382 thousand."
+  },
+  {
+   "id": "CRUS-2026-suppliers-1",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Links the $14.7 million balance to the reservation fee. It is the balance of a separate wafer prepayment. The fee balance is $6.7 million."
+  },
+  {
+   "id": "CRUS-2026-debt-2",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Concludes that foreign cash is hard to reach. The passage says these earnings can be distributed without tax consequence."
+  },
+  {
+   "id": "CRUS-2026-legal-2",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says pending legal matters could be material. The report says management does not believe any pending matter could be."
+  },
+  {
+   "id": "SWKS-2026-cash_flow-1",
+   "stopped_by": "skeptic",
+   "in_final_report": false,
+   "why": "Said cash flow fell by $470.8 million. The report says $750.9 million. Corrected on the second try."
+  },
+  {
+   "id": "SWKS-2026-working_capital-1",
+   "stopped_by": "code",
+   "in_final_report": false,
+   "why": "Invented sales figures of $10.2 billion and $11.2 billion."
+  },
+  {
+   "id": "SWKS-2026-working_capital-2",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says receivables are hard to collect because of longer collection periods. The report lists these as two separate general risks."
+  },
+  {
+   "id": "SWKS-2026-legal-1",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says the company was named in the class action in fiscal 2026. It was filed on March 4, 2025, which is fiscal 2025."
+  },
+  {
+   "id": "QRVO-2026-customers-1",
+   "stopped_by": "code",
+   "in_final_report": false,
+   "why": "Said Apple's share went down from 47% to 50%. Corrected on the second try."
+  },
+  {
+   "id": "QRVO-2026-customers-2",
+   "stopped_by": "code",
+   "in_final_report": false,
+   "why": "Said the top two customers' share went down from 57% to 59%. Corrected on the second try, then dropped as a duplicate."
+  },
+  {
+   "id": "QRVO-2026-cash_flow-1",
+   "stopped_by": "code",
+   "in_final_report": false,
+   "why": "Said cash flow decreased from $622.2 million to $808.6 million. Corrected on the second try, then dropped as good news."
+  },
+  {
+   "id": "QRVO-2026-earnings-1",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Gives $9.9 million and $15.4 million as the operating loss of the CSG segment. They belong to one business inside it."
+  },
+  {
+   "id": "QRVO-2026-earnings-2",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Names global minimum taxes and GILTI as the cause of the rise in tax. The report lists them as components, not as the cause. The skeptic had rejected a first version with another cause."
+  },
+  {
+   "id": "QRVO-2026-one_off-1",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Compares with $96.5 million for fiscal 2025. That is one of two impairments. The SEC total is $144.2 million."
+  },
+  {
+   "id": "QRVO-2026-related_parties-1",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says no related party transactions were disclosed. The passage only says where to find that information."
+  },
+  {
+   "id": "QRVO-2026-related_parties-2",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says no new ethics code provisions were adopted. The passage does not say so."
+  },
+  {
+   "id": "QRVO-2026-debt-2",
+   "stopped_by": null,
+   "in_final_report": true,
+   "why": "Says the purchase obligations are not recorded as liabilities. The report says a majority of them are not."
+  }
+ ]
+}

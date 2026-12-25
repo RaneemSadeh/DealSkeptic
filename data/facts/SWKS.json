@@ -1,0 +1,358 @@
+{
+ "ticker": "SWKS",
+ "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004127.json",
+ "metrics": {
+  "revenue": {
+   "2025-10-03": {
+    "value": 4086900000,
+    "unit": "USD",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 3959600000,
+    "unit": "USD",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "gross_profit": {
+   "2025-10-03": {
+    "value": 1682100000,
+    "unit": "USD",
+    "tag": "GrossProfit",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 1614900000,
+    "unit": "USD",
+    "tag": "GrossProfit",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "operating_income": {
+   "2025-10-03": {
+    "value": 500000000,
+    "unit": "USD",
+    "tag": "OperatingIncomeLoss",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 216700000,
+    "unit": "USD",
+    "tag": "OperatingIncomeLoss",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "net_income": {
+   "2025-10-03": {
+    "value": 477100000,
+    "unit": "USD",
+    "tag": "NetIncomeLoss",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 172100000,
+    "unit": "USD",
+    "tag": "NetIncomeLoss",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "operating_cash_flow": {
+   "2025-10-03": {
+    "value": 1300800000,
+    "unit": "USD",
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 549900000,
+    "unit": "USD",
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "capital_expenditure": {
+   "2025-10-03": {
+    "value": 195000000,
+    "unit": "USD",
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 320600000,
+    "unit": "USD",
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "cash": {
+   "2025-10-03": {
+    "value": 1161300000,
+    "unit": "USD",
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 2606100000,
+    "unit": "USD",
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "inventory": {
+   "2025-10-03": {
+    "value": 754700000,
+    "unit": "USD",
+    "tag": "InventoryNet",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 1070000000,
+    "unit": "USD",
+    "tag": "InventoryNet",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "receivables": {
+   "2025-10-03": {
+    "value": 598100000,
+    "unit": "USD",
+    "tag": "ReceivablesNetCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 494700000,
+    "unit": "USD",
+    "tag": "ReceivablesNetCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "payables": {
+   "2025-10-03": {
+    "value": 236000000,
+    "unit": "USD",
+    "tag": "AccountsPayableCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 301800000,
+    "unit": "USD",
+    "tag": "AccountsPayableCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "long_term_debt": {
+   "2025-10-03": {
+    "value": 496400000,
+    "unit": "USD",
+    "tag": "LongTermDebt",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 2472800000,
+    "unit": "USD",
+    "tag": "LongTermDebt",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "goodwill": {
+   "2025-10-03": {
+    "value": 2176700000,
+    "unit": "USD",
+    "tag": "Goodwill",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 2176700000,
+    "unit": "USD",
+    "tag": "Goodwill",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "goodwill_impairment": {
+   "2025-10-03": {
+    "value": 0,
+    "unit": "USD",
+    "tag": "GoodwillImpairmentLoss",
+    "filed": "2025-11-07",
+    "accession": "0000004127-25-000085"
+   },
+   "2026-10-02": {
+    "value": 0,
+    "unit": "USD",
+    "tag": "GoodwillImpairmentLoss",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "restructuring": {
+   "2025-10-03": {
+    "value": 24200000,
+    "unit": "USD",
+    "tag": "RestructuringCharges",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 124200000,
+    "unit": "USD",
+    "tag": "RestructuringCharges",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "research_and_development": {
+   "2025-10-03": {
+    "value": 785500000,
+    "unit": "USD",
+    "tag": "ResearchAndDevelopmentExpense",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 837000000,
+    "unit": "USD",
+    "tag": "ResearchAndDevelopmentExpense",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "stock_compensation": {
+   "2025-10-03": {
+    "value": 232400000,
+    "unit": "USD",
+    "tag": "ShareBasedCompensation",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 218400000,
+    "unit": "USD",
+    "tag": "ShareBasedCompensation",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "interest_expense": {
+   "2025-10-03": {
+    "value": 27100000,
+    "unit": "USD",
+    "tag": "InterestExpense",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 41300000,
+    "unit": "USD",
+    "tag": "InterestExpense",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "income_tax": {
+   "2025-10-03": {
+    "value": 49600000,
+    "unit": "USD",
+    "tag": "IncomeTaxExpenseBenefit",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 41600000,
+    "unit": "USD",
+    "tag": "IncomeTaxExpenseBenefit",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "share_buybacks": {
+   "2025-10-03": {
+    "value": 830200000,
+    "unit": "USD",
+    "tag": "PaymentsForRepurchaseOfCommonStock",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 114500000,
+    "unit": "USD",
+    "tag": "PaymentsForRepurchaseOfCommonStock",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "current_assets": {
+   "2025-10-03": {
+    "value": 3077000000,
+    "unit": "USD",
+    "tag": "AssetsCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 4684400000,
+    "unit": "USD",
+    "tag": "AssetsCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "current_liabilities": {
+   "2025-10-03": {
+    "value": 1323200000,
+    "unit": "USD",
+    "tag": "LiabilitiesCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 934600000,
+    "unit": "USD",
+    "tag": "LiabilitiesCurrent",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  },
+  "equity": {
+   "2025-10-03": {
+    "value": 5757100000,
+    "unit": "USD",
+    "tag": "StockholdersEquity",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   },
+   "2026-10-02": {
+    "value": 5715700000,
+    "unit": "USD",
+    "tag": "StockholdersEquity",
+    "filed": "2026-11-10",
+    "accession": "0000004127-26-000055"
+   }
+  }
+ }
+}

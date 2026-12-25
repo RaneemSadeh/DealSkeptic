@@ -1,0 +1,38 @@
+{
+  "industry": "Radio-frequency and mixed-signal semiconductors",
+  "companies": [
+    {
+      "ticker": "CRUS",
+      "name": "Cirrus Logic",
+      "cik": "0000772406",
+      "role": "tuning",
+      "table_unit": "thousands",
+      "filings": [
+        {"fiscal_year": 2026, "period_end": "2026-03-28", "filed": "2026-05-21", "file": "crus-20260328", "url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm"},
+        {"fiscal_year": 2025, "period_end": "2025-03-29", "filed": "2025-05-23", "file": "crus-20250329", "url": "https://www.sec.gov/Archives/edgar/data/772406/000077240625000014/crus-20250329.htm"}
+      ]
+    },
+    {
+      "ticker": "SWKS",
+      "name": "Skyworks Solutions",
+      "cik": "0000004127",
+      "role": "tuning",
+      "table_unit": "millions",
+      "filings": [
+        {"fiscal_year": 2026, "period_end": "2026-10-02", "filed": "2026-11-10", "file": "swks-20261002", "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm"},
+        {"fiscal_year": 2025, "period_end": "2025-10-03", "filed": "2025-11-07", "file": "swks-20251003", "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm"}
+      ]
+    },
+    {
+      "ticker": "QRVO",
+      "name": "Qorvo",
+      "cik": "0001604778",
+      "role": "held_out",
+      "table_unit": "thousands",
+      "filings": [
+        {"fiscal_year": 2026, "period_end": "2026-03-28", "filed": "2026-05-08", "file": "rfmd-20260328", "url": "https://www.sec.gov/Archives/edgar/data/1604778/000162828026032873/rfmd-20260328.htm"},
+        {"fiscal_year": 2025, "period_end": "2025-03-29", "filed": "2025-05-19", "file": "rfmd-20250329", "url": "https://www.sec.gov/Archives/edgar/data/1604778/000160477825000041/rfmd-20250329.htm"}
+      ]
+    }
+  ]
+}

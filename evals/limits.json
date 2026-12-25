@@ -1,0 +1,5 @@
+{
+  "min_planted_caught": 18,
+  "max_true_rejected": 2,
+  "min_known_risks_found": 0.65
+}

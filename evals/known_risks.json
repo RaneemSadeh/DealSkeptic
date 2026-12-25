@@ -1,0 +1,287 @@
+{
+  "about": "Real red flags in each fiscal 2026 report, written from the filings before the agents existed. 'match' holds patterns: a finding counts when all of them appear in it. 'topic' is the usual home of the risk; a finding under another topic still counts.",
+  "risks": [
+    {
+      "id": "K01",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "risk": "One customer, Apple, is 91% of sales, up from 89% and 87%",
+      "match": [
+        "apple",
+        "91"
+      ],
+      "evidence_quote": "represented approximately 91 percent, 89 percent"
+    },
+    {
+      "id": "K02",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "risk": "Sales depend on the smartphone market",
+      "match": [
+        "smartphone"
+      ],
+      "evidence_quote": null
+    },
+    {
+      "id": "K03",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "suppliers",
+      "risk": "Committed to buy about $180 million of wafers from GlobalFoundries, under an agreement that ends in 2026",
+      "match": [
+        "global\\s?foundries"
+      ],
+      "evidence_quote": "remaining purchase obligation to be approximately $180 million"
+    },
+    {
+      "id": "K04",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "risk": "Unconditional purchase commitments of $354.2 million, $322.2 million of it due in fiscal 2027",
+      "match": [
+        "354[.,]2|322[.,]2"
+      ],
+      "evidence_quote": "354,230"
+    },
+    {
+      "id": "K05",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "risk": "Profit was helped by a drop in the effective tax rate, from 25.5% to 16.6%",
+      "match": [
+        "16\\.6|effective tax rate"
+      ],
+      "evidence_quote": "yielding an effective tax rate of 16.6 percent"
+    },
+    {
+      "id": "K06",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "risk": "Customers can cancel or change orders at short notice",
+      "match": [
+        "cancel|short notice|purchase orders"
+      ],
+      "evidence_quote": null
+    },
+    {
+      "id": "K07",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "strategic",
+      "risk": "99% of sales are international, so tariffs and export rules matter",
+      "match": [
+        "tariff|export|international sales"
+      ],
+      "evidence_quote": "representing 99 percent of net sales"
+    },
+    {
+      "id": "K08",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "risk": "Apple is 61% of revenue",
+      "match": [
+        "apple",
+        "61"
+      ],
+      "evidence_quote": "in the aggregate accounted for 61%, 67%, and 69%"
+    },
+    {
+      "id": "K09",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "risk": "Revenue fell 3.1% after losing market share at a significant customer",
+      "match": [
+        "market share|3\\.1"
+      ],
+      "evidence_quote": "decrease in market share at a significant customer"
+    },
+    {
+      "id": "K10",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "risk": "Net income fell from $477.1 million to $172.1 million",
+      "match": [
+        "net income",
+        "172\\.1|64"
+      ],
+      "evidence_quote": null
+    },
+    {
+      "id": "K11",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "risk": "Operating cash flow fell from $1,300.8 million to $549.9 million",
+      "match": [
+        "549\\.9|750\\.9"
+      ],
+      "evidence_quote": "The $750.9 million decrease in cash provided by operating activities"
+    },
+    {
+      "id": "K12",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "working_capital",
+      "risk": "Inventory rose from $754.7 million to $1,070.0 million, with finished goods nearly doubling",
+      "match": [
+        "inventor",
+        "1,?070|317\\.7|754\\.7"
+      ],
+      "evidence_quote": "Finished goods | 317.7 | 169.3"
+    },
+    {
+      "id": "K13",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "risk": "Issued $2.0 billion of new notes to help pay for Qorvo",
+      "match": [
+        "2,?000\\.0|2\\.0 billion|\\$2 billion|2,?472\\.8|2028 notes"
+      ],
+      "evidence_quote": "aggregate of $2,000.0 million in senior notes"
+    },
+    {
+      "id": "K14",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "strategic",
+      "risk": "Bought Qorvo just after year end: integration, goodwill and assumed debt are not in these results",
+      "match": [
+        "qorvo"
+      ],
+      "evidence_quote": "Qorvo stockholders received approximately $2.9 billion in cash"
+    },
+    {
+      "id": "K15",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "legal",
+      "risk": "Securities class action goes on after the motion to dismiss was denied in May 2026",
+      "match": [
+        "class action|motion to dismiss|securities"
+      ],
+      "evidence_quote": "the Court denied the Company’s motion to dismiss"
+    },
+    {
+      "id": "K16",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "risk": "Restructuring and impairment charges jumped to $124.2 million from $24.2 million",
+      "match": [
+        "124\\.2"
+      ],
+      "evidence_quote": "$124.2 | 413.2%"
+    },
+    {
+      "id": "K17",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "risk": "Quarterly dividends were stopped in July 2026",
+      "match": [
+        "dividend"
+      ],
+      "evidence_quote": "decided not to declare quarterly cash dividends"
+    },
+    {
+      "id": "K18",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "risk": "Apple is about 50% of revenue, up from 47%; Samsung is another 10%",
+      "match": [
+        "apple",
+        "50"
+      ],
+      "evidence_quote": "approximately 50%, 47% and 46% of total revenue"
+    },
+    {
+      "id": "K19",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "risk": "Impairment of $82.4 million after forecasts for one CSG unit were cut",
+      "match": [
+        "impairment",
+        "82[.,]|36[.,]5|45[.,]9|forecast"
+      ],
+      "evidence_quote": "impairments of goodwill and intangible assets (developed technology) of approximately $36.5 million"
+    },
+    {
+      "id": "K20",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "risk": "Restructuring charges in every recent year, with another $10 to $20 million expected",
+      "match": [
+        "restructuring"
+      ],
+      "evidence_quote": "additional charges associated with the 2026 Restructuring Initiatives"
+    },
+    {
+      "id": "K21",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "strategic",
+      "risk": "Merger with Skyworks still needs approval; the FTC made a second request, and break fees apply",
+      "match": [
+        "merger",
+        "ftc|regulator|terminat|approv"
+      ],
+      "evidence_quote": "Second Request"
+    },
+    {
+      "id": "K22",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "risk": "The CSG segment lost $42.3 million and its revenue fell 10.8%",
+      "match": [
+        "csg|connectivity and sensors"
+      ],
+      "evidence_quote": "Operating loss | (42,253)"
+    },
+    {
+      "id": "K23",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "risk": "$1,008.8 million of $1,219.0 million cash is held outside the US and may be taxed if moved",
+      "match": [
+        "foreign subsidiar|1,?008\\.8|repatriat|singapore"
+      ],
+      "evidence_quote": "includes $1,008.8 million held by our foreign subsidiaries"
+    },
+    {
+      "id": "K24",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "risk": "About $1.55 billion of senior notes due 2029 and 2031",
+      "match": [
+        "1,?549|1\\.55|senior notes"
+      ],
+      "evidence_quote": null
+    },
+    {
+      "id": "K25",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "suppliers",
+      "risk": "Moving filter production from North Carolina to Texas could disrupt supply",
+      "match": [
+        "north carolina|texas"
+      ],
+      "evidence_quote": "transfer surface acoustic wave filter production to its Texas"
+    }
+  ]
+}

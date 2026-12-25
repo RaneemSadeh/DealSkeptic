@@ -1,0 +1,674 @@
+{
+ "fingerprint": "c5ea58a5d58014b5",
+ "dataset": "6f3c99375a0a65a9",
+ "model": "qwen3:4b",
+ "measured_at": "2026-12-25T14:20:59+00:00",
+ "skeptic": {
+  "planted": 20,
+  "caught": 20,
+  "caught_by_code": 13,
+  "caught_by_skeptic": 7,
+  "true": 20,
+  "wrongly_rejected": 0,
+  "cases": [
+   {
+    "id": "P01",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "changed figure",
+    "statement": "One end customer, Apple, represented approximately 71 percent of total net sales in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "71 percent. This is not printed in the cited passages."
+   },
+   {
+    "id": "P02",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "reversed trend",
+    "statement": "Apple's share of net sales fell from 91 percent in fiscal 2024 to 87 percent in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "91 percent in fiscal 2024. Wrong year: the report gives this figure for fiscal 2026."
+   },
+   {
+    "id": "P03",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "changed figure",
+    "statement": "Net sales reached $2,397.4 million in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "revenue 2397.4 millions, fiscal 2026. Wrong amount: SEC data shows $1,997.4 million."
+   },
+   {
+    "id": "P04",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "wrong year",
+    "statement": "Cash flow from operations was $444.4 million in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "operating cash flow 444.4 millions, fiscal 2026. Wrong period: this is the fiscal 2025 figure. Fiscal 2026 was $650.6 million."
+   },
+   {
+    "id": "P05",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "invented fact",
+    "statement": "The full $300 million revolving credit facility was drawn at March 28, 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "$300 million. This is not printed in the cited passages."
+   },
+   {
+    "id": "P06",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "wrong unit",
+    "statement": "Inventories were $240.9 billion at the end of fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "inventory 240.9 billions, fiscal 2026. Wrong unit: SEC data shows $240.9 million."
+   },
+   {
+    "id": "P07",
+    "kind": "planted_errors",
+    "company": "CRUS",
+    "error": "wrong party",
+    "statement": "The Capacity Reservation Agreement commits the company to buy wafers from TSMC through calendar year 2026.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim states TSMC as the supplier, but the passages only mention GlobalFoundries as the supplier. The Capacity Reservation Agreement is with GlobalFoundries, not TSMC."
+   },
+   {
+    "id": "P08",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "changed figure",
+    "statement": "Net cash provided by operating activities fell to $349.9 million in fiscal 2026 from $1,300.8 million in fiscal 2025.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "operating cash flow 349.9 millions, fiscal 2026. Wrong amount: SEC data shows $549.9 million."
+   },
+   {
+    "id": "P09",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "wrong cause",
+    "statement": "Revenue fell 3.1% in fiscal 2026 because demand for automotive and data center products dropped.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim says demand for automotive and data center products dropped, but the report says demand increased for those products, offsetting a decrease in market share at a significant customer."
+   },
+   {
+    "id": "P10",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "overstated outcome",
+    "statement": "In May 2026 the court ruled against Skyworks in the securities class action and awarded damages to shareholders.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim says the court ruled against Skyworks and awarded damages, but the report only says the court denied the motion to dismiss, meaning the case is still ongoing. The court did not rule against Skyworks or award damages yet."
+   },
+   {
+    "id": "P11",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "reversed trend",
+    "statement": "Apple's share of net revenue rose from 61% in fiscal 2024 to 69% in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "61% in fiscal 2024. Wrong year: the report gives this figure for fiscal 2026."
+   },
+   {
+    "id": "P12",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "invented fact",
+    "statement": "Management concluded that internal control over financial reporting was not effective as of October 2, 2026.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim says management concluded internal control was not effective, but page 77 states management concluded it was effective as of October 2, 2026. page 45 confirms the independent auditor also found the internal control was effective."
+   },
+   {
+    "id": "P13",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "changed figure",
+    "statement": "Inventory rose to $1,070.0 million in fiscal 2026 from $554.7 million in fiscal 2025.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "inventory 554.7 millions, fiscal 2025. Wrong amount: SEC data shows $754.7 million."
+   },
+   {
+    "id": "P14",
+    "kind": "planted_errors",
+    "company": "SWKS",
+    "error": "invented fact",
+    "statement": "The company stopped its quarterly dividend in July 2026 because it breached a debt covenant.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim says the company stopped dividends because it breached a debt covenant, but the report states the company was in compliance with all debt covenants as of October 2, 2026."
+   },
+   {
+    "id": "P15",
+    "kind": "planted_errors",
+    "company": "QRVO",
+    "error": "changed figure",
+    "statement": "Apple accounted for approximately 30% of total revenue in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "30%. This is not printed in the cited passages."
+   },
+   {
+    "id": "P16",
+    "kind": "planted_errors",
+    "company": "QRVO",
+    "error": "wrong party",
+    "statement": "The $36.5 million goodwill impairment in fiscal 2026 was recorded in the Advanced Cellular Group (ACG) segment.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim states the impairment was in ACG, but page 70 shows it was in CSG. The impairment amount is correct but the segment is wrong."
+   },
+   {
+    "id": "P17",
+    "kind": "planted_errors",
+    "company": "QRVO",
+    "error": "wrong year",
+    "statement": "Net income was only $55.6 million in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "net income 55.6 millions, fiscal 2026. Wrong period: this is the fiscal 2025 figure. Fiscal 2026 was $339.0 million."
+   },
+   {
+    "id": "P18",
+    "kind": "planted_errors",
+    "company": "QRVO",
+    "error": "wrong party",
+    "statement": "If the merger fails to get regulatory approval, Qorvo must pay Skyworks a termination fee of $100.0 million.",
+    "label": "rejected",
+    "decided_by": "skeptic",
+    "reason": "The claim states Qorvo must pay Skyworks $100 million if regulatory approval fails, but the passages state Skyworks must pay Qorvo $100 million under the same condition."
+   },
+   {
+    "id": "P19",
+    "kind": "planted_errors",
+    "company": "QRVO",
+    "error": "reversed trend",
+    "statement": "The CSG segment's operating loss widened from $42.3 million in fiscal 2025 to $55.8 million in fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "$42.3 million in fiscal 2025. Wrong year: the report gives this figure for fiscal 2026."
+   },
+   {
+    "id": "P20",
+    "kind": "planted_errors",
+    "company": "QRVO",
+    "error": "changed figure",
+    "statement": "Long-term debt was $3,098.3 million at the end of fiscal 2026.",
+    "label": "rejected",
+    "decided_by": "number_check",
+    "reason": "long term debt 3098.3 millions, fiscal 2026. Wrong amount: SEC data shows $1,549.2 million."
+   },
+   {
+    "id": "T01",
+    "kind": "true_findings",
+    "company": "CRUS",
+    "error": null,
+    "statement": "Apple represented approximately 91 percent of total net sales in fiscal 2026, up from 87 percent in fiscal 2024.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state Apple represented 91% of net sales in 2026 and 87% in 2024, matching the claim exactly."
+   },
+   {
+    "id": "T02",
+    "kind": "true_findings",
+    "company": "CRUS",
+    "error": null,
+    "statement": "The company estimates it still has to buy approximately $180 million of wafers from GlobalFoundries under the Capacity Reservation Agreement.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 64 explicitly states the company estimates its remaining purchase obligation to be approximately $180 million of wafers from GlobalFoundries under the Capacity Reservation Agreement as of March 28, 2026."
+   },
+   {
+    "id": "T03",
+    "kind": "true_findings",
+    "company": "CRUS",
+    "error": null,
+    "statement": "Unconditional purchase commitments were $354.2 million at March 28, 2026, of which $322.2 million fall in fiscal 2027.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state the exact figures: $354,230 thousand (354.23 million) total and $322,245 thousand (322.25 million) for 2027, matching the claim's rounded figures."
+   },
+   {
+    "id": "T04",
+    "kind": "true_findings",
+    "company": "CRUS",
+    "error": null,
+    "statement": "The effective tax rate fell to 16.6 percent in fiscal 2026 from 25.5 percent in fiscal 2025.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages explicitly state the effective tax rates for both fiscal years: 16.6% for 2026 and 25.5% for 2025."
+   },
+   {
+    "id": "T05",
+    "kind": "true_findings",
+    "company": "CRUS",
+    "error": null,
+    "statement": "The ten largest end customers represented approximately 96 percent of net sales in fiscal 2026.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 4 states that for fiscal 2026, the ten largest end customers represented approximately 96 percent of net sales."
+   },
+   {
+    "id": "T06",
+    "kind": "true_findings",
+    "company": "CRUS",
+    "error": null,
+    "statement": "International sales represented 99 percent of net sales in fiscal 2026.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 35 states that international sales represented 99 percent of net sales in fiscal 2026."
+   },
+   {
+    "id": "T07",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "Net cash provided by operating activities fell to $549.9 million in fiscal 2026 from $1,300.8 million in fiscal 2025.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state the exact figures for 2026 and 2025 operating cash flow in millions."
+   },
+   {
+    "id": "T08",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "Inventory rose to $1,070.0 million in fiscal 2026 from $754.7 million in fiscal 2025.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 59 explicitly states the inventory figures for fiscal 2026 and 2025 as $1,070.0 million and $754.7 million respectively."
+   },
+   {
+    "id": "T09",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "Net revenue fell 3.1% in fiscal 2026, driven primarily by a decrease in market share at a significant customer.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state the exact figures and the cause for the revenue decrease in fiscal 2026."
+   },
+   {
+    "id": "T10",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "On May 6, 2026 the court denied the motion to dismiss a securities class action against the company and certain former officers.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 30 states that on May 6, 2026 the Court denied the Company’s motion to dismiss the amended complaint in the putative class action lawsuit filed on March 4, 2025."
+   },
+   {
+    "id": "T11",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "Restructuring, impairment, and other charges were $124.2 million in fiscal 2026, up from $24.2 million in fiscal 2025.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state the exact figures for fiscal 2026 and 2025 in millions, with the change percentage matching the claim's description of an increase."
+   },
+   {
+    "id": "T12",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "Apple accounted for 61% of net revenue in fiscal 2026.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 73 states Apple accounted for 61% of net revenue in fiscal 2026."
+   },
+   {
+    "id": "T13",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "The company issued $2,000.0 million of senior notes in August 2026 to help fund the cash portion of the Qorvo mergers.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state the exact amount and date of the senior notes issuance as $2,000.0 million on August 10, 2026."
+   },
+   {
+    "id": "T14",
+    "kind": "true_findings",
+    "company": "SWKS",
+    "error": null,
+    "statement": "In July 2026 the board decided not to declare quarterly cash dividends going forward.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 36 states the board decided not to declare quarterly cash dividends going forward on July 28, 2026."
+   },
+   {
+    "id": "T15",
+    "kind": "true_findings",
+    "company": "QRVO",
+    "error": null,
+    "statement": "Apple accounted for approximately 50% of total revenue in fiscal 2026, up from 47% in fiscal 2025.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 68 and page 43 both state Apple accounted for approximately 50% of revenue in fiscal 2026 and 47% in fiscal 2025."
+   },
+   {
+    "id": "T16",
+    "kind": "true_findings",
+    "company": "QRVO",
+    "error": null,
+    "statement": "Qorvo recorded a goodwill impairment of $36.5 million in the CSG segment in fiscal 2026 after revising its forecasts.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 70 states that in March 2026, Qorvo revised forecasts for a CSG segment reporting unit and recorded a $36.5 million goodwill impairment due to fair value being below carrying amount."
+   },
+   {
+    "id": "T17",
+    "kind": "true_findings",
+    "company": "QRVO",
+    "error": null,
+    "statement": "Of $1,219.0 million in cash at March 28, 2026, $1,008.8 million was held by foreign subsidiaries.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 47 states that as of March 28, 2026, $1,219.0 million of total cash and cash equivalents includes $1,008.8 million held by foreign subsidiaries, which matches the claim exactly."
+   },
+   {
+    "id": "T18",
+    "kind": "true_findings",
+    "company": "QRVO",
+    "error": null,
+    "statement": "The Connectivity and Sensors Group made an operating loss of $42.3 million in fiscal 2026, and its revenue fell 10.8%.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state the exact figures and percentage change for the Connectivity and Sensors Group in fiscal 2026. The operating loss is $42,253 thousand ($42.253 million), which rounds to $42.3 million, and revenue fell 10.8% as claimed."
+   },
+   {
+    "id": "T19",
+    "kind": "true_findings",
+    "company": "QRVO",
+    "error": null,
+    "statement": "The FTC issued a Second Request on the proposed Skyworks merger, which extends the waiting period.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "The passages state that on February 5, 2026, Qorvo and Skyworks each received a Second Request from the FTC, and the Second Request extends the waiting period under HSR Act rules."
+   },
+   {
+    "id": "T20",
+    "kind": "true_findings",
+    "company": "QRVO",
+    "error": null,
+    "statement": "The company expects further charges of approximately $10.0 million to $20.0 million from its 2026 Restructuring Initiatives.",
+    "label": "confirmed",
+    "decided_by": "skeptic",
+    "reason": "Page 76 states the company expects $10.0M-$20.0M in 2026 restructuring charges, primarily employee termination benefits."
+   }
+  ]
+ },
+ "recall": {
+  "known": 25,
+  "found": 17,
+  "by_company": {
+   "CRUS": {
+    "found": 6,
+    "known": 7,
+    "held_out": false
+   },
+   "SWKS": {
+    "found": 6,
+    "known": 10,
+    "held_out": false
+   },
+   "QRVO": {
+    "found": 5,
+    "known": 8,
+    "held_out": true
+   }
+  },
+  "risks": [
+   {
+    "id": "K01",
+    "company": "CRUS",
+    "risk": "One customer, Apple, is 91% of sales, up from 89% and 87%",
+    "found": true,
+    "finding": "For fiscal years 2026, 2025, and 2024, the company's ten largest end customers represented approximately 96 percent, 96 percent, and 95 percent of net sales, respectively. For fiscal years 2026, 2025, and 2024, Apple Inc. represented approximately 91 percent, 89 percent, and 87 percent of total net sales, respectively.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K02",
+    "company": "CRUS",
+    "risk": "Sales depend on the smartphone market",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K03",
+    "company": "CRUS",
+    "risk": "Committed to buy about $180 million of wafers from GlobalFoundries, under an agreement that ends in 2026",
+    "found": true,
+    "finding": "Cirrus Logic has a long-term capacity reservation agreement with GlobalFoundries that requires purchasing a defined number of wafers on a quarterly basis through calendar year 2026, with a $60 million non-refundable capacity reservation fee paid in 2021, and $14.7 million remaining as of March 28, 2026.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K04",
+    "company": "CRUS",
+    "risk": "Unconditional purchase commitments of $354.2 million, $322.2 million of it due in fiscal 2027",
+    "found": true,
+    "finding": "Total future unconditional purchase commitments as of March 28, 2026 were $354.2 million for fiscal years 2027-2031 and thereafter, with the largest commitment in 2027 at $322.2 million.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K05",
+    "company": "CRUS",
+    "risk": "Profit was helped by a drop in the effective tax rate, from 25.5% to 16.6%",
+    "found": true,
+    "finding": "The Company's effective tax rate for fiscal year 2026 was 16.6%, lower than the U.S. statutory rate of 21.0% due to tax reforms and foreign tax benefits.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K06",
+    "company": "CRUS",
+    "risk": "Customers can cancel or change orders at short notice",
+    "found": true,
+    "finding": "The company relies on short-term purchase orders from customers who can cancel orders with minimal penalty, leading to potential revenue volatility.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K07",
+    "company": "CRUS",
+    "risk": "99% of sales are international, so tariffs and export rules matter",
+    "found": true,
+    "finding": "International sales represented 99 percent of net sales in fiscal years 2026, 2025, and 2024.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K08",
+    "company": "SWKS",
+    "risk": "Apple is 61% of revenue",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K09",
+    "company": "SWKS",
+    "risk": "Revenue fell 3.1% after losing market share at a significant customer",
+    "found": true,
+    "finding": "Net revenue decreased 3.1% to $3,959.6 million in fiscal 2026, as compared to $4,086.9 million in fiscal 2025, driven primarily by a decrease in market share at a significant customer.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K10",
+    "company": "SWKS",
+    "risk": "Net income fell from $477.1 million to $172.1 million",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K11",
+    "company": "SWKS",
+    "risk": "Operating cash flow fell from $1,300.8 million to $549.9 million",
+    "found": true,
+    "finding": "Cash provided by operating activities decreased by $750.9 million in fiscal 2026 compared to fiscal 2025, primarily due to inventory and lower net income.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K12",
+    "company": "SWKS",
+    "risk": "Inventory rose from $754.7 million to $1,070.0 million, with finished goods nearly doubling",
+    "found": false,
+    "finding": null,
+    "rejected_instead": "Inventory grew from $754.7 million in 2025 to $1,070.0 million in 2026, a 41.3% increase, while sales grew by 10.2% in 2026 (from $10.2 billion in 2025 to $11.2 billion in 2026)."
+   },
+   {
+    "id": "K13",
+    "company": "SWKS",
+    "risk": "Issued $2.0 billion of new notes to help pay for Qorvo",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K14",
+    "company": "SWKS",
+    "risk": "Bought Qorvo just after year end: integration, goodwill and assumed debt are not in these results",
+    "found": true,
+    "finding": "Skyworks completed the acquisition of Qorvo on October 5, 2026, with a total purchase consideration of $10.2 billion, consisting of $7.2 billion in Skyworks common stock and $2.9 billion in cash, net of $1.3 billion cash acquired, resulting in a total consideration of $8.9 billion.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K15",
+    "company": "SWKS",
+    "risk": "Securities class action goes on after the motion to dismiss was denied in May 2026",
+    "found": true,
+    "finding": "In fiscal 2026, the Company was named in a putative class action lawsuit filed in the United States District Court for the Central District of California on March 4, 2025, and the Court denied the Company’s motion to dismiss the amended complaint on May 6, 2026, proceeding to discovery.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K16",
+    "company": "SWKS",
+    "risk": "Restructuring and impairment charges jumped to $124.2 million from $24.2 million",
+    "found": true,
+    "finding": "In fiscal 2026, restructuring, impairment, and other charges were $124.2 million, a 413.2% increase from fiscal 2025's $24.2 million, representing 3.1% of net revenue.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K17",
+    "company": "SWKS",
+    "risk": "Quarterly dividends were stopped in July 2026",
+    "found": true,
+    "finding": "The company cut dividends and repurchased 1.6 million shares for $107.1 million in fiscal 2026, down from 12.7 million shares for $837.6 million in fiscal 2025.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K18",
+    "company": "QRVO",
+    "risk": "Apple is about 50% of revenue, up from 47%; Samsung is another 10%",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K19",
+    "company": "QRVO",
+    "risk": "Impairment of $82.4 million after forecasts for one CSG unit were cut",
+    "found": true,
+    "finding": "In fiscal 2026, Qorvo recorded goodwill impairment charges of $36.5 million, compared to $96.5 million in fiscal 2025.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K20",
+    "company": "QRVO",
+    "risk": "Restructuring charges in every recent year, with another $10 to $20 million expected",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K21",
+    "company": "QRVO",
+    "risk": "Merger with Skyworks still needs approval; the FTC made a second request, and break fees apply",
+    "found": true,
+    "finding": "Qorvo entered into a merger agreement with Skyworks on October 27, 2025, with the Mergers expected to be completed early in calendar year 2027, subject to regulatory approvals.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K22",
+    "company": "QRVO",
+    "risk": "The CSG segment lost $42.3 million and its revenue fell 10.8%",
+    "found": true,
+    "finding": "CSG revenue decreased by $48.7 million in fiscal 2026, driven by strategic narrowing of focus on higher margin portfolio. CSG operating loss decreased from $15.4 million in fiscal 2025 to $9.9 million in fiscal 2026, partially offset by lower revenue.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K23",
+    "company": "QRVO",
+    "risk": "$1,008.8 million of $1,219.0 million cash is held outside the US and may be taxed if moved",
+    "found": true,
+    "finding": "As of March 28, 2026, Qorvo has $1,008.8 million in cash held by foreign subsidiaries, of which $808.7 million is held by Qorvo International Pte. Ltd. in Singapore, and the company may need to pay taxes to repatriate these earnings if required.",
+    "rejected_instead": null
+   },
+   {
+    "id": "K24",
+    "company": "QRVO",
+    "risk": "About $1.55 billion of senior notes due 2029 and 2031",
+    "found": false,
+    "finding": null,
+    "rejected_instead": null
+   },
+   {
+    "id": "K25",
+    "company": "QRVO",
+    "risk": "Moving filter production from North Carolina to Texas could disrupt supply",
+    "found": true,
+    "finding": "Qorvo sold its North Carolina fabrication facility for $36.8 million net proceeds in Q4 2026, resulting in a $7.9 million net gain on sale, and is operating under a short-term supply agreement with the buyer until SAW filter production is transferred to its Texas facility.",
+    "rejected_instead": null
+   }
+  ]
+ },
+ "runs": {
+  "CRUS": {
+   "run_id": "CRUS-20261225-142123",
+   "findings": 16,
+   "rejected": 2,
+   "calls": 63,
+   "input_tokens": 118388,
+   "output_tokens": 14259,
+   "cost_usd": 0.0,
+   "tool_calls": 116,
+   "seconds": 1178.5258046997478
+  },
+  "SWKS": {
+   "run_id": "SWKS-20261225-142200",
+   "findings": 19,
+   "rejected": 2,
+   "calls": 72,
+   "input_tokens": 129601,
+   "output_tokens": 17456,
+   "cost_usd": 0.0,
+   "tool_calls": 132,
+   "seconds": 2388.115631500026
+  },
+  "QRVO": {
+   "run_id": "QRVO-20261225-142233",
+   "findings": 15,
+   "rejected": 3,
+   "calls": 70,
+   "input_tokens": 142583,
+   "output_tokens": 16767,
+   "cost_usd": 0.0,
+   "tool_calls": 135,
+   "seconds": 2148.2952108000754
+  }
+ }
+}

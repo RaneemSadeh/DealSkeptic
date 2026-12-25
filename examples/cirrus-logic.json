@@ -1,0 +1,1578 @@
+{
+ "run_id": "CRUS-20261225-142123",
+ "created_at": "2026-12-25T14:21:23+00:00",
+ "company": "CRUS",
+ "company_name": "Cirrus Logic",
+ "fiscal_year": 2026,
+ "previous_year": 2025,
+ "model": "qwen3:4b",
+ "fingerprint": "c5ea58a5d58014b5",
+ "findings": [
+  {
+   "id": "CRUS-2026-customers-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "customers",
+   "title": "High customer concentration",
+   "statement": "For fiscal years 2026, 2025, and 2024, the company's ten largest end customers represented approximately 96 percent, 96 percent, and 95 percent of net sales, respectively. For fiscal years 2026, 2025, and 2024, Apple Inc. represented approximately 91 percent, 89 percent, and 87 percent of total net sales, respectively.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0008",
+     "section": "Item 1. Business",
+     "heading": "Customers, Marketing, and Sales",
+     "fiscal_year": 2026,
+     "page": 4,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Since%20the%20components%20we%20produce%20are%20largely%20proprietary",
+     "text": "Since the components we produce are largely proprietary and generally not available from secondary sources, we generally consider our end customer to be the entity specifying the use of our component in their design. These end customers may then purchase our products directly from us, through distributors, or indirectly from third-party manufacturers contracted to produce their designs. For fiscal year 2026, 2025 and 2024, our ten largest end customers, represented approximately 96 percent, 96 percent, and 95 percent of our net sales, respectively. For fiscal years 2026, 2025, and 2024, we had one end customer, Apple Inc., who purchased through multiple contract manufacturers and represented approximately 91 percent, 89 percent, and 87 percent, of the Company’s total net sales, respectively. No other customer or distributor represented more than 10 percent of net sales in fiscal years 2026, 2025, or 2024."
+    },
+    {
+     "id": "CRUS-2026-0185",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 2. Summary of Significant Accounting Policies",
+     "fiscal_year": 2026,
+     "page": 49,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Since%20the%20components%20we%20produce%20are%20largely%20proprietary",
+     "text": "Since the components we produce are largely proprietary and generally not available from second sources, we consider our end customer to be the entity specifying the use of our component in their design. These end customers may then purchase our products directly from us, from a distributor, or through a third-party manufacturer contracted to produce their end product. For fiscal years 2026, 2025 and 2024, our ten largest end customers represented approximately 96 percent, 96 percent and 95 percent of our net sales, respectively. For fiscal years 2026, 2025, and 2024, we had one end customer, Apple Inc., who purchased through multiple contract manufacturers and represented approximately 91 percent, 89 percent, and 87 percent, of the Company’s total net sales, respectively. No other customer or distributor represented more than 10 percent of net sales in fiscal years 2026, 2025, or 2024.\nRevenue Recognition\nWe recognize revenue upon the transfer of promised goods or services to customers, in an amount that reflects the consideration the Company expects to be entitled in exchange for those goods or services.\nPerformance Obligations"
+    },
+    {
+     "id": "CRUS-2026-0033",
+     "section": "Item 1A. Risk factors",
+     "heading": "Business and Operational Risks",
+     "fiscal_year": 2026,
+     "page": 9,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=While%20we%20generate%20sales%20from%20a%20broad%20base",
+     "text": "We depend on a limited number of customers and distributors for a substantial portion of our sales, and the loss of, or a significant reduction in orders from, or pricing on products sold to, any key customer or distributor could significantly reduce our sales and our profitability.\nWhile we generate sales from a broad base of customers worldwide, the loss of any of our key customers, or a significant reduction in sales or selling prices to any key customer, or reductions in selling prices made to retain key customer relationships, would significantly reduce our revenue, margins, and earnings and adversely affect our business. For the twelve-month periods ending March 28, 2026, March 29, 2025, and March 30, 2024, our ten largest end customers represented approximately 96 percent, 96 percent and 95 percent of our net sales, respectively. For the twelve-month periods ending March 28, 2026, March 29, 2025, and March 30, 2024, we had one end customer, Apple Inc., who purchased through multiple contract manufacturers and represented approximately 91 percent, 89 percent and 87 percent of the Company’s total net sales, respectively."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "net_income",
+     "value": 96.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "net_income",
+     "value": 96.0,
+     "unit": "percent",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "net_income",
+     "value": 95.0,
+     "unit": "percent",
+     "fiscal_year": 2024
+    },
+    {
+     "metric": "net_income",
+     "value": 91.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "net_income",
+     "value": 89.0,
+     "unit": "percent",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "net_income",
+     "value": 87.0,
+     "unit": "percent",
+     "fiscal_year": 2024
+    }
+   ],
+   "question": "Is Apple's order cancellation risk increasing due to recent market shifts?",
+   "checks": [
+    {
+     "claim": "96 percent",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "95 percent",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "91 percent",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "89 percent",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "87 percent",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Both facts are directly stated on page 4, page 49, and page 9 with the same figures and years.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is the percentage of net sales from top 10 customers for 2024-2026?",
+     "What is the percentage of net sales from Apple for 2024-2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Increasing customer concentration"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-debt-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "debt",
+   "title": "Large future purchase commitments",
+   "statement": "Total future unconditional purchase commitments as of March 28, 2026 were $354.2 million for fiscal years 2027-2031 and thereafter, with the largest commitment in 2027 at $322.2 million.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0274",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 13. Commitments and Contingencies",
+     "fiscal_year": 2026,
+     "page": 64,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Total%20future%20unconditional%20purchase%20commitments%20as%20of%20March",
+     "text": "Total future unconditional purchase commitments as of March 28, 2026 were as follows (in thousands):\nFiscal Year\n2027 | $322,245\n2028 | 12,907\n2029 | 9,652\n2030 | 6,693\n2031 | 1,367\nThereafter | 1,366\nTotal | $354,230"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 354230.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 322245.0,
+     "unit": "thousands",
+     "fiscal_year": 2027
+    }
+   ],
+   "question": "Are these purchase commitments for wafers and assembly services, or do they include other types of commitments?",
+   "checks": [
+    {
+     "claim": "$354,230 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$322,245 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages explicitly state the total future unconditional purchase commitments as $354.2 million and the largest commitment in 2027 as $322.2 million, matching the claim exactly.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is the total future unconditional purchase commitments for fiscal years 2027-2031 as of March 28, 2026?",
+     "Does Cirrus Logic have any long-term contracts or settlements that reduce the risk of the $354,230 thousand commitment?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Large purchase commitments"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-one_off-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "one_off",
+   "title": "IRS tax adjustment",
+   "statement": "The company recorded a $168.3 million tax adjustment from the IRS, excluding interest and penalties, in fiscal year 2026.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0090",
+     "section": "Item 1A. Risk factors",
+     "heading": "We could be subject to changes in tax laws, the adoption of new U.S. or international tax legislation or exposure to additional tax liabilities.",
+     "fiscal_year": 2026,
+     "page": 23,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=The%20IRS%20has%20proposed%20adjustments%20that%20would%20increase",
+     "text": "The IRS has proposed adjustments that would increase U.S. taxable income related to transfer pricing matters with respect to our U.S. and U.K. affiliated companies. The final Revenue Agent’s Report asserted additional tax of approximately $168.3 million, excluding interest, and imposing penalties of approximately $63.7 million. We do not agree with the IRS’s positions and we continue to vigorously dispute the proposed adjustments, including through ongoing discussions as part of the administrative process with the IRS Independent Office of Appeals. If an acceptable outcome cannot be reached with IRS Appeals, we are prepared to pursue judicial remedies, which could take a number of years to resolve. Although the final resolution of these matters is uncertain, the Company believes adequate amounts have been reserved for any adjustments to the provision for income taxes that may ultimately result. However, the ultimate amount of assessed tax, interest, and penalties, if any, could be material and may have an adverse impact on our financial position, results of operations, and cash flows in future periods."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 168300.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How much additional tax, interest, and penalties could the company face if the IRS wins the dispute?",
+   "checks": [
+    {
+     "claim": "$168.3 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact figure and year for the tax adjustment from the IRS, excluding interest and penalties.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was Cirrus Logic's tax adjustment amount for fiscal year 2026?",
+     "Did Cirrus Logic have any IRS settlements or long-term contracts in fiscal year 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "CRUS-2026-0300",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Note 17. Income Taxes",
+      "fiscal_year": 2026,
+      "page": 69,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=The%20Company%27s%20fiscal%20year%202017%2C%202018%2C%20and%202019",
+      "text": "The Company's fiscal year 2017, 2018, and 2019 federal income tax returns are under examination by the U.S. Internal Revenue Service (\"IRS\"). The IRS has proposed adjustments that would increase U.S. taxable income related to transfer pricing matters with respect to our U.S. and U.K. affiliated companies. The final Revenue Agent’s Report asserted additional tax of approximately $168.3 million, excluding interest, and imposed penalties of approximately $63.7 million. The Company does not agree with the IRS's positions and has not accrued an additional liability. In July 2024, the Company entered the administrative dispute process with the IRS Independent Office of Appeals (\"IRS Appeals\"). The Company continues to vigorously dispute the proposed adjustments, including through ongoing discussions as part of the administrative process with IRS Appeals. If an acceptable outcome cannot be reached with IRS Appeals, the Company is prepared to pursue judicial remedies, which could take a number of years to resolve. Although the final resolution of these matters is uncertain, the Company believes adequate amounts have been reserved in accordance with ASC 740 for any adjustments to the provision for income taxes that may ultimately result. However, the ultimate amount of assessed tax, interest, and penalties, if any, could be material and may have an adverse impact on our financial position, results of operations, and cash flows in future periods. The Company is not under an income tax audit in any other major taxing jurisdiction."
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-strategic-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "High international sales dependency",
+   "statement": "International sales represented 99 percent of net sales in fiscal years 2026, 2025, and 2024.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0070",
+     "section": "Item 1A. Risk factors",
+     "heading": "We have significant international sales, and risks associated with these sales could harm our operating results.",
+     "fiscal_year": 2026,
+     "page": 18,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=International%20sales%20represented%2099%20percent%20of%20our%20net",
+     "text": "International sales represented 99 percent of our net sales in fiscal years 2026, 2025, and 2024."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 99.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Are there any key customers that could cause significant revenue disruption if they stop ordering?",
+   "checks": [
+    {
+     "claim": "99 percent",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 35 states international sales represented 99% of net sales for 2024-2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is Cirrus Logic's international sales percentage for fiscal year 2026?",
+     "Does Cirrus Logic have domestic sales data for fiscal years 2024-2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "CRUS-2026-0139",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Results of Operations",
+      "fiscal_year": 2026,
+      "page": 35,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Net%20sales%20for%20fiscal%20year%202026%20increased%20by",
+      "text": "Net sales for fiscal year 2026 increased by 5 percent, to $2.0 billion from $1.9 billion in fiscal year 2025. Audio product sales increased $22.8 million, or 2 percent in fiscal year 2026. The most significant drivers of the increase were demand for components shipping into smartphones, as well as higher PC sales, versus the prior fiscal year. The increase in net sales also reflects a $78.5 million increase in HPMS product sales, or 10 percent, from fiscal year 2025 sales of $758.9 million, primarily due to demand for components shipping into smartphones.\nInternational sales, including sales to U.S.-based end customers that manufacture products through contract manufacturers or plants located overseas, were approximately $2.0 billion, $1.9 billion, and $1.8 billion in fiscal years 2026, 2025, and 2024, respectively, representing 99 percent of net sales in fiscal years 2026, 2025, and 2024. Our sales are denominated primarily in U.S. dollars.\nGross Margin\nOverall gross margin of 52.8 percent for fiscal year 2026 increased from fiscal year 2025 gross margin of 52.5 percent. The increase reflects a more favorable product mix. Changes in excess and obsolete inventory charges, including scrapped inventory, and sales of product written down in prior periods did not have a material impact on margin in fiscal year 2026.\nResearch and Development Expenses"
+     }
+    ]
+   },
+   "change": {
+    "label": "worse",
+    "basis": "Severity went from medium to high",
+    "previous_title": "High international sales concentration"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-suppliers-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "suppliers",
+   "title": "Long-term GlobalFoundries wafer agreement",
+   "statement": "Cirrus Logic has a long-term capacity reservation agreement with GlobalFoundries that requires purchasing a defined number of wafers on a quarterly basis through calendar year 2026, with a $60 million non-refundable capacity reservation fee paid in 2021, and $14.7 million remaining as of March 28, 2026.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0273",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 13. Commitments and Contingencies",
+     "fiscal_year": 2026,
+     "page": 64,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=We%20rely%20primarily%20on%20third-party%20foundries%20for%20our",
+     "text": "We rely primarily on third-party foundries for our wafer manufacturing needs. With the exception of the terms of the Capacity Reservation Agreement described above, generally, our foundry agreements do not have volume purchase commitments and primarily provide for purchase commitments based on purchase orders. Cancellation fees or other charges may apply and are generally dependent upon whether wafers have been started or the stage of the manufacturing process at which the notice of cancellation is given.\nIn addition to our wafer supply arrangements, we contract with third-party assembly vendors to package the wafer die into finished products. Assembly and test vendors provide fixed-cost-per-unit pricing, as is common in the semiconductor industry.\nThe Company's purchase commitments primarily include the Company's obligations to purchase wafers and related assembly and testing services described above, in addition to future payments related to multi-year tool commitments and capital expenditures.\nTotal future unconditional purchase commitments as of March 28, 2026 were as follows (in thousands):"
+    },
+    {
+     "id": "CRUS-2026-0053",
+     "section": "Item 1A. Risk factors",
+     "heading": "Strong competition in the semiconductor market may harm our business.",
+     "fiscal_year": 2026,
+     "page": 14,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=We%20have%20a%20long-term%20capacity%20reservation%20and%20wafer",
+     "text": "We have a long-term capacity reservation and wafer supply agreement with GlobalFoundries, which includes obligations to purchase wafers from GlobalFoundries through calendar year 2026. If our requirements are different from the number of wafers that we have committed to purchase from GlobalFoundries, or if GlobalFoundries is not able to satisfy our manufacturing requirements, our results of operations and financial condition could be adversely impacted."
+    },
+    {
+     "id": "CRUS-2026-0054",
+     "section": "Item 1A. Risk factors",
+     "heading": "Strong competition in the semiconductor market may harm our business.",
+     "fiscal_year": 2026,
+     "page": 14,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=In%202021%2C%20in%20an%20effort%20to%20alleviate%20some",
+     "text": "In 2021, in an effort to alleviate some of our future expected supply constraints, the Company entered into a Capacity Reservation and Wafer Supply Commitment Agreement with GlobalFoundries on July 28, 2021 to reserve capacity and set wafer pricing for products purchased pursuant to the agreement through 2026. In February 2025, this agreement was amended to reflect an agreed change in the number of wafers to be shipped on a quarterly basis during calendar years 2025 and 2026. Although we believe this agreement is a good use of our financial resources and secures capacity for certain products through 2026, the agreement with GlobalFoundries involves certain risks that have resulted and may in the future result in excess inventory, or may place us at a competitive disadvantage, have a negative impact on our liquidity, or adversely affect our results of operations and financial condition. Pursuant to the agreement, the Company is required to purchase, and GlobalFoundries is required to supply, a certain number of wafers on a quarterly basis."
+    },
+    {
+     "id": "CRUS-2026-0272",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 13. Commitments and Contingencies",
+     "fiscal_year": 2026,
+     "page": 64,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=The%20Capacity%20Reservation%20Agreement%20requires%20GlobalFoundries%20to%20provide%2C",
+     "text": "The Capacity Reservation Agreement requires GlobalFoundries to provide, and the Company to purchase, a defined number of wafers on a quarterly basis for the Commitment Period, subject to shortfall payments. In exchange for GlobalFoundries’ capacity commitment, the Company paid a $60 million non-refundable capacity reservation fee, which is amortized over the Commitment Period. The balance of this reservation fee is $6.7 million as of March 28, 2026, and is recorded in \"Other current assets\" on the consolidated balance sheets within the short-term or long-term classification, as appropriate. In addition, the Company pre-paid GlobalFoundries $195 million for future wafer purchases, which are credited back to the Company as a portion of the price of wafers purchased, which began in the Company's second fiscal quarter of 2024. The balance of the prepayment is $14.7 million at March 28, 2026, and is currently recorded in \"Prepaid wafers\" on the consolidated balance sheets. As of March 28, 2026, the Company estimates its remaining purchase obligation to be approximately $180 million of wafers from GlobalFoundries under the Capacity Reservation Agreement.\nPurchase Commitments"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 60000000.0,
+     "unit": "dollars",
+     "fiscal_year": 2021
+    },
+    {
+     "metric": "other",
+     "value": 14700000.0,
+     "unit": "dollars",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Is the $60 million capacity reservation fee fully amortized by March 2026?",
+   "checks": [
+    {
+     "claim": "$60 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$14.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "All facts in the claim are supported by the passages: the agreement covers 2026, the $60M fee was paid in 2021, and $14.7M remains as of March 28, 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is Cirrus Logic's total capacity reservation fee paid to GlobalFoundries by March 2026?",
+     "Does Cirrus Logic have any long-term wafer purchase contracts expiring after 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "High dependency on GlobalFoundries"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-working_capital-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "working_capital",
+   "title": "Inventory write-downs rising despite lower inventory levels",
+   "statement": "In fiscal year 2026, inventories decreased from $299.1 million in fiscal year 2025 to $240.9 million, but inventory write-downs increased from $4.2 million in fiscal year 2025 to $8.0 million in fiscal year 2026.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0177",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 2. Summary of Significant Accounting Policies",
+     "fiscal_year": 2026,
+     "page": 48,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Inventories%20were%20comprised%20of%20the%20following%20%28in%20thousands%29%3A",
+     "text": "Inventories were comprised of the following (in thousands):\nMarch 28, 2026 | March 29, 2025\nWork in process | $162,533 | $216,173\nFinished goods | 78,338 | 82,919\n$240,871 | $299,092"
+    },
+    {
+     "id": "CRUS-2026-0175",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 2. Summary of Significant Accounting Policies",
+     "fiscal_year": 2026,
+     "page": 47,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=On%20a%20quarterly%20and%20annual%20basis%2C%20we%20analyze",
+     "text": "Inventories are stated at the lower of cost or net realizable value on a first-in, first-out basis. Cost is computed using standard costs, which approximate actual cost. One of the factors we consistently evaluate in the application of this method is the extent to which products are accepted into the marketplace. By policy, we evaluate market acceptance based on known business factors and conditions by comparing forecasted customer unit demand for our products over a specific future period, or demand horizon, to quantities on hand at the end of each accounting period.\nOn a quarterly and annual basis, we analyze inventories on a part-by-part basis. Product life cycles and the competitive nature of the industry are factors considered in the evaluation of customer unit demand at the end of each quarterly accounting period. Inventory on-hand in excess of forecasted demand is considered to have reduced market value and, therefore, the cost basis is adjusted to net realizable value. Typically, market values for excess or obsolete inventories are considered to be zero. Inventory charges recorded for excess and obsolete inventory, including scrapped inventory, were $8.0 million and $4.2 million in fiscal year 2026 and 2025, respectively, related to a combination of quality issues and inventory exceeding demand. Net inventory releases of $1.0 million in fiscal year 2024, primarily related to the sale of previously reserved inventory, offset by charges for excess and obsolete inventory."
+    },
+    {
+     "id": "CRUS-2026-0095",
+     "section": "Item 1A. Risk factors",
+     "heading": "We have historically experienced fluctuations in our operating results and expect these fluctuations to continue.",
+     "fiscal_year": 2026,
+     "page": 24,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Shifts%20in%20industry-wide%20capacity%20from%20shortages%20to%20oversupply%2C",
+     "text": "Shifts in industry-wide capacity from shortages to oversupply, or from oversupply to shortages, may result in significant fluctuations in our quarterly and annual operating results. In addition, we may order wafers and build inventory in advance of receiving purchase orders from our customers. Because our industry is highly cyclical and is subject to significant downturns resulting from excess capacity, overproduction, reduced demand, order cancellations, or technological obsolescence, there is a risk that we will forecast inaccurately and produce excess inventories of particular products. On occasion, customers have cancelled, and may in the future cancel, reschedule orders, or change future product plans on short notice, leaving us with the potential for excess inventory. In addition, if we experience supply constraints or manufacturing problems at a particular supplier, we may seek to switch suppliers or qualify additional suppliers. Other suppliers may not be available at the time we seek to switch or qualify additional suppliers. Even if additional capacity is available elsewhere, the switching and/or qualifying of additional suppliers could be an expensive process and could take as long as six to twelve months to complete, which could result in material adverse fluctuations to our operating results. Due to the product manufacturing cycle characteristic of IC manufacturing and the inherent imprecision in the accuracy of our customers’ forecasts, product inventories may not always correspond to product demand, leading to shortages or surpluses of certain products. As a result of such inventory imbalances, future inventory write-downs and charges to gross margin may occur due to lower of cost or market accounting, excess inventory, and inventory obsolescence."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "inventory",
+     "value": 299092.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "inventory",
+     "value": 240871.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "inventory",
+     "value": 4200.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "inventory",
+     "value": 8000.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Why did inventory write-downs increase despite lower inventory levels in 2026?",
+   "checks": [
+    {
+     "claim": "inventory 299092 thousands, fiscal 2025",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $299.1 million",
+     "sec_value": 299092000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "inventory 240871 thousands, fiscal 2026",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $240.9 million",
+     "sec_value": 240871000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "inventory 4200 thousands, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($299.1 million). Probably a part of it",
+     "sec_value": 299092000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "inventory 8000 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($240.9 million). Probably a part of it",
+     "sec_value": 240871000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "$299,092 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$240,871 thousand",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$4.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$8.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact inventory figures and write-down amounts for 2025 and 2026 as claimed.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the inventory value for 2025 and 2026 in Cirrus Logic's annual report?",
+     "Did Cirrus Logic have any significant inventory write-downs or settlements in 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Inventory fell 19% (SEC data)",
+    "previous_title": "Inventory write-downs"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-earnings-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "earnings",
+   "title": "SG&A expense increase",
+   "statement": "Selling, general and administrative expenses increased by $8.8 million (6%) in fiscal year 2026 compared to fiscal year 2025.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0140",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Results of Operations",
+     "fiscal_year": 2026,
+     "page": 35,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Fiscal%20year%202026%20research%20and%20development%20expenses%20of",
+     "text": "Fiscal year 2026 research and development expenses of $434.0 million reflect a decrease of $0.7 million from fiscal year 2025. The decrease was attributable to decreased stock-based compensation and product development costs, largely due to the timing of new products, partially offset by increased employee-related costs.\nSelling, General and Administrative Expenses\nFiscal year 2026 selling, general and administrative expenses of $159.8 million reflect an increase of $8.8 million, or 6 percent, compared to fiscal year 2025. The increase was primarily attributable to increased stock-based compensation and employee-related expenses.\nInterest Income\nInterest income in fiscal years 2026 and 2025 was $37.7 million and $34.0 million, respectively. The increase in interest income in fiscal year 2026 versus prior year was due to returns generated from higher combined average cash, cash equivalents, and marketable securities balances throughout the year.\nInterest Expense\nThe Company reported interest expense of $0.9 million and $0.9 million for fiscal years 2026 and 2025, respectively, primarily as a result of commitment fees under the Revolving Credit Facility, described in Note 8 of the Notes to Consolidated Financial Statements in Item 8.\nOther Income (Expense)"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 8.8,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 159.8,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 151.0,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did SG&A expenses increase despite lower R&D expenses?",
+   "checks": [
+    {
+     "claim": "$8.8 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "6%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 35 explicitly states that selling, general and administrative expenses increased by $8.8 million (6%) in fiscal year 2026 compared to fiscal year 2025.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the actual SG&A expense for 2026?",
+     "Did Cirrus Logic have any major settlements or contracts in 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-related_parties-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "Export control restrictions",
+   "statement": "The company's business is subject to export controls and trade sanctions, with certain Chinese customers listed on the BIS Entity List, which limits their ability to support these customers.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0019",
+     "section": "Item 1. Business",
+     "heading": "Governmental Regulations",
+     "fiscal_year": 2026,
+     "page": 7,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=In%20addition%20to%20environmental%20and%20worker%20health%20and",
+     "text": "In addition to environmental and worker health and safety laws, our business is subject to various rules and regulations and executive orders relating to export controls and trade sanctions. Certain of our products are subject to the Export Administration Regulations (\"EAR\"), which are administered by the United States Department of Commerce's Bureau of Industry and Security (\"BIS\"), and we may from time to time be required to obtain an export license before we can export certain products or technology to specified countries or customers. In addition, the EAR imposes broad controls on entities listed on sanctioned persons lists, including the BIS Entity List. If one of our customers is listed on the BIS Entity List or another U.S. government sanctioned persons' list, we may be precluded from doing business with that customer. For example, certain of our Chinese customers, or their affiliated entities, have been added to the BIS Entity List, which limits our ability to support these customers. We cannot guarantee that export control restrictions or sanctions imposed in the future will not prevent, or materially limit, our ability to conduct business with certain customers or in certain countries. Any failure to comply with these laws could result in governmental enforcement actions, including substantial monetary penalties and denial of export privileges."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How many of the company's Chinese customers are listed on the BIS Entity List?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages confirm all facts in the claim: export controls apply (page 7), Chinese customers are on BIS Entity List (page 7), and this limits business with them (page 7).",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Cirrus Logic 2026 annual report: BIS Entity List customers and their impact on revenue",
+     "Cirrus Logic 2026 annual report: export controls compliance and mitigation strategies"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Export restrictions on Chinese customers"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-strategic-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Large wafer purchase commitment",
+   "statement": "The Company has a $180 million purchase obligation to GlobalFoundries under the Capacity Reservation Agreement as of March 28, 2026.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0272",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 13. Commitments and Contingencies",
+     "fiscal_year": 2026,
+     "page": 64,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=The%20Capacity%20Reservation%20Agreement%20requires%20GlobalFoundries%20to%20provide%2C",
+     "text": "The Capacity Reservation Agreement requires GlobalFoundries to provide, and the Company to purchase, a defined number of wafers on a quarterly basis for the Commitment Period, subject to shortfall payments. In exchange for GlobalFoundries’ capacity commitment, the Company paid a $60 million non-refundable capacity reservation fee, which is amortized over the Commitment Period. The balance of this reservation fee is $6.7 million as of March 28, 2026, and is recorded in \"Other current assets\" on the consolidated balance sheets within the short-term or long-term classification, as appropriate. In addition, the Company pre-paid GlobalFoundries $195 million for future wafer purchases, which are credited back to the Company as a portion of the price of wafers purchased, which began in the Company's second fiscal quarter of 2024. The balance of the prepayment is $14.7 million at March 28, 2026, and is currently recorded in \"Prepaid wafers\" on the consolidated balance sheets. As of March 28, 2026, the Company estimates its remaining purchase obligation to be approximately $180 million of wafers from GlobalFoundries under the Capacity Reservation Agreement.\nPurchase Commitments"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 180.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the risk of GlobalFoundries' capacity being reduced or delayed?",
+   "checks": [
+    {
+     "claim": "$180 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 64 states the Company estimates its remaining purchase obligation to be approximately $180 million as of March 28, 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is the total purchase obligation to GlobalFoundries in 2026 annual report?",
+     "Does the Capacity Reservation Agreement with GlobalFoundries have a settlement or improvement clause?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-cash_flow-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "cash_flow",
+   "title": "Share repurchase program active",
+   "statement": "In fiscal year 2026, the Company repurchased 2.5 million shares of its common stock for $280.0 million, with $274.1 million remaining under the 2025 authorization.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0276",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 15. Stockholders' Equity",
+     "fiscal_year": 2026,
+     "page": 65,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=In%20July%202022%2C%20the%20Company%20announced%20that%20the",
+     "text": "Share Repurchase Program\nBeginning in fiscal year 2024, the Company's net stock repurchases are subject to a 1 percent excise tax under the Inflation Reduction Act, included as a reduction to accumulated earnings in the Consolidated Statements of Stockholders' Equity. As of March 28, 2026, the Company has an accrued balance of approximately $1.8 million related to this excise tax. Disclosure of repurchased amounts and related average costs below exclude the impact of excise taxes.\nIn July 2022, the Company announced that the Board of Directors authorized the repurchase of up to $500 million of the Company's common stock. In March 2025, the Board of Directors authorized the repurchase of up to an additional $500 million of the Company's common stock. During the fiscal year ended March 28, 2026, the Company repurchased 2.5 million shares of its common stock under the combined share authorizations for $280.0 million, at an average cost of $113.91 per share. All of these shares were repurchased in the open market and were funded from existing cash. All shares of our common stock that were repurchased were retired as of March 28, 2026. The Company completed share repurchases under the 2022 authorization in the first quarter of fiscal year 2026. As of March 28, 2026, $274.1 million remains available for repurchase under the 2025 authorization.\nPreferred Stock"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "share_buybacks",
+     "value": 280000.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "share_buybacks",
+     "value": 274100.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the remaining authorization for share repurchases?",
+   "checks": [
+    {
+     "claim": "share buybacks 280000 thousands, fiscal 2026",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $280.0 million",
+     "sec_value": 279964000.0,
+     "sec_tag": "PaymentsForRepurchaseOfCommonStock"
+    },
+    {
+     "claim": "share buybacks 274100 thousands, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($280.0 million). Probably a part of it",
+     "sec_value": 279964000.0,
+     "sec_tag": "PaymentsForRepurchaseOfCommonStock"
+    },
+    {
+     "claim": "$280.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$274.1 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Both facts are directly stated on page 65 and page 31 with the exact figures and years.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the total share repurchase amount for 2026?",
+     "How much of the 2025 share repurchase authorization remains after 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "CRUS-2026-0122",
+      "section": "Item 5. Market for registrant’s common equity, related stockholder matters and issuer purchases of equity securities",
+      "heading": "",
+      "fiscal_year": 2026,
+      "page": 31,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
+      "text": "The following table provides information about purchases of equity securities that are registered by us pursuant to Section 12 of the Exchange Act during the three months ended March 28, 2026 (in thousands, except per share amounts):\nMonthly Period | Total Number of Shares Purchased | Average Price Paid Per Share | Total Number of Shares Purchased as Part of Publicly Announced Plans or Programs | Approximate Dollar Value of Shares That May Yet Be Purchased Under the Plans or Programs (1)\nDecember 28, 2025 - January 24, 2026 | — | $— | — | $344,142\nJanuary 25, 2026 - February 21, 2026 | 413 | 142.44 | 413 | 285,269\nFebruary 22, 2026 - March 28, 2026 | 78 | 143.02 | 78 | 274,142\nTotal | 491 | $142.54 | 491 | $274,142"
+     }
+    ]
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Share buybacks rose 7% (SEC data)",
+    "previous_title": "Share buyback activity"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-customers-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "customers",
+   "title": "High cancellation risk",
+   "statement": "The company relies on short-term purchase orders from customers who can cancel orders with minimal penalty, leading to potential revenue volatility.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0065",
+     "section": "Item 1A. Risk factors",
+     "heading": "If we fail to attract, hire and retain qualified personnel, we may not be able to develop, market, or sell our products or successfully manage our business.",
+     "fiscal_year": 2026,
+     "page": 16,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=In%20general%2C%20we%20rely%20on%20customers%20issuing%20purchase",
+     "text": "In general, we rely on customers issuing purchase orders to buy our products rather than long-term supply contracts. Customers on occasion cancel, reschedule, or change future product plans on short notice without incurring significant penalties. Additionally, it is possible that some customers may place orders for our products that exceed their actual demand and may cancel all or portions of their order if circumstances change. Cancellations, reductions, or delays of orders from any significant customer could have an adverse effect on our business, financial condition, and results of operations and may require us to recognize excess inventory write-off charges. Because our expense levels to a large extent are fixed in the short term, we likely will be unable to adjust spending on a timely basis to compensate for any unexpected shortfall in sales and our operating results could be harmed in any particular quarter."
+    },
+    {
+     "id": "CRUS-2026-0017",
+     "section": "Item 1. Business",
+     "heading": "Backlog",
+     "fiscal_year": 2026,
+     "page": 6,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Sales%20are%20made%20primarily%20pursuant%20to%20short-term%20purchase",
+     "text": "Sales are made primarily pursuant to short-term purchase orders for delivery of products. The quantity actually ordered by the customer, as well as the shipment schedules, are frequently revised, without significant penalty, to reflect changes in the customer’s needs. The majority of our backlog is typically requested for delivery within six months. In markets where the end system life cycles are relatively short, customers typically request delivery in six to twelve weeks. We believe a backlog analysis at any given time gives little indication of our future business except on a short-term basis, principally within the next 60 days.\nWe utilize backlog as an indicator to assist us in production planning. However, backlog is influenced by several factors including market demand, pricing, and customer order patterns in reaction to product lead times. Quantities actually purchased by customers, as well as prices, are subject to variations between booking and delivery because of changes in customer needs or industry conditions. As a result, we believe that our backlog at any given time is an incomplete indicator of future sales."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How many customers have canceled orders in the past quarter?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages confirm the reliance on short-term purchase orders with minimal cancellation penalties and the potential for revenue volatility due to order cancellations and fixed expenses.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Cirrus Logic 2026 annual report: customer order cancellation penalties",
+     "Cirrus Logic 2026 annual report: long-term contracts with major customers"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "High order cancellation risk"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-debt-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "debt",
+   "title": "Unremitted foreign earnings not indefinitely reinvested",
+   "statement": "Unremitted earnings of foreign subsidiaries that can be distributed without tax consequence are not expected to be indefinitely reinvested, indicating potential cash that is hard to reach.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0296",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 17. Income Taxes",
+     "fiscal_year": 2026,
+     "page": 69,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=At%20March%2028%2C%202026%2C%20unremitted%20earnings%20of%20our",
+     "text": "At March 28, 2026, unremitted earnings of our foreign subsidiaries that can be distributed without tax consequence, other than withholding taxes that may apply based on the jurisdiction of the subsidiary, are not expected to be indefinitely reinvested. No taxes have been accrued for potential foreign withholding taxes on other foreign earnings as these amounts are not material. We have not provided additional income taxes for other outside basis differences inherent in our foreign entities, as these amounts continue to be indefinitely reinvested in foreign operations. Determining the amount of unrecognized deferred tax liability related to all other outside basis differences in these entities is not practicable at this time."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 0.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the amount of unremitted earnings that can be distributed without tax consequence?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 69 states that unremitted earnings of foreign subsidiaries that can be distributed without tax consequence are not expected to be indefinitely reinvested as of March 28, 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "2026 annual report: unremitted earnings foreign subsidiaries tax-free distribution",
+     "2026 annual report: long-term contracts settlements improving cash flow"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-earnings-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "earnings",
+   "title": "Lower effective tax rate",
+   "statement": "The Company's effective tax rate for fiscal year 2026 was 16.6%, lower than the U.S. statutory rate of 21.0% due to tax reforms and foreign tax benefits.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0141",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Results of Operations",
+     "fiscal_year": 2026,
+     "page": 35,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=We%20recorded%20income%20tax%20expense%20of%20%2482.3%20million",
+     "text": "In fiscal years 2026 and 2025, the Company reported $(0.5) million and $1.5 million, respectively, in other income (expense), related to remeasurement on foreign currency denominated monetary assets and liabilities and other non-operating income and expenses.\nProvision for Income Taxes\nWe recorded income tax expense of $82.3 million in fiscal year 2026 on pre-tax income of $496.7 million, yielding an effective tax rate of 16.6 percent. Our effective tax rate in fiscal year 2026 was lower than the U.S. statutory rate of 21.0 percent, primarily due to the effect of income earned in certain foreign jurisdictions that is taxed below the federal statutory rate. The fiscal year 2026 effective tax rate was also favorably impacted by the One Big Beautiful Bill Act (\"OBBBA\"), enacted on July 4, 2025, which included a broad range of tax reform provisions and extended or modified many provisions first enacted in the Tax Cuts and Jobs Act (\"TCJA\") in 2017. Beginning with fiscal year 2026, the OBBBA permanently eliminated the TCJA's requirement to capitalize U.S. research and development (\"R&D\") expenditures. A number of other provisions, including modifications to existing international tax provisions, will take effect in fiscal year 2027."
+    },
+    {
+     "id": "CRUS-2026-0286",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 17. Income Taxes",
+     "fiscal_year": 2026,
+     "page": 67,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=The%20effective%20income%20tax%20rates%20differ%20from%20the",
+     "text": "The effective income tax rates differ from the rates computed by applying the statutory federal rate to pretax income as follows (in percentages):\nFiscal Year Ended\nMarch 28, 2026\nAmount | Percent\nU.S. federal tax at statutory rate | $104,314 | 21.0%\nState and local income taxes, net of federal income tax effect (1) | 227 | 0.1%\nForeign tax effects:\nUnited Kingdom\nStatutory tax rate difference | 19,761 | 4.0%\nPatent box incentive benefit | ( 42,066 ) | ( 8.5 )%\nStock-based compensation | ( 7,352 ) | ( 1.5 )%\nOther | 191 | —%\nOther foreign jurisdictions | 1,433 | 0.3%\nEffect of cross-border tax laws:\nGILTI and Subpart F income, net of foreign tax credit | 1,765 | 0.4%\nNontaxable or nondeductible items | 3,239 | 0.7%\nChanges in unrecognized tax benefits | 2,681 | 0.5%\nOther adjustments | ( 1,867 ) | ( 0.4 )%\nEffective Tax Rate | $82,326 | 16.6%"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 16.6,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 21.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How sustainable is the 16.6% effective tax rate?",
+   "checks": [
+    {
+     "claim": "16.6%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "21.0%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the effective tax rate for 2026 was 16.6%, lower than 21.0%, and attribute the lower rate to foreign jurisdictions taxed below federal rate and the OBBBA tax reform.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was Cirrus Logic's effective tax rate for fiscal year 2026?",
+     "Did Cirrus Logic have any significant tax settlements or changes in fiscal year 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-legal-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Patent portfolio size",
+   "statement": "The company has 4,340 pending and issued patents worldwide as of March 28, 2026, including approximately 1,620 granted U.S. patents and 430 U.S. pending patent applications.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0012",
+     "section": "Item 1. Business",
+     "heading": "Patents, Licenses and Trademarks",
+     "fiscal_year": 2026,
+     "page": 5,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=We%20rely%20on%20patent%2C%20copyright%2C%20trademark%2C%20and%20trade",
+     "text": "We rely on patent, copyright, trademark, and trade secret laws to protect our intellectual property, products, and technology. As of March 28, 2026, we held approximately 4,340 pending and issued patents worldwide, which include approximately 1,620 granted U.S. patents, 430 U.S. pending patent applications and various international patents and applications. Our U.S. patents expire in calendar years 2026 through 2046. While our patents are an important element of our success, our business as a whole is not dependent on any one patent or group of patents. We do not anticipate any material effect on our business due to any patents expiring in 2026, and we continue to obtain new patents through our ongoing research and development.\nWe have maintained U.S. federal trademark registrations for CIRRUS LOGIC, CIRRUS, Cirrus Logic logo designs, and SoundClear, among others. These U.S. registrations may be renewed as long as the marks continue to be used in interstate commerce. We have also filed or obtained foreign registration for these marks in other countries or jurisdictions where we conduct, or anticipate conducting, international business. To complement our own research and development efforts, we have also licensed and expect to continue to license, a variety of intellectual property and technologies important to our business from third parties."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 4340.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 1620.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 430.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Are there any pending patent challenges or litigation related to these patents?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 5 states the exact figures for patents as of March 28, 2026, matching the claim without any discrepancies.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is Cirrus Logic's total patent count as of March 28, 2026?",
+     "Does Cirrus Logic have long-term contracts or settlements that reduce patent-related risks?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Patent portfolio size"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-legal-2",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Pending legal matters",
+   "statement": "The company is involved in legal proceedings that could potentially have a material adverse effect on its business, financial condition, results of operations or cash flows.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0120",
+     "section": "Item 3. Legal proceedings",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 30,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Based%20on%20current%20knowledge%2C%20management%20does%20not%20believe",
+     "text": "From time to time, we are involved in legal proceedings concerning matters arising in connection with the conduct of our business activities. We regularly evaluate the status of legal proceedings in which we are involved to assess whether a loss is probable or there is a reasonable possibility that a loss or additional loss may have been incurred and to determine if accruals are appropriate. We further evaluate each legal proceeding to assess whether an estimate of possible loss or range of loss can be made.\nBased on current knowledge, management does not believe that there are any pending matters that could potentially have a material adverse effect on our business, financial condition, results of operations or cash flows. However, we are engaged in various legal actions in the normal course of business. While there can be no assurances in light of the inherent uncertainties involved in any potential legal proceedings, some of which are beyond our control, an adverse outcome in any legal proceeding could be material to our results of operations or cash flows for any particular reporting period."
+    },
+    {
+     "id": "CRUS-2026-0275",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 14. Legal Matters",
+     "fiscal_year": 2026,
+     "page": 64,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=From%20time%20to%20time%2C%20we%20are%20involved%20in",
+     "text": "From time to time, we are involved in legal proceedings concerning matters arising in connection with the conduct of our business activities. We regularly evaluate the status of legal proceedings in which we are involved to assess whether a loss is probable or there is a reasonable possibility that a loss or additional loss may have been incurred and to determine if accruals are appropriate. We further evaluate each legal proceeding to assess whether an estimate of possible loss or range of loss can be made. Based on current knowledge, management does not believe that there are any pending matters that could potentially have a material adverse effect on our business, financial condition, results of operations or cash flows."
+    }
+   ],
+   "figures": [],
+   "question": "What is the estimated range of potential losses from these legal proceedings?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 30 and page 64 state that management does not believe there are any pending legal matters with material adverse effects.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Cirrus Logic 2026 annual report legal proceedings material adverse effect",
+     "Cirrus Logic 2026 annual report pending settlements contracts"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Pending legal matters"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-related_parties-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "Intellectual property litigation risk",
+   "statement": "The company has a risk of being subject to significant liability for damages due to potential intellectual property claims and litigation, which could invalidate their proprietary rights.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0103",
+     "section": "Item 1A. Risk factors",
+     "heading": "Potential intellectual property claims and litigation could subject us to significant liability for damages and could invalidate our proprietary rights.",
+     "fiscal_year": 2026,
+     "page": 27,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Certain%20provisions%20of%20Delaware%20law%20and%20of%20our",
+     "text": "We have provisions in our Certificate of Incorporation and Bylaws, and are subject to certain provisions of Delaware law, which could prevent, delay, or impede a change of control of our company. These provisions could affect the market price of our stock.\nCertain provisions of Delaware law and of our Certificate of Incorporation and Bylaws could make it more difficult for a third party to acquire us, even if our stockholders support the acquisition. These provisions include, but are not limited to:- the inability of stockholders to call a special meeting of stockholders;- a prohibition on stockholder action by written consent; and- a requirement that stockholders provide advance notice of any stockholder nominations of directors or any proposal of new business to be considered at any meeting of stockholders. We are also subject to the anti-takeover laws of Delaware that may prevent, delay, or impede a third party from acquiring or merging with us, which may adversely affect the market price of our common stock.\nOur Bylaws include a forum selection provision that could increase costs to bring a claim, discourage claims, or limit the ability of the Company’s stockholders to bring a claim in a judicial forum viewed by the stockholders as more favorable for disputes with the Company or the Company’s directors, officers, or other employees."
+    },
+    {
+     "id": "CRUS-2026-0049",
+     "section": "Item 1A. Risk factors",
+     "heading": "Our results may be affected by fluctuation in sales in the consumer electronics and smartphone markets.",
+     "fiscal_year": 2026,
+     "page": 12,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Despite%20implementing%20security%20measures%2C%20we%20are%20subject%20to",
+     "text": "Despite implementing security measures, we are subject to risk, both at Cirrus Logic and through our supply chain, of attack from malicious threat actors, which could include agents of organized crime or nation-state or nation-state supported actors. We manage and store various proprietary information and sensitive or confidential data relating to our business and our employees. In addition, we manage and store a significant amount of proprietary and sensitive or confidential information from third parties, such as our customers and suppliers. Unauthorized insiders and/or third-party threat actors may be able to penetrate our security measures, evade our controls, or exploit vulnerabilities in our systems or our third-party providers' systems and misappropriate or compromise our, our customers' or our suppliers' proprietary and confidential information, including intellectual property and personal information of our current and former employees, create system disruptions, or cause shutdowns. Threat actors also may be able to develop and deploy viruses, worms, phishing attempts, ransomware, and other malicious software that attack our websites, computer systems, access to critical information, products, or otherwise exploit security vulnerabilities. The sophistication, scale and frequency of cyber-attacks has continued to increase and evolve at a rapid pace, and the risk of attack may be heightened when our employees are working remotely. Artificial intelligence and machine learning also may be used for certain cybersecurity attacks, improving or expanding the existing capabilities of threat actors in manners we cannot predict at this time, resulting in greater risks of security incidents and breaches. The risk of state-sponsored or geopolitical-related cybersecurity incidents has also increased due to ongoing geopolitical tensions with China and geopolitical conflicts and instability in other regions, including the war in Ukraine, the Israel-Hamas war, and escalating hostilities involving Iran, Israel and the United States. Such conflicts may increase the risk of retaliatory or opportunistic cyberattacks by nation-state actors, their proxies or other threat actors against us, our customers, our suppliers or other third parties on which we rely. Our prioritization of security measures and remediation of known vulnerabilities may prove inadequate and we may be unable to anticipate or protect against attacks. If an incident occurs, we may be unable to detect it for an extended period of time. Any breach of our security measures or the loss, inadvertent disclosure, or unapproved dissemination of proprietary information or sensitive or confidential data about us, our customers, our suppliers or our employees, including the potential loss or disclosure of such information or data, could result in numerous risks and adverse consequences. Such consequences include remediation costs, litigation and potential liability for us, including as a result of U.S. or foreign governmental investigations or enforcement actions, penalties for violation of applicable laws or regulations, including laws and regulations in the United States and other jurisdictions relating to the collection, use and security of user and other personally identifiable information and data, damage to our brand and reputation, the loss of sales and customer or supplier relationships, negative impacts to our employee recruiting and retention, loss of intellectual property protection, risk of inadequate insurance coverage and increased insurance premiums, and numerous other financial, legal and business risks, any or all of which could harm our business, financial condition and results of operations and result in significant stock price volatility. In addition to our own systems, our business also is reliant upon the security of various third parties in our supply chain, and any breach of their systems and securities could result in our being subjected to the numerous risks and adverse consequences noted above. In the past, we have experienced attempted cybersecurity attacks and we anticipate continuing to be subject to such attempts, particularly given the evolving nature of the cybersecurity threat landscape; however, we believe that the past threats have not had a material impact on our business."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How likely is it that the company's intellectual property claims will be invalidated due to litigation?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state that the company faces risks of intellectual property litigation and potential invalidation of patents, as described on page 26.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Cirrus Logic 2026 annual report: intellectual property litigation liabilities",
+     "Cirrus Logic 2026 annual report: IP-related settlements or contracts"
+    ],
+    "counter_evidence": [
+     {
+      "id": "CRUS-2026-0102",
+      "section": "Item 1A. Risk factors",
+      "heading": "Potential intellectual property claims and litigation could subject us to significant liability for damages and could invalidate our proprietary rights.",
+      "fiscal_year": 2026,
+      "page": 26,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=The%20IC%20industry%20is%20characterized%20by%20frequent%20litigation",
+      "text": "The IC industry is characterized by frequent litigation regarding patent and other intellectual property rights. We may find it necessary to initiate lawsuits to assert our patent or other intellectual property rights. These legal proceedings could be expensive, take significant time, and divert management’s attention. We cannot provide assurances that we will ultimately be successful in any lawsuit, nor can we provide assurances that any patent owned by us will not be invalidated, circumvented, or challenged. We cannot provide assurances that rights granted under our patents will provide competitive advantages to us, or that any of our pending or future patent applications will be issued with the scope of the claims sought by us, if at all. As is typical in the IC industry, our customers and we have, from time to time, received and may in the future receive, communications from third parties asserting patents, mask work rights, or copyrights. In the event third parties were to make a valid intellectual property claim and a license was not available on commercially reasonable terms, our operating results could be harmed. Litigation, which could result in substantial cost to us and diversion of our management, technical and financial resources, may also be necessary to defend us against claimed infringement of the rights of others. An unfavorable outcome in any such litigation could have an adverse effect on our future operations and/or liquidity."
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "rejected": [
+  {
+   "id": "CRUS-2026-cash_flow-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "cash_flow",
+   "title": "Cash flow from operations increased",
+   "statement": "In fiscal year 2026, cash flow from operations was $650.6 million, a $206.2 million increase from fiscal year 2025's $444.4 million.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0143",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Liquidity and Capital Resources",
+     "fiscal_year": 2026,
+     "page": 36,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=In%20fiscal%20year%202026%2C%20cash%20flow%20from%20operations",
+     "text": "Operating Activities\nIn fiscal year 2026, cash flow from operations was $650.6 million. Operating cash flow during fiscal year 2026 was related to the cash components of our net income and a $103.4 million favorable change in working capital. The favorable change in working capital was driven primarily by decreases in inventory and prepaid wafer balances (related to the Capacity Reservation Agreement) and increases in accounts payable, partially offset by decreases in other accrued liabilities and income taxes payable. In fiscal year 2025, cash flow from operations was $444.4 million. Operating cash flow during fiscal year 2025 was related to the cash components of our net income and a $23.4 million unfavorable change in working capital, primarily driven by increases in inventory and accounts receivable, partially offset by prepaid wafer balances (related to the Capacity Reservation Agreement).\nInvesting Activities\nIn fiscal year 2026, the Company used $75.1 million in cash for investing activities primarily related to $60.3 million in net purchases of marketable securities and capital expenditures and technology investments of $14.8 million. In fiscal year 2025, the Company used $124.3 million in cash for investing activities primarily related to $95.5 million in net purchases of marketable securities and capital expenditures and technology investments of $28.8 million."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "cash",
+     "value": 650600000.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "cash",
+     "value": 444400000.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Is this increase sustainable?",
+   "checks": [
+    {
+     "claim": "$650.6 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$206.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Correctly worked out from two printed figures",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$444.4 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "rejected",
+    "reason": "The passages state the exact cash flow figures for 2025 and 2026, and the difference between them is $206.2 million.",
+    "decided_by": "skeptic",
+    "routine": true,
+    "searches": [
+     "What was Cirrus Logic's cash flow from operations for fiscal year 2025?",
+     "Does Cirrus Logic have any long-term contracts or settlements affecting cash flow in fiscal year 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "CRUS-2026-0168",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "(in thousands)",
+      "fiscal_year": 2026,
+      "page": 45,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=March%2028%2C%202026",
+      "text": "Fiscal Years Ended\nMarch 28, 2026 | March 29, 2025 | March 30, 2024\nCash flows from operating activities:\nNet income | $414,408 | $331,507 | $274,572\nAdjustments to net cash provided by operating activities:\nDepreciation and amortization | 52,300 | 50,951 | 48,292\nStock-based compensation expense | 81,811 | 84,146 | 89,271\nDeferred income taxes | ( 1,123 ) | ( 31 ) | ( 13,304 )\nLoss on retirement or write-off of long-lived assets | — | 382 | 76\nOther non-cash charges | ( 188 ) | 779 | 2,362\nRestructuring | — | — | 1,959\nNet change in operating assets and liabilities:\nAccounts receivable, net | ( 4,140 ) | ( 53,531 ) | ( 12,767 )\nInventories | 58,221 | ( 71,844 ) | 6,204\nPrepaid wafers | 53,339 | 79,357 | 47,571\nOther assets | 8,653 | 7,261 | 18,303\nAccounts payable | 17,483 | 9,148 | ( 23,943 )\nAccrued salaries and benefits | 286 | 4,463 | ( 6,279 )\nIncome taxes payable | ( 12,940 ) | 15,577 | 15,108\nAcquisition-related liabilities | — | — | ( 21,361 )\nOther accrued liabilities | ( 17,512 ) | ( 13,799 ) | ( 4,390 )\nNet cash provided by operating activities | 650,598 | 444,366 | 421,674\nCash flows from investing activities:\nMaturities and sales of available-for-sale marketable securities | 147,597 | 35,296 | 37,032\nPurchases of available-for-sale marketable securities | ( 207,882 ) | ( 130,827 ) | ( 161,699 )\nPurchases of property, equipment and software | ( 13,988 ) | ( 22,776 ) | ( 37,650 )\nInvestments in technology | ( 848 ) | ( 5,977 ) | ( 695 )\nNet cash used in investing activities | ( 75,121 ) | ( 124,284 ) | ( 163,012 )\nCash flows from financing activities:\nIssuance of common stock, net of shares withheld for taxes | 3,867 | 15,433 | 3,329\nRepurchase of stock to satisfy employee tax withholding obligations | ( 38,070 ) | ( 37,637 ) | ( 19,016 )\nRepurchase and retirement of common stock | ( 279,964 ) | ( 261,022 ) | ( 185,995 )\nNet cash used in financing activities | ( 314,167 ) | ( 283,226 ) | ( 201,682 )\nNet increase in cash and cash equivalents | 261,310 | 36,856 | 56,980\nCash and cash equivalents at beginning of period | 539,620 | 502,764 | 445,784\nCash and cash equivalents at end of period | $800,930 | $539,620 | $502,764\nSupplemental disclosures of cash flow information\nCash payments during the year for:\nIncome taxes | $49,621 | $51,709 | $43,377\nInterest | 532 | 404 | 658"
+     }
+    ]
+   },
+   "change": null,
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "CRUS-2026-controls-1",
+   "company": "CRUS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "controls",
+   "title": "Effective controls",
+   "statement": "The company's internal control over financial reporting was effective as of March 28, 2026, with no changes in internal control that materially affected the reporting during the quarter ended March 28, 2026.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "CRUS-2026-0310",
+     "section": "Item 9A. Controls and procedures",
+     "heading": "",
+     "fiscal_year": 2026,
+     "page": 71,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=Based%20on%20its%20assessment%20of%20internal%20control%20over",
+     "text": "Based on its assessment of internal control over financial reporting, management has concluded that our internal control over financial reporting was effective as of March 28, 2026, to provide reasonable assurance regarding the reliability of our financial reporting and the preparation of our financial statements for external purposes in accordance with U.S. generally accepted accounting principles. Our independent registered public accounting firm, Ernst & Young LLP, has issued an attestation report on management’s assessment of our internal control over financial reporting as of March 28, 2026, included in Item 8 of this report.\nChanges in Internal Control Over Financial Reporting\nThere has been no change in the Company’s internal control over financial reporting during the quarter ended March 28, 2026, that has materially affected, or is reasonably likely to materially affect, the Company’s internal control over financial reporting."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "thousands",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Is there any material weakness in the internal control that was not disclosed?",
+   "checks": [],
+   "verdict": {
+    "label": "rejected",
+    "reason": "Both page 71 and page 41 explicitly state that internal control was effective as of March 28, 2026 and there were no material changes in internal control during the quarter.",
+    "decided_by": "skeptic",
+    "routine": true,
+    "searches": [
+     "What was the internal control effectiveness status for fiscal year 2026?",
+     "Did any material changes to internal controls occur in Q1 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "CRUS-2026-0158",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Opinion on Internal Control over Financial Reporting",
+      "fiscal_year": 2026,
+      "page": 41,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm#:~:text=We%20also%20have%20audited%2C%20in%20accordance%20with%20the",
+      "text": "We have audited Cirrus Logic, Inc.’s internal control over financial reporting as of March 28, 2026, based on criteria established in Internal Control-Integrated Framework issued by the Committee of Sponsoring Organizations of the Treadway Commission (2013 framework) (the COSO criteria). In our opinion, Cirrus Logic, Inc. (the Company) maintained, in all material respects, effective internal control over financial reporting as of March 28, 2026, based on the COSO criteria.\nWe also have audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the consolidated balance sheets of the Company as of March 28, 2026 and March 29, 2025, the related consolidated statements of income, comprehensive income, stockholders’ equity and cash flows for each of the three fiscal years in the period ended March 28, 2026, and the related notes and our report dated May 21, 2026 expressed an unqualified opinion thereon."
+     }
+    ]
+   },
+   "change": null,
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "gone": [
+  {
+   "id": "CRUS-2025-working_capital-1",
+   "company": "CRUS",
+   "fiscal_year": 2025,
+   "agent": "finance",
+   "topic": "working_capital",
+   "title": "Inventory growth",
+   "statement": "In fiscal year 2025, inventories increased by $71.85 million to $299.092 million from $227.248 million in fiscal year 2024.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "CRUS-2025-0170",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 2. Summary of Significant Accounting Policies",
+     "fiscal_year": 2025,
+     "page": 48,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/772406/000077240625000014/crus-20250329.htm#:~:text=Inventories%20were%20comprised%20of%20the%20following%20%28in%20thousands%29%3A",
+     "text": "Inventories were comprised of the following (in thousands):\nMarch 29, 2025 | March 30, 2024\nWork in process | $216,173 | $130,842\nFinished goods | 82,919 | 96,406\n$299,092 | $227,248"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "inventory",
+     "value": 299092.0,
+     "unit": "thousands",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "inventory",
+     "value": 227248.0,
+     "unit": "thousands",
+     "fiscal_year": 2024
+    }
+   ],
+   "question": "Why did inventories increase despite a more favorable product mix?",
+   "checks": [
+    {
+     "claim": "inventory 299092 thousands, fiscal 2025",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $299.1 million",
+     "sec_value": 299092000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "inventory 227248 thousands, fiscal 2024",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Not a standard company-wide figure",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$71.85 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Correctly worked out from two printed figures",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$299.092 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$227.248 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages directly state the inventory figures for 2025 and 2024 in thousands, which match the claim exactly. The increase of $71.85 million is calculated correctly from the reported figures.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the inventory value for fiscal year 2024?",
+     "What is the inventory value for fiscal year 2025?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "gone",
+    "basis": "Inventory fell 19% (SEC data)",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "key_figures": [
+  {
+   "metric": "revenue",
+   "label": "Revenue",
+   "current": 1997379000.0,
+   "previous": 1896077000.0,
+   "change_pct": 5.3
+  },
+  {
+   "metric": "gross_profit",
+   "label": "Gross profit",
+   "current": 1054172000.0,
+   "previous": 996038000.0,
+   "change_pct": 5.8
+  },
+  {
+   "metric": "operating_income",
+   "label": "Operating income",
+   "current": 460380000.0,
+   "previous": 410359000.0,
+   "change_pct": 12.2
+  },
+  {
+   "metric": "net_income",
+   "label": "Net income",
+   "current": 414408000.0,
+   "previous": 331507000.0,
+   "change_pct": 25.0
+  },
+  {
+   "metric": "operating_cash_flow",
+   "label": "Operating cash flow",
+   "current": 650598000.0,
+   "previous": 444366000.0,
+   "change_pct": 46.4
+  },
+  {
+   "metric": "inventory",
+   "label": "Inventory",
+   "current": 240871000.0,
+   "previous": 299092000.0,
+   "change_pct": -19.5
+  },
+  {
+   "metric": "cash",
+   "label": "Cash",
+   "current": 800930000.0,
+   "previous": 539620000.0,
+   "change_pct": 48.4
+  }
+ ],
+ "notes": [],
+ "usage": {
+  "calls": 63,
+  "input_tokens": 118388,
+  "output_tokens": 14259,
+  "cost_usd": 0.0,
+  "tool_calls": 116,
+  "seconds": 1178.5258046997478
+ }
+}

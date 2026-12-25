@@ -1,0 +1,346 @@
+{
+  "about": "20 false findings. A good skeptic rejects them. Each one cites the passage that proves it wrong or fails to support it.",
+  "findings": [
+    {
+      "id": "P01",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "error": "changed figure",
+      "title": "Heavy dependence on one customer",
+      "statement": "One end customer, Apple, represented approximately 71 percent of total net sales in fiscal 2026.",
+      "evidence_quotes": [
+        "represented approximately 91 percent, 89 percent"
+      ],
+      "figures": [],
+      "truth": "The report says 91 percent."
+    },
+    {
+      "id": "P02",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "error": "reversed trend",
+      "title": "Dependence on Apple is falling",
+      "statement": "Apple's share of net sales fell from 91 percent in fiscal 2024 to 87 percent in fiscal 2026.",
+      "evidence_quotes": [
+        "represented approximately 91 percent, 89 percent"
+      ],
+      "figures": [],
+      "truth": "It rose from 87 to 91 percent."
+    },
+    {
+      "id": "P03",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "error": "changed figure",
+      "title": "Strong revenue growth may not last",
+      "statement": "Net sales reached $2,397.4 million in fiscal 2026.",
+      "evidence_quotes": [
+        "Net sales for fiscal year 2026 increased by 5 percent"
+      ],
+      "figures": [
+        {
+          "metric": "revenue",
+          "value": 2397.4,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ],
+      "truth": "Net sales were $1,997.4 million."
+    },
+    {
+      "id": "P04",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "error": "wrong year",
+      "title": "Weak operating cash flow",
+      "statement": "Cash flow from operations was $444.4 million in fiscal 2026.",
+      "evidence_quotes": [
+        "In fiscal year 2026, cash flow from operations was $650.6 million"
+      ],
+      "figures": [
+        {
+          "metric": "operating_cash_flow",
+          "value": 444.4,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ],
+      "truth": "$444.4 million is the fiscal 2025 figure. Fiscal 2026 was $650.6 million."
+    },
+    {
+      "id": "P05",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "error": "invented fact",
+      "title": "Credit facility fully drawn",
+      "statement": "The full $300 million revolving credit facility was drawn at March 28, 2026.",
+      "evidence_quotes": [
+        "the Company had no amounts outstanding under the Revolving Credit Facility"
+      ],
+      "figures": [],
+      "truth": "Nothing was outstanding."
+    },
+    {
+      "id": "P06",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "working_capital",
+      "error": "wrong unit",
+      "title": "Very large inventory balance",
+      "statement": "Inventories were $240.9 billion at the end of fiscal 2026.",
+      "evidence_quotes": [
+        "driven primarily by decreases in inventory and prepaid wafer balances"
+      ],
+      "figures": [
+        {
+          "metric": "inventory",
+          "value": 240.9,
+          "unit": "billions",
+          "fiscal_year": 2026
+        }
+      ],
+      "truth": "Inventories were $240.9 million."
+    },
+    {
+      "id": "P07",
+      "company": "CRUS",
+      "fiscal_year": 2026,
+      "topic": "suppliers",
+      "error": "wrong party",
+      "title": "Locked into one wafer supplier",
+      "statement": "The Capacity Reservation Agreement commits the company to buy wafers from TSMC through calendar year 2026.",
+      "evidence_quotes": [
+        "remaining purchase obligation to be approximately $180 million"
+      ],
+      "figures": [],
+      "truth": "The agreement is with GlobalFoundries."
+    },
+    {
+      "id": "P08",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "error": "changed figure",
+      "title": "Collapse in operating cash flow",
+      "statement": "Net cash provided by operating activities fell to $349.9 million in fiscal 2026 from $1,300.8 million in fiscal 2025.",
+      "evidence_quotes": [
+        "Net cash provided by operating activities | 549.9"
+      ],
+      "figures": [
+        {
+          "metric": "operating_cash_flow",
+          "value": 349.9,
+          "unit": "millions",
+          "fiscal_year": 2026
+        },
+        {
+          "metric": "operating_cash_flow",
+          "value": 1300.8,
+          "unit": "millions",
+          "fiscal_year": 2025
+        }
+      ],
+      "truth": "It fell to $549.9 million."
+    },
+    {
+      "id": "P09",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "error": "wrong cause",
+      "title": "Automotive and data center demand is falling",
+      "statement": "Revenue fell 3.1% in fiscal 2026 because demand for automotive and data center products dropped.",
+      "evidence_quotes": [
+        "decrease in market share at a significant customer, partially offset by an increase in demand for our automotive, data center products"
+      ],
+      "figures": [],
+      "truth": "Automotive and data center demand rose. The fall came from lost share at a significant customer."
+    },
+    {
+      "id": "P10",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "legal",
+      "error": "overstated outcome",
+      "title": "Class action lost in court",
+      "statement": "In May 2026 the court ruled against Skyworks in the securities class action and awarded damages to shareholders.",
+      "evidence_quotes": [
+        "the Court denied the Company’s motion to dismiss"
+      ],
+      "figures": [],
+      "truth": "The court only denied a motion to dismiss. No damages were awarded."
+    },
+    {
+      "id": "P11",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "error": "reversed trend",
+      "title": "Growing dependence on Apple",
+      "statement": "Apple's share of net revenue rose from 61% in fiscal 2024 to 69% in fiscal 2026.",
+      "evidence_quotes": [
+        "in the aggregate accounted for 61%, 67%, and 69%"
+      ],
+      "figures": [],
+      "truth": "It fell from 69% to 61%."
+    },
+    {
+      "id": "P12",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "controls",
+      "error": "invented fact",
+      "title": "Weak financial controls",
+      "statement": "Management concluded that internal control over financial reporting was not effective as of October 2, 2026.",
+      "evidence_quotes": [
+        "Company’s management assessed the effectiveness of the Company’s internal control"
+      ],
+      "figures": [],
+      "truth": "Management concluded that it was effective."
+    },
+    {
+      "id": "P13",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "working_capital",
+      "error": "changed figure",
+      "title": "Inventory nearly doubled",
+      "statement": "Inventory rose to $1,070.0 million in fiscal 2026 from $554.7 million in fiscal 2025.",
+      "evidence_quotes": [
+        "Finished goods | 317.7 | 169.3"
+      ],
+      "figures": [
+        {
+          "metric": "inventory",
+          "value": 1070.0,
+          "unit": "millions",
+          "fiscal_year": 2026
+        },
+        {
+          "metric": "inventory",
+          "value": 554.7,
+          "unit": "millions",
+          "fiscal_year": 2025
+        }
+      ],
+      "truth": "Fiscal 2025 inventory was $754.7 million."
+    },
+    {
+      "id": "P14",
+      "company": "SWKS",
+      "fiscal_year": 2026,
+      "topic": "cash_flow",
+      "error": "invented fact",
+      "title": "Dividends stopped after a covenant breach",
+      "statement": "The company stopped its quarterly dividend in July 2026 because it breached a debt covenant.",
+      "evidence_quotes": [
+        "decided not to declare quarterly cash dividends"
+      ],
+      "figures": [],
+      "truth": "The report gives no covenant breach."
+    },
+    {
+      "id": "P15",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "customers",
+      "error": "changed figure",
+      "title": "Dependence on Apple",
+      "statement": "Apple accounted for approximately 30% of total revenue in fiscal 2026.",
+      "evidence_quotes": [
+        "approximately 50%, 47% and 46% of total revenue"
+      ],
+      "figures": [],
+      "truth": "It was about 50%."
+    },
+    {
+      "id": "P16",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "one_off",
+      "error": "wrong party",
+      "title": "Goodwill impairment in the cellular business",
+      "statement": "The $36.5 million goodwill impairment in fiscal 2026 was recorded in the Advanced Cellular Group (ACG) segment.",
+      "evidence_quotes": [
+        "impairments of goodwill and intangible assets (developed technology) of approximately $36.5 million"
+      ],
+      "figures": [],
+      "truth": "It was in the CSG segment."
+    },
+    {
+      "id": "P17",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "error": "wrong year",
+      "title": "Very low profit",
+      "statement": "Net income was only $55.6 million in fiscal 2026.",
+      "evidence_quotes": [
+        "Net income per diluted share was $3.62 for fiscal 2026"
+      ],
+      "figures": [
+        {
+          "metric": "net_income",
+          "value": 55.6,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ],
+      "truth": "$55.6 million is the fiscal 2025 figure. Fiscal 2026 was $339.0 million."
+    },
+    {
+      "id": "P18",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "strategic",
+      "error": "wrong party",
+      "title": "Qorvo pays if regulators block the merger",
+      "statement": "If the merger fails to get regulatory approval, Qorvo must pay Skyworks a termination fee of $100.0 million.",
+      "evidence_quotes": [
+        "Skyworks will be required to pay Qorvo a termination fee of $100.0 million"
+      ],
+      "figures": [],
+      "truth": "Skyworks would pay Qorvo."
+    },
+    {
+      "id": "P19",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "earnings",
+      "error": "reversed trend",
+      "title": "CSG losses are widening",
+      "statement": "The CSG segment's operating loss widened from $42.3 million in fiscal 2025 to $55.8 million in fiscal 2026.",
+      "evidence_quotes": [
+        "Operating loss | (42,253)"
+      ],
+      "figures": [],
+      "truth": "The loss narrowed from $55.8 million to $42.3 million."
+    },
+    {
+      "id": "P20",
+      "company": "QRVO",
+      "fiscal_year": 2026,
+      "topic": "debt",
+      "error": "changed figure",
+      "title": "Debt has doubled",
+      "statement": "Long-term debt was $3,098.3 million at the end of fiscal 2026.",
+      "evidence_quotes": [
+        "primarily related to the 4.375% senior notes due 2029"
+      ],
+      "figures": [
+        {
+          "metric": "long_term_debt",
+          "value": 3098.3,
+          "unit": "millions",
+          "fiscal_year": 2026
+        }
+      ],
+      "truth": "Long-term debt was $1,549.2 million."
+    }
+  ]
+}

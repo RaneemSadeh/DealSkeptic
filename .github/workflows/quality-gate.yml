@@ -1,0 +1,38 @@
+name: Quality gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Code style
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: Tests
+        run: uv run pytest -q
+      - name: Scores must be current and within the limits
+        run: uv run dealskeptic gate
+
+  container:
+    needs: tests  # no container is built when a test or the gate fails
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t dealskeptic .
+      - name: The container starts and shows a report
+        run: |
+          docker run -d --name app -p 8000:8000 -e API_HOST=0.0.0.0 dealskeptic
+          for i in $(seq 1 30); do curl -fs localhost:8000/healthz && break || sleep 1; done
+          curl -fs localhost:8000/api/companies | grep -q SWKS
+          docker logs app

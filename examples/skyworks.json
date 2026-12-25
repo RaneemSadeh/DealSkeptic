@@ -1,0 +1,2132 @@
+{
+ "run_id": "SWKS-20261225-142200",
+ "created_at": "2026-12-25T14:22:00+00:00",
+ "company": "SWKS",
+ "company_name": "Skyworks Solutions",
+ "fiscal_year": 2026,
+ "previous_year": 2025,
+ "model": "qwen3:4b",
+ "fingerprint": "c5ea58a5d58014b5",
+ "findings": [
+  {
+   "id": "SWKS-2026-cash_flow-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "cash_flow",
+   "title": "Operating cash flow decline",
+   "statement": "Cash provided by operating activities decreased by $750.9 million in fiscal 2026 compared to fiscal 2025, primarily due to inventory and lower net income.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0175",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Cash provided by operating activities:",
+     "fiscal_year": 2026,
+     "page": 41,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Cash%20provided%20by%20operating%20activities%20consists%20of%20net",
+     "text": "Cash provided by operating activities consists of net income for the period adjusted for certain non-cash items and changes in certain operating assets and liabilities. The $750.9 million decrease in cash provided by operating activities for fiscal 2026, as compared to fiscal 2025, was primarily related to a decrease in cash inflows as a result of changes to working capital (net of cash) of $470.8 million, due primarily to inventory and lower net income."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "cash",
+     "value": 750.9,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "cash",
+     "value": 750.9,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did inventory increase so much?",
+   "checks": [
+    {
+     "claim": "cash 750.9 millions, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($2,606.1 million). Probably a part of it",
+     "sec_value": 2606100000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "cash 750.9 millions, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($1,161.3 million). Probably a part of it",
+     "sec_value": 1161300000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "$750.9 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact decrease amount and the primary causes as claimed.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the actual cash from operations for 2026 Skyworks?",
+     "Did Skyworks have a major contract or settlement affecting 2026 cash flow?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Operating cash flow decline"
+   },
+   "attempt": 2,
+   "first_version": "Cash provided by operating activities decreased by $470.8 million in fiscal 2026 compared to fiscal 2025, primarily due to changes in working capital (net of cash).",
+   "first_rejection": "The claim states a $470.8 million decrease, but the report says $750.9 million decrease. The cause is also different: claim says 'changes in working capital', report says 'inventory and lower net income'."
+  },
+  {
+   "id": "SWKS-2026-customers-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "customers",
+   "title": "Apple concentration risk",
+   "statement": "In fiscal 2026, Apple accounted for more than ten percent of Skyworks Solutions' net revenue, and the three largest accounts receivable balances comprised 75% of aggregate gross accounts receivable as of October 2, 2026.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0019",
+     "section": "Item 1. Business",
+     "heading": "Customer Concentration",
+     "fiscal_year": 2026,
+     "page": 10,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=A%20small%20number%20of%20OEMs%20historically%20has%20accounted",
+     "text": "A small number of OEMs historically has accounted for a significant portion of our net revenue. In each of the fiscal years ended October 2, 2026 (“fiscal 2026”), October 3, 2025 (“fiscal 2025”), and September 27, 2024 (“fiscal 2024”), Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, constituted more than ten percent of our net revenue. Further, the Company’s three largest accounts receivable balances comprised 75% and 82% of aggregate gross accounts receivable as of October 2, 2026 and October 3, 2025, respectively. For further information regarding customer concentrations, see Note 14 to Item 8 of this Annual Report on Form 10-K."
+    },
+    {
+     "id": "SWKS-2026-0060",
+     "section": "Item 1A. Risk factors",
+     "heading": "We rely on a small number of customers for a large portion of our sales.",
+     "fiscal_year": 2026,
+     "page": 18,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Significant%20portions%20of%20our%20sales%20are%20concentrated%20among",
+     "text": "Significant portions of our sales are concentrated among a limited number of customers. If we lost one or more of these major customers, if one or more major customers significantly decreased its orders for our products, or if one or more major customers delay or do not make payments in a timely manner, our business, results of operations, and financial condition could be materially and adversely impacted, which could adversely affect our stock price. In each of fiscal 2026, fiscal 2025, and fiscal 2024, one customer accounted for greater than ten percent of our net revenue. As of October 2, 2026, three customers represented 75% of our aggregate gross accounts receivable. For further discussion on customer concentration, see Note 14 to Item 8 of this Annual Report on Form 10-K."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "revenue",
+     "value": 3959.6,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "receivables",
+     "value": 75.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Is Apple's share of revenue still above ten percent in fiscal 2027?",
+   "checks": [
+    {
+     "claim": "75%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Both facts are directly stated in the passages: Apple's revenue share is 61% (page 73), and the 75% accounts receivable balance is confirmed (page 10 and page 73).",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was Skyworks Solutions' net revenue from Apple in fiscal 2026?",
+     "What percentage of gross accounts receivable was held by the top three customers as of Oct 2, 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2026-0313",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Note 14. SEGMENT INFORMATION AND CONCENTRATIONS",
+      "fiscal_year": 2026,
+      "page": 73,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Financial%20instruments%20that%20potentially%20subject%20the%20Company%20to",
+      "text": "Concentrations\nFinancial instruments that potentially subject the Company to concentration of credit risk consist principally of trade accounts receivable. Trade accounts receivable are primarily derived from sales to manufacturers of communications and consumer products and electronic component distributors. The Company performs ongoing credit evaluations of customers.\nDuring fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company’s net revenue, respectively.\nThe Company’s three largest accounts receivable balances comprised 75% and 82% of aggregate gross accounts receivable as of October 2, 2026 and October 3, 2025, respectively."
+     }
+    ]
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Customer concentration risk"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-customers-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "customers",
+   "title": "Customer concentration risk",
+   "statement": "In fiscal 2026, the three largest customers represented 75% of aggregate gross accounts receivable, and one customer accounted for greater than ten percent of net revenue.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0060",
+     "section": "Item 1A. Risk factors",
+     "heading": "We rely on a small number of customers for a large portion of our sales.",
+     "fiscal_year": 2026,
+     "page": 18,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Significant%20portions%20of%20our%20sales%20are%20concentrated%20among",
+     "text": "Significant portions of our sales are concentrated among a limited number of customers. If we lost one or more of these major customers, if one or more major customers significantly decreased its orders for our products, or if one or more major customers delay or do not make payments in a timely manner, our business, results of operations, and financial condition could be materially and adversely impacted, which could adversely affect our stock price. In each of fiscal 2026, fiscal 2025, and fiscal 2024, one customer accounted for greater than ten percent of our net revenue. As of October 2, 2026, three customers represented 75% of our aggregate gross accounts receivable. For further discussion on customer concentration, see Note 14 to Item 8 of this Annual Report on Form 10-K."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "receivables",
+     "value": 75.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "revenue",
+     "value": 3959.6,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How many customers represent more than 10% of revenue?",
+   "checks": [
+    {
+     "claim": "75%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 18 states that in fiscal 2026, three customers represented 75% of aggregate gross accounts receivable and one customer accounted for greater than ten percent of net revenue.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the total gross accounts receivable for Skyworks Solutions in fiscal 2026?",
+     "Did Skyworks Solutions have any long-term contracts or settlements with major customers in fiscal 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Customer concentration risk"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-debt-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "debt",
+   "title": "New high-yield debt issuance",
+   "statement": "In fiscal 2026, Skyworks issued $800.0 million of 5.00% Senior Notes due 2028, $600.0 million of 5.75% Senior Notes due 2032, and $600.0 million of 6.25% Senior Notes due 2036, and repaid $500.0 million of its 2026 Notes at maturity.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0320",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 16. DEBT",
+     "fiscal_year": 2026,
+     "page": 74,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=On%20May%2026%2C%202021%2C%20the%20Company%20issued%20%24500.0",
+     "text": "Senior Notes\nOn August 10, 2026, the Company issued $800.0 million of its 5.00% Senior Notes due 2028 (the “2028 Notes”), $600.0 million of its 5.75% Senior Notes due 2032 (the “2032 Notes”), and $600.0 million of its 6.25% Senior Notes due 2036 (the “2036 Notes”).\nOn May 26, 2021, the Company issued $500.0 million of its 1.80% Senior Notes due 2026 (the “2026 Notes”) and $500.0 million of its 3.00% Senior Notes due 2031 (the “2031 Notes” and, collectively with the 2026 Notes, the 2028 Notes, the 2032 Notes, and the 2036 Notes, the “Notes”). During fiscal 2026, the Company repaid $500.0 million of the 2026 Notes at maturity.\nThe Notes are senior unsecured obligations of the Company and rank equally in right of payment with all of the Company’s existing and future senior unsecured debt, but effectively junior to any of the Company’s senior secured debt to the extent of the value of collateral securing such debt, and are structurally subordinated to all existing and future obligations of the Company’s subsidiaries. The Notes will mature on their respective maturity dates, unless earlier redeemed in accordance with their terms. Interest on the 2028 Notes and the 2036 Notes is payable on February 10 and August 10 of each year. Interest on the 2031 Notes is payable on June 1 and December 1 of each year. Interest on the 2032 Notes is payable on January 10 and July 10 of each year."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 800.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 600.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 600.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 500.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Why did Skyworks issue new debt with higher interest rates in 2026 compared to 2025?",
+   "checks": [
+    {
+     "claim": "$800.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$600.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$500.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "5.00%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "5.75%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "6.25%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "All facts in the claim are explicitly stated in the passages with the correct figures, years, and events.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is the total debt issued by Skyworks in 2026?",
+     "Did Skyworks repay 2026 Notes in 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-earnings-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "earnings",
+   "title": "Net revenue decline",
+   "statement": "Net revenue decreased 3.1% to $3,959.6 million in fiscal 2026, as compared to $4,086.9 million in fiscal 2025, driven primarily by a decrease in market share at a significant customer.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0156",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "General",
+     "fiscal_year": 2026,
+     "page": 38,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=%E2%80%A2Our%20ending%20cash%2C%20cash%20equivalents%2C%20and%20marketable%20securities",
+     "text": "During the fiscal year ended October 2, 2026, the following key factors contributed to our overall results of operations, financial position, and cash flows:\n•Net revenue decreased 3.1% to $3,959.6 million in fiscal 2026, as compared to $4,086.9 million in fiscal 2025, driven primarily by a decrease in market share at a significant customer, partially offset by an increase in demand for our automotive, data center products, and Wi-Fi products.\n•Our ending cash, cash equivalents, and marketable securities balance increased 87.7% to $2,606.1 million in fiscal 2026, as compared to $1,388.4 million in fiscal 2025. The increase in cash and cash equivalents during fiscal 2026 was primarily due to the borrowing of $800.0 million of the 2028 Notes, $600.0 million of the 2032 Notes, and $600.0 million of the 2036 Notes, which were used in fiscal 2027 to fund the cash portion of the Mergers, as well as cash generated from operations of $549.9 million, partially offset by repayments of debt of $500.0 million, dividend payments of $320.1 million, capital expenditures of $320.6 million, and share repurchases of $114.5 million."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "net_income",
+     "value": 3959.6,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "net_income",
+     "value": 4086.9,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "What is the specific customer that lost market share?",
+   "checks": [
+    {
+     "claim": "net income 3959.6 millions, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($172.1 million). Probably a part of it",
+     "sec_value": 172100000.0,
+     "sec_tag": "NetIncomeLoss"
+    },
+    {
+     "claim": "net income 4086.9 millions, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($477.1 million). Probably a part of it",
+     "sec_value": 477100000.0,
+     "sec_tag": "NetIncomeLoss"
+    },
+    {
+     "claim": "$3,959.6 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$4,086.9 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "3.1%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 38, and page 73 all confirm the net revenue figure, percentage change, and the cause of the decrease as stated in the claim.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was Skyworks' net revenue for fiscal 2025 and 2026?",
+     "Did Skyworks have a major customer contract termination or settlement in fiscal 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2026-0157",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Net Revenue",
+      "fiscal_year": 2026,
+      "page": 38,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=%28dollars%20in%20millions%29",
+      "text": "Fiscal Years Ended\n(dollars in millions) | October 2, 2026 | Change | October 3, 2025 | Change | September 27, 2024\nNet revenue | $3,959.6 | (3.1)% | $4,086.9 | (2.2)% | $4,178.0"
+     },
+     {
+      "id": "SWKS-2026-0310",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Note 14. SEGMENT INFORMATION AND CONCENTRATIONS",
+      "fiscal_year": 2026,
+      "page": 73,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Net%20revenue%20by%20sales%20channel%20is%20as%20follows",
+      "text": "Net revenue by sales channel is as follows (in millions):\nFiscal Years Ended\nOctober 2, 2026 | October 3, 2025 | September 27, 2024\nDistributors | $3,394.0 | $3,525.6 | $3,622.6\nDirect customers | 565.6 | 561.3 | 555.4\nTotal net revenue | $3,959.6 | $4,086.9 | $4,178.0"
+     }
+    ]
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Net revenue decline"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-legal-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Class action lawsuit proceeding",
+   "statement": "In fiscal 2026, the Company was named in a putative class action lawsuit filed in the United States District Court for the Central District of California on March 4, 2025, and the Court denied the Company’s motion to dismiss the amended complaint on May 6, 2026, proceeding to discovery.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0298",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 11. COMMITMENTS AND CONTINGENCIES",
+     "fiscal_year": 2026,
+     "page": 71,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=On%20March%204%2C%202025%2C%20the%20Company%20and%20certain",
+     "text": "On March 4, 2025, the Company and certain former officers were named in a putative class action lawsuit filed in the United States District Court for the Central District of California (the “Court”). The complaint, as amended, alleges violations of federal securities laws arising out of alleged misstatements or omissions by the Company during the alleged class period and seeks, among other things, damages and attorneys’ fees and costs on behalf of the putative class. On May 6, 2026, the Court denied the Company’s motion to dismiss the amended complaint. In addition to the aforementioned putative class action lawsuit, in April 2025, the Company and certain of its directors and former officers were named in three derivative action lawsuits filed in the Court. Each of the derivative actions was brought on behalf of the Company by a putative stockholder alleging, among other things, breaches of fiduciary duties and violations of federal securities laws. The complaints seek, among other things, damages and attorneys’ fees and costs. While the Company is unable to determine the ultimate outcome of these suits, the Company believes it has substantial defenses and intends to vigorously oppose the suits."
+    },
+    {
+     "id": "SWKS-2026-0126",
+     "section": "Item 1A. Risk factors",
+     "heading": "We may be subject to risks of litigation and disputes.",
+     "fiscal_year": 2026,
+     "page": 30,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=From%20time%20to%20time%2C%20we%20have%20been%2C%20and",
+     "text": "From time to time, we have been, and may become involved in litigation with customers, suppliers, competitors, government or regulatory agencies, shareholders, employees, former employees, contractors, former contractors, or other parties. We are the plaintiff in some of these actions and the defendant in others. Such actions could result in the imposition of various remedies such as injunctions or monetary damages, which if awarded could materially and adversely harm our business, subject us to substantial defense costs and expenses, and divert resources and the attention of management from our business. For example, on March 4, 2025, the Company and certain former officers were named in a putative class action lawsuit filed in the United States District Court for the Central District of California (the “Court”). The complaint, as amended, alleges violations of federal securities laws arising out of alleged misstatements or omissions by the Company during the alleged class period and seeks, among other things, damages and attorneys’ fees and costs on behalf of the putative class. On May 6, 2026, the Court denied the Company’s motion to dismiss the amended complaint, and the matter has proceeded to discovery, which is expected to be costly and to divert management’s time and attention. After the aforementioned putative class action lawsuit was filed, in April 2025, the Company and certain of its directors and officers were named in three derivative action lawsuits filed in the United States District Court for the Central District of California. Each of the derivative actions was brought on behalf of the Company by a putative stockholder alleging, among other things, breaches of fiduciary duties and violations of federal securities laws. The complaints seek, among other things, damages and attorneys’ fees and costs. In addition, from time to time, we are, and may become, the subject of inquiries, requests for information, investigations, or other actions by government and regulatory agencies regarding our business. Any such matters, regardless of their merit or resolution, could be costly and divert the efforts and attention of our management, damage our reputation, or otherwise adversely affect our business."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the estimated cost of discovery for this lawsuit?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Both page 71 and page 30 state the lawsuit was filed on March 4, 2025, and the Court denied the motion to dismiss on May 6, 2026, with discovery proceeding.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Skyworks Solutions 2026 annual report: class action lawsuit dismissal date",
+     "Skyworks Solutions 2026 annual report: pending litigation status"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Class action and derivative lawsuits"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-one_off-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "one_off",
+   "title": "High restructuring charges in 2026",
+   "statement": "In fiscal 2026, restructuring, impairment, and other charges were $124.2 million, a 413.2% increase from fiscal 2025's $24.2 million, representing 3.1% of net revenue.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0165",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Restructuring, Impairment, and Other Charges",
+     "fiscal_year": 2026,
+     "page": 40,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=%28dollars%20in%20millions%29",
+     "text": "Fiscal Years Ended\n(dollars in millions) | October 2, 2026 | Change | October 3, 2025 | Change | September 27, 2024\nRestructuring, impairment, and other charges | $124.2 | 413.2% | $24.2 | (83.9)% | $150.0\n% of net revenue | 3.1% | 0.6% | 3.6%"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "restructuring",
+     "value": 124.2,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "restructuring",
+     "value": 24.2,
+     "unit": "millions",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "restructuring",
+     "value": 413.2,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "restructuring",
+     "value": 83.9,
+     "unit": "percent",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "restructuring",
+     "value": 3.1,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "restructuring",
+     "value": 0.6,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "restructuring",
+     "value": 3.6,
+     "unit": "percent",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did restructuring charges increase so sharply in fiscal 2026?",
+   "checks": [
+    {
+     "claim": "restructuring 124.2 millions, fiscal 2026",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $124.2 million",
+     "sec_value": 124200000.0,
+     "sec_tag": "RestructuringCharges"
+    },
+    {
+     "claim": "restructuring 24.2 millions, fiscal 2025",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $24.2 million",
+     "sec_value": 24200000.0,
+     "sec_tag": "RestructuringCharges"
+    },
+    {
+     "claim": "$124.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$24.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "413.2%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "3.1%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact figures and percentages for fiscal 2026 and 2025, with the 413.2% change and 3.1% of net revenue as claimed.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the total restructuring, impairment, and other charges for Skyworks in fiscal 2026?",
+     "Did Skyworks have any long-term contracts or settlements that reduced the 2026 charges compared to 2025?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "worse",
+    "basis": "Restructuring rose 413% (SEC data)",
+    "previous_title": "High restructuring charges in 2024"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-related_parties-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "High share vote requirements for business combinations",
+   "statement": "The company has a requirement that at least 80% of shares must be voted affirmatively for business combinations unless approved by a majority of the Board of Directors, and a fair price provision requiring at least 90% of shares to be voted affirmatively to amend or repeal the fair price provision.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0135",
+     "section": "Item 1A. Risk factors",
+     "heading": "Certain provisions in our organizational documents and Delaware law may make it difficult for someone to acquire control of us.",
+     "fiscal_year": 2026,
+     "page": 33,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=In%20addition%20to%20the%20provisions%20in%20our%20certificate",
+     "text": "•a requirement that the affirmative vote of at least 80% of our shares be obtained for business combinations unless approved by a majority of the members of the Board of Directors and, in the event that the other party to the business combination is the beneficial owner of 5% or more of our shares, a majority of the members of the Board of Directors in office prior to the time such other party became the beneficial owner of 5% or more of our shares, and\n•a fair price provision, as well as a requirement that the affirmative vote of at least 90% of our shares be obtained to amend or repeal the fair price provision.\nIn addition to the provisions in our certificate of incorporation and by-laws, Section 203 of the Delaware General Corporation Law generally provides that a corporation may not engage in any business combination with any interested stockholder during the three-year period following the time that such stockholder becomes an interested stockholder, unless a majority of the directors then in office approves either the business combination or the transaction that results in the stockholder becoming an interested stockholder or specified stockholder approval requirements are met."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 80.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 90.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Does the company have any related party transactions that require approval from the Board of Directors?",
+   "checks": [
+    {
+     "claim": "80%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "90%",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 33 states the exact requirements for business combinations (80% vote) and fair price provision (90% vote) without any contradictions.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "2026 annual report: voting requirements for business combinations",
+     "2026 annual report: fair price provision amendment thresholds"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "worse",
+    "basis": "Severity went from medium to high",
+    "previous_title": "High share threshold for business combinations"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-strategic-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Qorvo acquisition completion",
+   "statement": "Skyworks completed the acquisition of Qorvo on October 5, 2026, with a total purchase consideration of $10.2 billion, consisting of $7.2 billion in Skyworks common stock and $2.9 billion in cash, net of $1.3 billion cash acquired, resulting in a total consideration of $8.9 billion.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0052",
+     "section": "Item 1A. Risk factors",
+     "heading": "Changes in our effective tax rate may adversely impact our results of operations and cash flow.",
+     "fiscal_year": 2026,
+     "page": 16,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=In%20addition%2C%20on%20October%205%2C%202026%2C%20we%20completed",
+     "text": "In addition, on October 5, 2026, we completed the acquisition of Qorvo, pursuant to two merger transactions involving cash-and-stock consideration (the “Mergers”). The Mergers may result in greater-than-expected tax costs or liabilities. The Mergers significantly increase the complexity of the Company’s global tax profile. The Company may incur additional tax liabilities associated with the integration of legal entities, restructuring activities, transfer pricing arrangements, valuation of acquired deferred tax assets and liabilities, uncertain tax positions, limitations on tax attributes, and compliance with evolving international tax regimes, including Pillar Two. Future tax outcomes may differ from estimates due to changes in facts, interpretations of tax law, audit examinations, regulatory developments, or integration decisions. Such differences could materially affect the Company’s effective tax rate, cash tax obligations, and operating results."
+    },
+    {
+     "id": "SWKS-2026-0325",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 17. SUBSEQUENT EVENTS",
+     "fiscal_year": 2026,
+     "page": 76,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20total%20purchase%20consideration%20for%20the%20Mergers%20was",
+     "text": "The total purchase consideration for the Mergers was approximately $10.2 billion, consisting of $7.2 billion in fair value of Skyworks common stock issued to Qorvo stockholders and $2.9 billion of cash consideration, as well as amounts associated with Qorvo equity awards. The total purchase consideration, net of approximately $1.3 billion of cash acquired, was approximately $8.9 billion.\nThe Company funded the cash portion of the Mergers with the net proceeds from the issuance of the aforementioned 2028 Notes, 2032 Notes, and 2036 Notes, as well as cash on hand and funds from the Company’s Revolver.\nThe Company is currently evaluating the purchase price allocation following the consummation of the Mergers. It is not practicable to disclose the preliminary purchase price allocation or unaudited pro forma combined financial information for this transaction given the short period of time between the acquisition date and the issuance of these consolidated financial statements.\nTransaction costs for the Mergers were $84.7 million recorded within selling, general, and administrative expense during fiscal 2026. These costs mainly consisted of professional fees and administrative costs for the Mergers and were expensed as incurred in the Consolidated Statements of Operations.\nExchange of Qorvo Senior Notes"
+    },
+    {
+     "id": "SWKS-2026-0152",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Completed Combination With Qorvo",
+     "fiscal_year": 2026,
+     "page": 37,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Under%20the%20terms%20of%20the%20Merger%20Agreement%2C%20at",
+     "text": "On October 5, 2026, we completed the acquisition of Qorvo, Inc. (“Qorvo”), pursuant to two merger transactions involving cash-and-stock consideration (the “Mergers”). Pursuant to the Agreement and Plan of Merger dated October 27, 2025 (the “Merger Agreement”), Qorvo became a wholly owned subsidiary of Skyworks.\nUnder the terms of the Merger Agreement, at the effective time of the transaction, each share of Qorvo common stock issued and outstanding immediately prior to the effective time, subject to certain exceptions set forth in the Merger Agreement, was converted into the right to receive 0.960 of a share of Skyworks common stock and $32.50 per share in cash, without interest and subject to applicable withholding taxes. Qorvo stockholders received approximately $2.9 billion in cash and 85.3 million shares of Skyworks common stock in the aggregate.\nWe funded the cash portion of the Mergers with the net proceeds from the issuance of an aggregate of $2,000.0 million in senior notes, comprised of $800.0 million of 5.00% Senior Notes due 2028 (the “2028 Notes”), $600.0 million of 5.75% Senior Notes due 2032 (the “2032 Notes”), and $600.0 million of 6.25% Senior Notes due 2036 (the “2036 Notes”), that we issued on August 10, 2026, as well as cash on hand and funds from our revolver."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 10200.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 7200.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 2900.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 1300.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 8900.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the current status of the purchase price allocation for the Qorvo acquisition?",
+   "checks": [
+    {
+     "claim": "$10.2 billion",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$7.2 billion",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$2.9 billion",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$1.3 billion",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$8.9 billion",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "All facts in the claim are explicitly stated in the passages with the same figures and dates.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was Skyworks' total acquisition consideration for Qorvo in 2026?",
+     "Did Skyworks have any long-term contracts or settlements with Qorvo post-acquisition in 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-suppliers-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "suppliers",
+   "title": "Increasing long-term supplier commitments",
+   "statement": "Skyworks Solutions had $68.5 million in deposits and prepayments under long-term capacity reservation agreements as of October 2, 2026, compared to $26.4 million as of October 3, 2025.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0301",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 11. COMMITMENTS AND CONTINGENCIES",
+     "fiscal_year": 2026,
+     "page": 71,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20Company%20maintains%20certain%20minimum%20purchase%20commitments%20under",
+     "text": "The Company maintains certain minimum purchase commitments under long-term capacity reservation agreements primarily with foundries for the purchase of wafers. Under these agreements, the Company has agreed to pay a combination of refundable deposits and prepayments to the suppliers in exchange for reserved manufacturing production capacity over the term of the agreements. As of October 2, 2026, deposits and prepayments under the long-term capacity reservation agreements were $68.5 million, with $37.7 million recorded within other current assets and $30.8 million recorded within other long-term assets. As of October 3, 2025, deposits and prepayments under the long-term capacity reservation agreements were $26.4 million, with $7.7 million recorded within other current assets and $18.7 million recorded within other long-term assets."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 68.5,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 26.4,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Are these commitments tied to specific suppliers or foundries?",
+   "checks": [
+    {
+     "claim": "$68.5 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$26.4 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 71 states the exact figures for both dates as claimed.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is the total deposits and prepayments under long-term capacity reservation agreements for Skyworks Solutions as of October 2, 2026?",
+     "What is the trend in long-term capacity reservation agreements for Skyworks Solutions from 2025 to 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Deposits and prepayments under long-term agreements decreased"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-cash_flow-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "cash_flow",
+   "title": "Dividend cut and reduced share buybacks",
+   "statement": "The company cut dividends and repurchased 1.6 million shares for $107.1 million in fiscal 2026, down from 12.7 million shares for $837.6 million in fiscal 2025.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0274",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 9. STOCKHOLDERS’ EQUITY",
+     "fiscal_year": 2026,
+     "page": 66,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=During%20fiscal%202025%2C%20the%20Company%20repurchased%2012.7%20million",
+     "text": "During fiscal 2026, the Company repurchased 1.6 million shares of its common stock for $107.1 million (including commissions and excise tax, as applicable) under the July 2026 stock repurchase plan. As of October 2, 2026, approximately $1.9 billion remained available under the July 2026 stock repurchase program.\nDuring fiscal 2025, the Company repurchased 12.7 million shares of its common stock for $837.6 million (including commissions and excise tax, as applicable) under the February 2025 stock repurchase plan. During fiscal 2024, the Company repurchased 0.8 million shares of its common stock for $77.4 million (including commissions and excise tax, as applicable) under the January 2023 stock repurchase plan.\nDividends\nOn July 28, 2026, the Company announced that the Board of Directors had decided not to declare quarterly cash dividends on the Company’s common stock going forward. Any future dividends are subject to declaration by the Board of Directors.\nDividends charged to retained earnings were as follows (in millions, except per share data):"
+    },
+    {
+     "id": "SWKS-2026-0146",
+     "section": "Item 5. Market for registrant’s common equity, related stockholder matters, and issuer purchases of equity securities",
+     "heading": "Market Information and Dividends",
+     "fiscal_year": 2026,
+     "page": 36,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20number%20of%20stockholders%20of%20record%20of%20our",
+     "text": "Our common stock is traded on the Nasdaq Global Select Market under the symbol “SWKS”.\nThe number of stockholders of record of our common stock as of November 4, 2026 was 7,235. On July 28, 2026, the Company announced that the Board of Directors had decided not to declare quarterly cash dividends on the Company’s common stock going forward. We intend to continue to retain any future earnings to invest in the growth and operation of our business and do not intend to pay any dividends for the foreseeable future. Any future determination related to our dividend policy will be made at the discretion of our Board of Directors."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "share_buybacks",
+     "value": 107.1,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "share_buybacks",
+     "value": 837.6,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Why did the company reduce share buybacks from $837.6 million in 2025 to $107.1 million in 2026?",
+   "checks": [
+    {
+     "claim": "share buybacks 107.1 millions, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($114.5 million). Probably a part of it",
+     "sec_value": 114500000.0,
+     "sec_tag": "PaymentsForRepurchaseOfCommonStock"
+    },
+    {
+     "claim": "share buybacks 837.6 millions, fiscal 2025",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($830.2 million). Probably a part of it",
+     "sec_value": 830200000.0,
+     "sec_tag": "PaymentsForRepurchaseOfCommonStock"
+    },
+    {
+     "claim": "$107.1 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$837.6 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact share repurchase amounts and figures for 2026 and 2025. The claim about dividends is not directly stated in the repurchase figures but the passages confirm the company decided not to declare quarterly cash dividends going forward in July 2026, which aligns with the claim's description of cutting dividends.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was Skyworks Solutions' total dividend payout for fiscal 2026?",
+     "Did Skyworks Solutions have any significant settlements or long-term contracts in fiscal 2026 that reduce financial risk?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Large share repurchase in 2025"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-debt-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "debt",
+   "title": "Large purchase commitments",
+   "statement": "As of October 2, 2026, Skyworks had $68.5 million in deposits and prepayments under long-term capacity reservation agreements, with $37.7 million in current assets and $30.8 million in long-term assets.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0301",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 11. COMMITMENTS AND CONTINGENCIES",
+     "fiscal_year": 2026,
+     "page": 71,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20Company%20maintains%20certain%20minimum%20purchase%20commitments%20under",
+     "text": "The Company maintains certain minimum purchase commitments under long-term capacity reservation agreements primarily with foundries for the purchase of wafers. Under these agreements, the Company has agreed to pay a combination of refundable deposits and prepayments to the suppliers in exchange for reserved manufacturing production capacity over the term of the agreements. As of October 2, 2026, deposits and prepayments under the long-term capacity reservation agreements were $68.5 million, with $37.7 million recorded within other current assets and $30.8 million recorded within other long-term assets. As of October 3, 2025, deposits and prepayments under the long-term capacity reservation agreements were $26.4 million, with $7.7 million recorded within other current assets and $18.7 million recorded within other long-term assets."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 68.5,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 37.7,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "other",
+     "value": 30.8,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "Are these purchase commitments cancelable, and what is the risk if they are not?",
+   "checks": [
+    {
+     "claim": "$68.5 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$37.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$30.8 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 71, page 74, and page 49 confirm the exact figures and their classification as current and long-term assets for the specified date.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is Skyworks' total deposits and prepayments as of Oct 2, 2026?",
+     "What is the breakdown of Skyworks' current and long-term assets as of Oct 2, 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2026-0203",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "CONSOLIDATED BALANCE SHEETS",
+      "fiscal_year": 2026,
+      "page": 49,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=%28In%20millions%2C%20except%20per%20share%20amounts%29",
+      "text": "(In millions, except per share amounts)\nAs of\nOctober 2, 2026 | October 3, 2025\nASSETS\nCurrent assets:\nCash and cash equivalents | $2,606.1 | $1,161.3\nMarketable securities | — | 212.9\nReceivables, net of allowances of $ 0.9 and $ 0.9 , respectively | 494.7 | 598.1\nInventory | 1,070.0 | 754.7\nOther current assets | 513.6 | 350.0\nTotal current assets | 4,684.4 | 3,077.0\nProperty, plant, and equipment, net | 1,197.6 | 1,194.6\nOperating lease right-of-use assets | 168.3 | 192.4\nGoodwill | 2,176.7 | 2,176.7\nIntangible assets, net | 633.7 | 809.0\nDeferred tax assets, net | 468.9 | 375.6\nMarketable securities | — | 14.2\nOther long-term assets | 107.2 | 77.5\nTotal assets | $9,436.8 | $7,917.0\nLIABILITIES AND STOCKHOLDERS’ EQUITY\nCurrent liabilities:\nAccounts payable | $301.8 | $236.0\nAccrued compensation and benefits | 200.0 | 180.7\nCurrent portion of long-term debt | — | 499.4\nOther current liabilities | 432.8 | 407.1\nTotal current liabilities | 934.6 | 1,323.2\nLong-term debt | 2,472.8 | 496.4\nLong-term tax liabilities | 110.3 | 85.7\nLong-term operating lease liabilities | 141.4 | 170.5\nOther long-term liabilities | 62.0 | 84.1\nTotal liabilities | 3,721.1 | 2,159.9\nCommitments and contingencies (Note 11)\nStockholders’ equity:\nPreferred stock, no par value: 25.0 shares authorized, no shares issued | — | —\nCommon stock, $ 0.25 par value: 525.0 shares authorized; 149.1 shares issued and outstanding as of October 2, 2026, and 148.7 shares issued and outstanding as of October 3, 2025 | 37.3 | 37.2\nAdditional paid-in capital | 175.8 | 68.1\nRetained earnings | 5,508.9 | 5,656.9\nAccumulated other comprehensive loss | ( 6.3 ) | ( 5.1 )\nTotal stockholders’ equity | 5,715.7 | 5,757.1\nTotal liabilities and stockholders’ equity | $9,436.8 | $7,917.0"
+     },
+     {
+      "id": "SWKS-2026-0315",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Note 15. SUPPLEMENTAL FINANCIAL INFORMATION",
+      "fiscal_year": 2026,
+      "page": 74,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Other%20current%20assets%20consist%20of%20the%20following%20%28in",
+      "text": "Other current assets consist of the following (in millions):\nAs of\nOctober 2, 2026 | October 3, 2025\nPrepaid expenses | $228.0 | $201.0\nAssets held for sale | 12.5 | —\nOther | 273.1 | 149.0\nTotal other current assets | $513.6 | $350.0"
+     }
+    ]
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Long-term capacity deposits reduced"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-earnings-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "earnings",
+   "title": "Operating cash flow decline",
+   "statement": "Cash provided by operating activities decreased $750.9 million in fiscal 2026, as compared to fiscal 2025, due to changes in working capital.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0175",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Cash provided by operating activities:",
+     "fiscal_year": 2026,
+     "page": 41,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Cash%20provided%20by%20operating%20activities%20consists%20of%20net",
+     "text": "Cash provided by operating activities consists of net income for the period adjusted for certain non-cash items and changes in certain operating assets and liabilities. The $750.9 million decrease in cash provided by operating activities for fiscal 2026, as compared to fiscal 2025, was primarily related to a decrease in cash inflows as a result of changes to working capital (net of cash) of $470.8 million, due primarily to inventory and lower net income."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "cash",
+     "value": 750.9,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What specific working capital changes caused the $750.9 million decrease in cash provided by operating activities?",
+   "checks": [
+    {
+     "claim": "cash 750.9 millions, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($2,606.1 million). Probably a part of it",
+     "sec_value": 2606100000.0,
+     "sec_tag": "CashAndCashEquivalentsAtCarryingValue"
+    },
+    {
+     "claim": "$750.9 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The report states the $750.9 million decrease in cash provided by operating activities for fiscal 2026 compared to fiscal 2025, and attributes it to changes in working capital (net of cash) of $470.8 million, primarily due to inventory and lower net income.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the cash from operations for fiscal 2025 and 2026?",
+     "Did Skyworks have any significant settlements or long-term contracts affecting cash flow in 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-one_off-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "one_off",
+   "title": "Impairment of Woburn assets",
+   "statement": "In fiscal 2026, the Company recorded $25.7 million in impairment charges for assets held for sale related to the Woburn, Massachusetts facility, which is part of the $124.2 million in restructuring, impairment, and other charges.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0316",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 15. SUPPLEMENTAL FINANCIAL INFORMATION",
+     "fiscal_year": 2026,
+     "page": 74,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=During%20the%20fourth%20quarter%20of%20fiscal%202026%2C%20the",
+     "text": "During the fourth quarter of fiscal 2026, the Company committed to a plan to sell certain property, plant and equipment associated with its Woburn, Massachusetts facility. As of October 2, 2026, the assets met the criteria to be classified as held for sale and were measured at the lower of their carrying amount or fair value less costs to sell. In connection with the classification, the Company recorded an impairment charge of approximately $25.7 million within restructuring, impairment, and other charges. The remaining carrying value of approximately $12.5 million was classified as assets held for sale in the Consolidated Balance Sheet. The Company expects to complete the sale within one year.\nOther current liabilities consist of the following (in millions):"
+    },
+    {
+     "id": "SWKS-2026-0165",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Restructuring, Impairment, and Other Charges",
+     "fiscal_year": 2026,
+     "page": 40,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=%28dollars%20in%20millions%29",
+     "text": "Fiscal Years Ended\n(dollars in millions) | October 2, 2026 | Change | October 3, 2025 | Change | September 27, 2024\nRestructuring, impairment, and other charges | $124.2 | 413.2% | $24.2 | (83.9)% | $150.0\n% of net revenue | 3.1% | 0.6% | 3.6%"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "restructuring",
+     "value": 25.7,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the expected timeline for the sale of the Woburn facility?",
+   "checks": [
+    {
+     "claim": "restructuring 25.7 millions, fiscal 2026",
+     "status": "not_available",
+     "source": "sec",
+     "detail": "Printed in the filing, but not the company-wide total ($124.2 million). Probably a part of it",
+     "sec_value": 124200000.0,
+     "sec_tag": "RestructuringCharges"
+    },
+    {
+     "claim": "$25.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$124.2 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages confirm the $25.7 million impairment charge for assets held for sale in fiscal 2026 and the $124.2 million total restructuring, impairment, and other charges for the same year.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the total impairment charge for assets held for sale in 2026?",
+     "Did the Woburn facility restructuring include long-term contracts or settlements in 2026?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2026-0240",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Note 4. FAIR VALUE",
+      "fiscal_year": 2026,
+      "page": 58,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20Company%E2%80%99s%20non-financial%20assets%20and%20liabilities%2C%20such%20as",
+      "text": "(1) Cash equivalents included in Level 1 consist of money market funds purchased with ninety days or less until maturity.\nAssets Measured and Recorded at Fair Value on a Nonrecurring Basis\nThe Company’s non-financial assets and liabilities, such as goodwill, intangible assets, and other long-lived assets resulting from business combinations, are measured at fair value using income approach valuation methodologies at the date of acquisition and are subsequently re-measured if there are indicators of impairment. During fiscal 2026, the Company recorded impairment charges of $66.2 million primarily related to excess supplies of $37.7 million in other current assets, certain assets held for sale of $25.7 million, and the abandonment or delay of previously capitalized in-process research and development (“IPR&D”) projects of $2.8 million, recorded within restructuring, impairment, and other charges. There were no indicators of impairment identified during fiscal 2025. During fiscal 2024, the Company recorded impairment charges of $147.9 million primarily related to the abandonment or delay of previously capitalized IPR&D projects recorded within restructuring, impairment, and other charges.\nFair Value of Debt"
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-related_parties-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "Customer indemnification for IP infringement",
+   "statement": "The company has no significant contractual guarantees for third parties, but generally indemnifies customers from third-party intellectual property infringement litigation claims related to its products.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0302",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 12. GUARANTEES AND INDEMNITIES",
+     "fiscal_year": 2026,
+     "page": 71,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20Company%20indemnifies%20its%20directors%20and%20officers%20to",
+     "text": "The Company has made no significant contractual guarantees for the benefit of third parties. However, the Company generally indemnifies its customers from third-party intellectual property infringement litigation claims related to its products and, on occasion, also provides other indemnities related to product sales. In connection with certain facility leases, the Company has indemnified its lessors for certain claims arising from the facility or the lease.\nThe Company indemnifies its directors and officers to the maximum extent permitted under the laws of the state of Delaware. The duration of the indemnities varies and in many cases is indefinite. The indemnities to customers in connection with product sales generally are subject to limits based upon the amount of the related product sales and in many cases are subject to geographic and other restrictions. In certain instances, the Company’s indemnities do not provide for any limitation of the maximum potential future payments the Company could be obligated to make. The Company has not recorded any liability for these indemnities in the accompanying consolidated balance sheets and does not expect that such obligations will have a material adverse impact on its financial statements."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 0.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the estimated liability for customer indemnifications related to IP infringement claims?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 71 states the company has no significant contractual guarantees for third parties and generally indemnifies customers from third-party IP infringement litigation claims related to products.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Skyworks 2026 annual report: contracts with third parties for IP indemnification",
+     "Skyworks 2026 annual report: IP litigation settlements or improvements"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-working_capital-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "working_capital",
+   "title": "Accounts receivable collection risk",
+   "statement": "The company has no material impairment losses on accounts receivable, but there is a risk of difficulty in collecting accounts receivable due to longer collection periods.",
+   "severity": "medium",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0223",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 2. BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+     "fiscal_year": 2026,
+     "page": 55,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Accounts%20receivable%20represents%20the%20Company%E2%80%99s%20unconditional%20right%20to",
+     "text": "Accounts receivable represents the Company’s unconditional right to receive consideration from its customer. Substantially all payments are collected within the Company’s standard terms, which do not include a significant financing component. To date, there have been no material impairment losses on accounts receivable. There were no material contract assets or contract liabilities recorded on the Consolidated Balance Sheet in any of the periods presented. All incremental customer contract acquisition costs are expensed as they are incurred as the amortization period of the asset that the Company otherwise would have recognized is one year or less in duration.\nShare-Based Compensation"
+    },
+    {
+     "id": "SWKS-2026-0043",
+     "section": "Item 1A. Risk factors",
+     "heading": "The risks of doing business internationally apply to all aspects of our operations.",
+     "fiscal_year": 2026,
+     "page": 15,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=%E2%80%A2our%20ability%20to%20negotiate%20agreements%2C%20social%20plans%2C%20and",
+     "text": "•our ability to negotiate agreements, social plans, and terms and conditions with our labor unions and works councils,\n•disruptions of capital and trading markets,\n•difficulty in collecting, or failure to collect, accounts receivable, as well as longer collection periods,\n•changes in, or non-compliance with, legal or regulatory import/export requirements, including penalties, restrictions on selling to certain customers or into certain jurisdictions,\n•misappropriation or other unauthorized transfers of our information and breaches of our information systems, as well as the potential lack of adequate remedies or enforcement mechanisms in certain jurisdictions,\n•natural disasters and severe weather events, including earthquakes, wildfires, droughts, hurricanes, tsunamis, floods, rising sea levels, as well as other impacts of climate change,\n•acts of terrorism, widespread illness, the effects of global health crises on business conditions in our industry or in the jurisdictions in which we do business, or other deterioration of public health conditions, and war,\n•difficulty in engaging distribution partners or obtaining sales or other business support in certain jurisdictions,\n•cultural differences in the conduct of business,\n•direct or indirect government actions, subsidies, or policies aimed at supporting local industry or markets, and"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "receivables",
+     "value": 0.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the average collection period for accounts receivable?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 55 states no material impairment losses on accounts receivable for 2026. page 15 lists longer collection periods as a risk factor for 2026.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "2026 financial statements: material impairment losses on accounts receivable",
+     "2026 accounts receivable: average collection period trend"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-legal-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "legal",
+   "title": "Denso patent litigation settlement",
+   "statement": "In fiscal 2026, the Company settled Denso Corporation’s patent infringement litigation in the U.S. and Japan, recording an immaterial charge to the financial statements.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0299",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 11. COMMITMENTS AND CONTINGENCIES",
+     "fiscal_year": 2026,
+     "page": 71,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=On%20June%2020%2C%202025%2C%20Denso%20Corporation%20filed%20patent",
+     "text": "On June 20, 2025, Denso Corporation filed patent infringement litigation against the Company in the U.S. (United States District Court for the Central District of California) and on June 20, 2025 and October 31, 2025, Denso Corporation filed patent infringement litigation against the Company in Japan (Civil Division of the Osaka District Court). Denso alleged that the Company had and was willfully infringing Denso’s U.S. patent (7,758,979) and Japanese patents (JP5190841 and JP5966199), each relating to piezoelectric thin film. During fiscal 2026, the Company settled the Denso Corporation litigation and recorded an immaterial charge to the Company’s financial statements.\nIn addition to the above matter, the Company is engaged in various legal actions in the normal course of business and, while there can be no assurances, the Company believes the outcome of such pending legal actions will not have, individually or in the aggregate, a material adverse effect on its business or financial statements. The Company’s aggregate accrual for legal contingencies was not material as of October 2, 2026 and October 3, 2025.\nPurchase Commitments"
+    },
+    {
+     "id": "SWKS-2026-0127",
+     "section": "Item 1A. Risk factors",
+     "heading": "We may be subject to claims of infringement of third-party intellectual property rights or demands that we license third-party technology.",
+     "fiscal_year": 2026,
+     "page": 31,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20semiconductor%20industry%20is%20characterized%20by%20vigorous%20protection%2C",
+     "text": "The semiconductor industry is characterized by vigorous protection, enforcement, and pursuit of intellectual property rights. Third parties have asserted, and may in the future assert, patent, copyright, trademark, and other intellectual property rights against technologies that are important to our business and manufacturing operations and have demanded and may in the future demand that we license their technology or refrain from using it. For example, in fiscal 2025, Denso Corporation filed patent infringement litigation against the Company in the U.S. (United States District Court for the Central District of California) and in Japan (Civil Division of the Osaka District Court), alleging that the Company willfully infringed Denso’s U.S. and Japanese patents relating to piezoelectric thin film and seeking monetary damages and injunctive relief. Although we settled that litigation during fiscal 2026, similar claims may be asserted against us in the future, including claims asserted against Qorvo’s legacy products and technologies, and the outcome of any such claims cannot be predicted with certainty."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "What is the exact amount of the immaterial charge recorded?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 71 states the Company settled Denso litigation in fiscal 2026 and recorded an immaterial charge.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "2026 financial statements: denso patent litigation settlement amount",
+     "2026 annual report: denso litigation settlement impact on earnings"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "unchanged",
+    "basis": "Also a red flag last year",
+    "previous_title": "Patent infringement litigation with Denso"
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-strategic-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Qorvo acquisition tax risks",
+   "statement": "Skyworks faces significant tax risks from the Qorvo acquisition, including potential greater-than-expected tax costs or liabilities due to increased complexity in the global tax profile, integration of legal entities, transfer pricing arrangements, valuation of deferred tax assets and liabilities, uncertain tax positions, limitations on tax attributes, and compliance with evolving international tax regimes, including Pillar Two.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0052",
+     "section": "Item 1A. Risk factors",
+     "heading": "Changes in our effective tax rate may adversely impact our results of operations and cash flow.",
+     "fiscal_year": 2026,
+     "page": 16,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=In%20addition%2C%20on%20October%205%2C%202026%2C%20we%20completed",
+     "text": "In addition, on October 5, 2026, we completed the acquisition of Qorvo, pursuant to two merger transactions involving cash-and-stock consideration (the “Mergers”). The Mergers may result in greater-than-expected tax costs or liabilities. The Mergers significantly increase the complexity of the Company’s global tax profile. The Company may incur additional tax liabilities associated with the integration of legal entities, restructuring activities, transfer pricing arrangements, valuation of acquired deferred tax assets and liabilities, uncertain tax positions, limitations on tax attributes, and compliance with evolving international tax regimes, including Pillar Two. Future tax outcomes may differ from estimates due to changes in facts, interpretations of tax law, audit examinations, regulatory developments, or integration decisions. Such differences could materially affect the Company’s effective tax rate, cash tax obligations, and operating results."
+    },
+    {
+     "id": "SWKS-2026-0152",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Completed Combination With Qorvo",
+     "fiscal_year": 2026,
+     "page": 37,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Under%20the%20terms%20of%20the%20Merger%20Agreement%2C%20at",
+     "text": "On October 5, 2026, we completed the acquisition of Qorvo, Inc. (“Qorvo”), pursuant to two merger transactions involving cash-and-stock consideration (the “Mergers”). Pursuant to the Agreement and Plan of Merger dated October 27, 2025 (the “Merger Agreement”), Qorvo became a wholly owned subsidiary of Skyworks.\nUnder the terms of the Merger Agreement, at the effective time of the transaction, each share of Qorvo common stock issued and outstanding immediately prior to the effective time, subject to certain exceptions set forth in the Merger Agreement, was converted into the right to receive 0.960 of a share of Skyworks common stock and $32.50 per share in cash, without interest and subject to applicable withholding taxes. Qorvo stockholders received approximately $2.9 billion in cash and 85.3 million shares of Skyworks common stock in the aggregate.\nWe funded the cash portion of the Mergers with the net proceeds from the issuance of an aggregate of $2,000.0 million in senior notes, comprised of $800.0 million of 5.00% Senior Notes due 2028 (the “2028 Notes”), $600.0 million of 5.75% Senior Notes due 2032 (the “2032 Notes”), and $600.0 million of 6.25% Senior Notes due 2036 (the “2036 Notes”), that we issued on August 10, 2026, as well as cash on hand and funds from our revolver."
+    }
+   ],
+   "figures": [],
+   "question": "What is the estimated tax impact of the Qorvo acquisition on Skyworks' effective tax rate?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "All specific tax risks from the Qorvo acquisition are explicitly stated on page 16 as potential liabilities due to increased complexity and integration challenges.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Skyworks 2026 annual report: Qorvo acquisition tax costs or liabilities",
+     "Skyworks 2026 annual report: Qorvo tax compliance with Pillar Two"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2026-suppliers-2",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "suppliers",
+   "title": "Sole-source supplier risk",
+   "statement": "Skyworks Solutions is currently dependent on a limited number of sole-source suppliers for raw materials and components, which could result in material adverse effects if lost.",
+   "severity": "low",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0078",
+     "section": "Item 1A. Risk factors",
+     "heading": "We are dependent upon third parties for the supply of raw materials and components.",
+     "fiscal_year": 2026,
+     "page": 21,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=In%20addition%2C%20we%20review%20our%20relationships%20with%20suppliers",
+     "text": "In addition, we review our relationships with suppliers of raw materials and components for our manufacturing needs on an ongoing basis. In connection with our ongoing review, we may modify or terminate our relationship with one or more suppliers. We may also enter into sole supplier arrangements to meet certain of our raw material or component needs. While we do not typically rely on a single source of supply for our raw materials, we are currently dependent on a limited number of sole-source suppliers and in the future could become dependent on additional sole-source suppliers. If we were to lose these sole sources of supply, for any reason, a material adverse effect on our business could result until an alternate source is obtained. To the extent we enter into additional sole supplier arrangements for any of our raw materials or components, the risks associated with our supply arrangements would be exacerbated. Furthermore, our entry into capacity commitments in an attempt to ensure sufficient supply of raw materials and components may result in our obligation to pay above-market prices in the event of a future downward price correction.\nImbalances in the supply of memory, storage and other components could increase our costs or our customers’ costs and product prices, which could reduce demand for our products."
+    }
+   ],
+   "figures": [],
+   "question": "How many sole-source suppliers are critical to operations?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 21 states that Skyworks is currently dependent on a limited number of sole-source suppliers for raw materials and components, and losing them could cause material adverse effects. page 11 also confirms current dependency on a limited number of sole-source suppliers.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "2026 annual report: sole-source suppliers for raw materials and components count",
+     "2026 annual report: supplier diversification efforts or contracts"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2026-0023",
+      "section": "Item 1. Business",
+      "heading": "Raw Materials",
+      "fiscal_year": 2026,
+      "page": 11,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Raw%20materials%20for%20our%20products%20and%20manufacturing%20processes",
+      "text": "Raw materials for our products and manufacturing processes are generally available from several sources. It is our intent not to depend on a sole source of supply unless market or other conditions dictate otherwise. However, there are limited situations where we procure certain components and services for our products from single or limited sources, and we are currently dependent on a limited number of sole-source suppliers. We purchase materials and services primarily pursuant to individual purchase orders. However, we have entered into certain supply agreements for the purchase of raw materials or other manufacturing-related services that specify minimum prices and purchase quantity based on our anticipated future requirements. Certain of our suppliers consign raw materials to us at our manufacturing facilities to which we take title as needed in our manufacturing process. We have taken strategic action with suppliers located around the world to secure sourcing of the raw materials and components necessary for our manufacturing."
+     }
+    ]
+   },
+   "change": {
+    "label": "new",
+    "basis": "Not a red flag in last year's report",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "rejected": [
+  {
+   "id": "SWKS-2026-working_capital-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "finance",
+   "topic": "working_capital",
+   "title": "Inventory growth outpacing sales",
+   "statement": "Inventory grew from $754.7 million in 2025 to $1,070.0 million in 2026, a 41.3% increase, while sales grew by 10.2% in 2026 (from $10.2 billion in 2025 to $11.2 billion in 2026).",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0244",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 5. INVENTORY",
+     "fiscal_year": 2026,
+     "page": 59,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Inventory%20consists%20of%20the%20following%20%28in%20millions%29%3A",
+     "text": "Inventory consists of the following (in millions):\nAs of\nOctober 2, 2026 | October 3, 2025\nRaw materials | $60.8 | $44.8\nWork-in-process | 691.5 | 540.6\nFinished goods | 317.7 | 169.3\nTotal inventory | $1,070.0 | $754.7"
+    },
+    {
+     "id": "SWKS-2026-0024",
+     "section": "Item 1. Business",
+     "heading": "Backlog and Inventory",
+     "fiscal_year": 2026,
+     "page": 11,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Our%20sales%20are%20primarily%20from%20the%20sale%20of",
+     "text": "Our sales are primarily from the sale of semiconductor products under individual customer purchase orders, some of which have underlying master sales agreements that specify terms governing the product sales. In the absence of a sales agreement, the Company’s standard terms and conditions apply. Due to industry practice, which allows customers to cancel orders with limited advance notice to us prior to shipment, and with little or no penalty, we believe that backlog as of any particular date may not be a reliable indicator of our future revenue levels. The cancellation or deferral of product orders, the return of previously sold products, or overproduction due to a change in anticipated order volume could result in a reduction in revenue and us holding excess or obsolete inventory, which could result in inventory write-downs and, in turn, could have a material adverse effect on our financial condition."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "inventory",
+     "value": 1070.0,
+     "unit": "millions",
+     "fiscal_year": 2026
+    },
+    {
+     "metric": "inventory",
+     "value": 754.7,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "What is the sales figure for fiscal 2025 and 2026?",
+   "checks": [
+    {
+     "claim": "inventory 1070 millions, fiscal 2026",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $1,070.0 million",
+     "sec_value": 1070000000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "inventory 754.7 millions, fiscal 2025",
+     "status": "match",
+     "source": "sec",
+     "detail": "SEC data: $754.7 million",
+     "sec_value": 754700000.0,
+     "sec_tag": "InventoryNet"
+    },
+    {
+     "claim": "$754.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$1,070.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$10.2 billion",
+     "status": "mismatch",
+     "source": "passage",
+     "detail": "Not printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$11.2 billion",
+     "status": "mismatch",
+     "source": "passage",
+     "detail": "Not printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "41.3%",
+     "status": "mismatch",
+     "source": "passage",
+     "detail": "Not printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "10.2%",
+     "status": "mismatch",
+     "source": "passage",
+     "detail": "Not printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "rejected",
+    "reason": "$10.2 billion. This is not printed in the cited passages.",
+    "decided_by": "number_check",
+    "routine": false,
+    "searches": [],
+    "counter_evidence": []
+   },
+   "change": null,
+   "attempt": 2,
+   "first_version": "Inventory grew from $754.7 million in 2025 to $1,070.0 million in 2026, a 41.3% increase, while sales grew by 10.2% in 2026 (from $10.2 billion in 2025 to $11.2 billion in 2026).",
+   "first_rejection": "$10.2 billion. This is not printed in the cited passages."
+  },
+  {
+   "id": "SWKS-2026-controls-1",
+   "company": "SWKS",
+   "fiscal_year": 2026,
+   "agent": "risk",
+   "topic": "controls",
+   "title": "Control effectiveness claim",
+   "statement": "The company's internal control over financial reporting was assessed as effective as of October 2, 2026, but the passage states that internal control may not prevent or detect misstatements due to inherent limitations.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2026-0329",
+     "section": "Item 9A. Controls and procedures",
+     "heading": "Management’s Annual Report on Internal Control Over Financial Reporting",
+     "fiscal_year": 2026,
+     "page": 77,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Because%20of%20its%20inherent%20limitations%2C%20internal%20control%20over",
+     "text": "•Provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the Company’s assets that could have a material effect on the financial statements.\nBecause of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.\nThe Company’s management assessed the effectiveness of the Company’s internal control over financial reporting as of October 2, 2026. In making this assessment, the Company’s management used the criteria set forth by the Committee of Sponsoring Organizations of the Treadway Commission (COSO) 2013 Internal Control-Integrated Framework.\nBased on their assessment, management concluded that, as of October 2, 2026, the Company’s internal control over financial reporting is effective based on those criteria.\nThe Company’s independent registered public accounting firm has issued an audit report on the effectiveness of the Company’s internal control over financial reporting as stated within their report which appears herein."
+    },
+    {
+     "id": "SWKS-2026-0328",
+     "section": "Item 9A. Controls and procedures",
+     "heading": "Management’s Annual Report on Internal Control Over Financial Reporting",
+     "fiscal_year": 2026,
+     "page": 77,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20management%20of%20the%20Company%20is%20responsible%20for",
+     "text": "The management of the Company is responsible for establishing and maintaining adequate internal control over financial reporting for the Company. Internal control over financial reporting is defined in Rule 13a-15(f) or 15d-15(f) promulgated under the Exchange Act as a process designed by, or under the supervision of, the Company’s principal executive and principal financial officers and effected by the Company’s Board of Directors, management and other personnel, to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles and includes those policies and procedures that:\n•Pertain to the maintenance of records that in reasonable detail accurately and fairly reflect the transactions and dispositions of the assets of the Company;\n•Provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the Company are being made only in accordance with authorizations of management and directors of the Company; and"
+    },
+    {
+     "id": "SWKS-2026-0194",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Report of Independent Registered Public Accounting Firm",
+     "fiscal_year": 2026,
+     "page": 45,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Our%20audits%20of%20the%20consolidated%20financial%20statements%20included",
+     "text": "Our audits of the consolidated financial statements included performing procedures to assess the risks of material misstatement of the consolidated financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the consolidated financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the consolidated financial statements. Our audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provide a reasonable basis for our opinions.\nDefinition and Limitations of Internal Control Over Financial Reporting"
+    },
+    {
+     "id": "SWKS-2026-0193",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Report of Independent Registered Public Accounting Firm",
+     "fiscal_year": 2026,
+     "page": 45,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=The%20Company%E2%80%99s%20management%20is%20responsible%20for%20these%20consolidated",
+     "text": "The Company’s management is responsible for these consolidated financial statements, for maintaining effective internal control over financial reporting, and for its assessment of the effectiveness of internal control over financial reporting, included in the accompanying Management’s Annual Report on Internal Control Over Financial Reporting. Our responsibility is to express an opinion on the Company’s consolidated financial statements and an opinion on the Company’s internal control over financial reporting based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.\nWe conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud, and whether effective internal control over financial reporting was maintained in all material respects."
+    },
+    {
+     "id": "SWKS-2026-0327",
+     "section": "Item 9A. Controls and procedures",
+     "heading": "Evaluation of Disclosure Controls and Procedures",
+     "fiscal_year": 2026,
+     "page": 76,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm#:~:text=Our%20management%2C%20with%20the%20participation%20of%20our%20chief",
+     "text": "Our management, with the participation of our chief executive officer and chief financial officer, evaluated the effectiveness of our disclosure controls and procedures as of October 2, 2026. The term “disclosure controls and procedures,” as defined in Rules 13a-15(e) and 15d-15(e) under the Exchange Act, means controls and other procedures of a company that are designed to ensure that information required to be disclosed by a company in the reports that it files or submits under the Exchange Act is recorded, processed, summarized, and reported, within the time periods specified in the SEC’s rules and forms. Disclosure controls and procedures include, without limitation, controls and procedures designed to ensure that information required to be disclosed by a company in the reports that it files or submits under the Exchange Act is accumulated and communicated to the company’s management, including its principal executive and principal financial officers, as appropriate, to allow timely decisions regarding required disclosure. Management recognizes that any controls and procedures, no matter how well-designed and operated, can provide only reasonable assurance of achieving their objectives, and management necessarily applies its judgment in evaluating the cost-benefit relationship of possible controls and procedures. Based on management’s evaluation of our disclosure controls and procedures as of October 2, 2026, our chief executive officer and chief financial officer concluded that, as of such date, our disclosure controls and procedures were effective at the reasonable assurance level."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 1.0,
+     "unit": "percent",
+     "fiscal_year": 2026
+    }
+   ],
+   "question": "How does the company address the inherent limitations of internal controls in their financial reporting?",
+   "checks": [],
+   "verdict": {
+    "label": "rejected",
+    "reason": "The passages state that management assessed internal control as effective as of October 2, 2026, and that internal control may not prevent or detect misstatements due to inherent limitations.",
+    "decided_by": "skeptic",
+    "routine": true,
+    "searches": [
+     "What is the status of internal control effectiveness for Skyworks Solutions as of October 2, 2026?",
+     "Does Skyworks Solutions have long-term contracts or settlements that mitigate control risks by October 2, 2026?"
+    ],
+    "counter_evidence": []
+   },
+   "change": null,
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "gone": [
+  {
+   "id": "SWKS-2025-related_parties-1",
+   "company": "SWKS",
+   "fiscal_year": 2025,
+   "agent": "risk",
+   "topic": "related_parties",
+   "title": "Director and officer stock sales",
+   "statement": "In fiscal 2025, directors and officers sold up to 5,000 shares, 13,507 shares, and 7,332 shares of Skyworks Solutions securities through Rule 10b5-1 trading arrangements.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2025-0325",
+     "section": "Item 9B. Other information",
+     "heading": "Director and Officer Trading Arrangements",
+     "fiscal_year": 2025,
+     "page": 74,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=The%20following%20table%20describes%20contracts%2C%20instructions%20or%20written",
+     "text": "The following table describes contracts, instructions or written plans for the sale or purchase of our securities adopted by our directors and officers during the fourth quarter of fiscal 2025 that are intended to satisfy the affirmative defense conditions of Rule 10b5-1(c) (a “Rule 10b5-1 trading arrangement”):\nName and Title | Date of Adoption | Duration of Rule 10b5-1 Trading Arrangement | Aggregate Number of Securities to Be Purchased or Sold\nRobert Terry , Senior Vice President, General Counsel | August 8, 2025 | Until May 1, 2026 , or such earlier date upon which all transactions are completed or expire without execution | Sale of up to 5,000 shares\nKarilee Durham , Senior Vice President, Human Resources | August 12, 2025 | Until May 1, 2026 , or such earlier date upon which all transactions are completed or expire without execution | Sale of up to 13,507 shares\nReza Kasnavi , Executive Vice President, Chief Operations and Technology Officer | August 12, 2025 | Until May 1, 2026 , or such earlier date upon which all transactions are completed or expire without execution | Sale of up to 7,332 shares"
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 5000.0,
+     "unit": "millions",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 13507.0,
+     "unit": "millions",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 7332.0,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "Are these sales part of a larger pattern of insider trading?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "Page 74 confirm the exact numbers and the Rule 10b5-1 trading arrangements for each director and officer in fiscal 2025.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What was the total shares sold by directors/officers via Rule 10b5-1 in 2025?",
+     "Did Skyworks have any significant settlements or contracts affecting 2025 share counts?"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2025-0326",
+      "section": "Item 9B. Other information",
+      "heading": "Director and Officer Trading Arrangements",
+      "fiscal_year": 2025,
+      "page": 74,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=None%20of%20our%20directors%20or%20officers%20terminated%20a",
+      "text": "None of our directors or officers terminated a Rule 10b5-1 trading arrangement or adopted or terminated a non-Rule 10b5-1 trading arrangement (as defined in Item 408(c) of Regulation S-K) during the fourth quarter of fiscal 2025."
+     }
+    ]
+   },
+   "change": {
+    "label": "gone",
+    "basis": "This year's report has no passage like it",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2025-strategic-1",
+   "company": "SWKS",
+   "fiscal_year": 2025,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Merger Termination Fees",
+   "statement": "Skyworks Solutions has a termination fee of $298.7 million if the merger with Qorvo is terminated due to a superior proposal or change in board recommendation, and a termination fee of $100.0 million if terminated due to regulatory approvals not being received by the Outside Date of October 27, 2027.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2025-0041",
+     "section": "Item 1A. Risk factors",
+     "heading": "Risks Associated with the Proposed Transaction with Qorvo",
+     "fiscal_year": 2025,
+     "page": 13,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=On%20October%2027%2C%202025%2C%20we%20entered%20into%20the",
+     "text": "On October 27, 2025, we entered into the Agreement and Plan of Merger (“Merger Agreement”) with Qorvo, Inc. (“Qorvo”), Comet Acquisition Corp. (“Merger Sub I”), and Comet Acquisition II, LLC (“Merger Sub II”), pursuant to which Merger Sub I will be merged with and into Qorvo (the “First Merger”), with Qorvo as the surviving entity in the First Merger (the “Surviving Corporation”) with the Surviving Corporation continuing as a wholly owned subsidiary of the Company, and immediately following the First Merger, and as the second step in a single integrated transaction with the First Merger, the Surviving Corporation will be merged with and into Merger Sub II (the “Second Merger,” and together with the First Merger, the “Mergers”), with Merger Sub II as the surviving entity in the Second Merger and a wholly owned subsidiary of the Company. Completion of the Mergers is subject to customary closing conditions, including (1) the adoption of the Merger Agreement by Qorvo’s stockholders, and the approval of the issuance of common stock as merger consideration by the Company’s stockholders as required under Nasdaq listing rules, (2) the expiration or early termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, and the approval of the Mergers under certain other antitrust and foreign investment regimes, (3) the absence of any order, injunction or law prohibiting the Mergers in such jurisdictions, (4) the effectiveness of the registration statement pursuant to which shares of the Company’s common stock to be issued in the Mergers will be registered with the SEC, (5) the accuracy of the other party’s representations and warranties, subject to certain standards set forth in the Merger Agreement, (6) compliance in all material respects by the other party with its obligations under the Merger Agreement, and (7) the absence of a continuing material adverse effect with respect to each party. Therefore, there can be no assurance that the Mergers will be completed in the expected timeframe (early in calendar year 2027), or at all."
+    },
+    {
+     "id": "SWKS-2025-0149",
+     "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+     "heading": "Pending Combination With Qorvo",
+     "fiscal_year": 2025,
+     "page": 36,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=We%20and%20Qorvo%20each%20have%20termination%20rights%20under",
+     "text": "We and Qorvo each have termination rights under the Merger Agreement. Under specified circumstances, including termination by a party to accept a superior proposal or termination by the other party upon a change in such party’s board of directors’ recommendation to its stockholders, each of Qorvo and us will be required to pay the other party a termination fee of $298.7 million, as more fully described in the Merger Agreement. Alternatively, under certain specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities, we will be required to pay Qorvo a termination fee of $100.0 million, as more fully described in the Merger Agreement."
+    },
+    {
+     "id": "SWKS-2025-0042",
+     "section": "Item 1A. Risk factors",
+     "heading": "Risks Associated with the Proposed Transaction with Qorvo",
+     "fiscal_year": 2025,
+     "page": 13,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=The%20Merger%20Agreement%20may%20be%20terminated%20under%20certain",
+     "text": "The Merger Agreement may be terminated under certain circumstances, including that either party may terminate if the Mergers are not completed by April 27, 2027, which date may be extended to July 27, 2027, and to October 27, 2027, in each case under certain circumstances as provided in the Merger Agreement (the “Outside Date”). Upon termination of the Merger Agreement, each party under specified circumstances, including termination by such party to accept a Superior Proposal (as defined in the Merger Agreement) or termination by the other party upon a change in such party’s board of directors’ recommendation to its stockholders, will be required to pay the other party a termination fee of $298.7 million. Alternatively, we, under specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities by the Outside Date, will be required to pay Qorvo a termination fee of $100.0 million.\nFailure to complete the Mergers within the expected timeframe or at all could adversely affect our business and the market price of our common stock in a number of ways, including:"
+    },
+    {
+     "id": "SWKS-2025-0318",
+     "section": "Item 8. Financial statements and supplementary data",
+     "heading": "Note 17. SUBSEQUENT EVENT",
+     "fiscal_year": 2025,
+     "page": 72,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=The%20Merger%20Agreement%20contains%20certain%20termination%20rights%20for",
+     "text": "The Merger Agreement contains certain termination rights for each of Skyworks and Qorvo. Under specified circumstances, including termination by a party to accept a superior proposal or termination by the other party upon a change in such party’s board of directors’ recommendation to its stockholders, each of Qorvo and Skyworks will be required to pay the other party a termination fee of $298.7 million, as more fully described in the Merger Agreement. Alternatively, under certain specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities, Skyworks will be required to pay Qorvo a termination fee of $100.0 million, as more fully described in the Merger Agreement."
+    }
+   ],
+   "figures": [
+    {
+     "metric": "other",
+     "value": 298.7,
+     "unit": "millions",
+     "fiscal_year": 2025
+    },
+    {
+     "metric": "other",
+     "value": 100.0,
+     "unit": "millions",
+     "fiscal_year": 2025
+    }
+   ],
+   "question": "What is the exact date of the Outside Date for the Merger Agreement termination if regulatory approvals are not received?",
+   "checks": [
+    {
+     "claim": "$298.7 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    },
+    {
+     "claim": "$100.0 million",
+     "status": "match",
+     "source": "passage",
+     "detail": "Printed in the cited passages",
+     "sec_value": null,
+     "sec_tag": null
+    }
+   ],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state the exact termination fees and conditions for both scenarios.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "What is the termination fee amount for merger termination due to superior proposal in 2025 annual report?",
+     "Does Skyworks Solutions have a long-term contract or settlement reducing merger termination risk in 2025 annual report?"
+    ],
+    "counter_evidence": []
+   },
+   "change": {
+    "label": "gone",
+    "basis": "This year's report has no passage like it",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  },
+  {
+   "id": "SWKS-2025-strategic-2",
+   "company": "SWKS",
+   "fiscal_year": 2025,
+   "agent": "risk",
+   "topic": "strategic",
+   "title": "Regulatory Approval Risk",
+   "statement": "The merger with Qorvo is subject to regulatory approvals that may not be received, may take longer than expected, or may impose conditions that cannot be met, which could delay or prevent completion of the Mergers.",
+   "severity": "high",
+   "evidence": [
+    {
+     "id": "SWKS-2025-0041",
+     "section": "Item 1A. Risk factors",
+     "heading": "Risks Associated with the Proposed Transaction with Qorvo",
+     "fiscal_year": 2025,
+     "page": 13,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=On%20October%2027%2C%202025%2C%20we%20entered%20into%20the",
+     "text": "On October 27, 2025, we entered into the Agreement and Plan of Merger (“Merger Agreement”) with Qorvo, Inc. (“Qorvo”), Comet Acquisition Corp. (“Merger Sub I”), and Comet Acquisition II, LLC (“Merger Sub II”), pursuant to which Merger Sub I will be merged with and into Qorvo (the “First Merger”), with Qorvo as the surviving entity in the First Merger (the “Surviving Corporation”) with the Surviving Corporation continuing as a wholly owned subsidiary of the Company, and immediately following the First Merger, and as the second step in a single integrated transaction with the First Merger, the Surviving Corporation will be merged with and into Merger Sub II (the “Second Merger,” and together with the First Merger, the “Mergers”), with Merger Sub II as the surviving entity in the Second Merger and a wholly owned subsidiary of the Company. Completion of the Mergers is subject to customary closing conditions, including (1) the adoption of the Merger Agreement by Qorvo’s stockholders, and the approval of the issuance of common stock as merger consideration by the Company’s stockholders as required under Nasdaq listing rules, (2) the expiration or early termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, and the approval of the Mergers under certain other antitrust and foreign investment regimes, (3) the absence of any order, injunction or law prohibiting the Mergers in such jurisdictions, (4) the effectiveness of the registration statement pursuant to which shares of the Company’s common stock to be issued in the Mergers will be registered with the SEC, (5) the accuracy of the other party’s representations and warranties, subject to certain standards set forth in the Merger Agreement, (6) compliance in all material respects by the other party with its obligations under the Merger Agreement, and (7) the absence of a continuing material adverse effect with respect to each party. Therefore, there can be no assurance that the Mergers will be completed in the expected timeframe (early in calendar year 2027), or at all."
+    },
+    {
+     "id": "SWKS-2025-0042",
+     "section": "Item 1A. Risk factors",
+     "heading": "Risks Associated with the Proposed Transaction with Qorvo",
+     "fiscal_year": 2025,
+     "page": 13,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=The%20Merger%20Agreement%20may%20be%20terminated%20under%20certain",
+     "text": "The Merger Agreement may be terminated under certain circumstances, including that either party may terminate if the Mergers are not completed by April 27, 2027, which date may be extended to July 27, 2027, and to October 27, 2027, in each case under certain circumstances as provided in the Merger Agreement (the “Outside Date”). Upon termination of the Merger Agreement, each party under specified circumstances, including termination by such party to accept a Superior Proposal (as defined in the Merger Agreement) or termination by the other party upon a change in such party’s board of directors’ recommendation to its stockholders, will be required to pay the other party a termination fee of $298.7 million. Alternatively, we, under specified circumstances, including termination following an injunction arising in connection with certain antitrust or foreign investment laws, or failure to receive certain required regulatory approvals of specified governmental authorities by the Outside Date, will be required to pay Qorvo a termination fee of $100.0 million.\nFailure to complete the Mergers within the expected timeframe or at all could adversely affect our business and the market price of our common stock in a number of ways, including:"
+    },
+    {
+     "id": "SWKS-2025-0030",
+     "section": "Item 1A. Risk factors",
+     "heading": "Risks Associated with the Proposed Transaction with Qorvo",
+     "fiscal_year": 2025,
+     "page": 12,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=%E2%80%A2Completion%20of%20the%20proposed%20Mergers%20is%20subject%20to",
+     "text": "•Completion of the proposed transaction with Qorvo may be delayed or not occur at all for a variety of reasons, including that the Merger Agreement is terminated, and the failure to complete the Mergers could adversely affect our business, results of operations, financial condition, and the market price of our common stock.\n•Completion of the proposed Mergers is subject to the satisfaction or waiver of closing conditions contained in the Merger Agreement, including certain regulatory approvals which may not be received, may take longer than expected or the receipt of which may impose conditions that are not presently anticipated or that cannot be met, and if these closing conditions are not satisfied or waived, the proposed Mergers will not be completed.\n•Failure to realize the benefits expected from the Mergers could adversely affect our business, results of operations, and financial condition.\n•Efforts to complete the Mergers could disrupt our relationships with third parties and employees, divert management’s attention, or result in negative publicity or legal proceedings, any of which could adversely impact our operating results and ongoing business.\n•The Merger Agreement contains provisions that limit our ability to pursue alternative transactions to the Mergers which could discourage a potential third party from making an alternative transaction proposal."
+    }
+   ],
+   "figures": [],
+   "question": "What specific regulatory approvals are required for the merger with Qorvo, and what is the current status of each?",
+   "checks": [],
+   "verdict": {
+    "label": "confirmed",
+    "reason": "The passages state that regulatory approvals are subject to conditions that may not be received, take longer than expected, or impose unmet conditions, which could delay or prevent completion of the Mergers.",
+    "decided_by": "skeptic",
+    "routine": false,
+    "searches": [
+     "Skyworks 2025 annual report: merger regulatory approval status",
+     "Skyworks 2025 annual report: merger completion timeline and conditions"
+    ],
+    "counter_evidence": [
+     {
+      "id": "SWKS-2025-0148",
+      "section": "Item 7. Management’s discussion and analysis of financial condition and results of operations",
+      "heading": "Pending Combination With Qorvo",
+      "fiscal_year": 2025,
+      "page": 36,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=The%20Mergers%2C%20which%20are%20anticipated%20to%20close%20early",
+      "text": "The Mergers, which are anticipated to close early in calendar year 2027, are subject to the satisfaction or waiver of customary closing conditions, including adoption of the Merger Agreement by Qorvo’s stockholders and the approval by Skyworks’ stockholders of the issuance of Skyworks common stock included in the consideration to be paid to Qorvo stockholders, the expiration or early termination of the waiting period under the Hart-Scott-Rodino Antitrust Improvement Act of 1976, as amended, and other regulatory approvals under certain antitrust and foreign investment regimes, the absence of any order, injunction or law of such jurisdictions prohibiting the Mergers, and the effectiveness of a registration statement on Form S-4 to be filed by us."
+     },
+     {
+      "id": "SWKS-2025-0212",
+      "section": "Item 8. Financial statements and supplementary data",
+      "heading": "Note 2. BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+      "fiscal_year": 2025,
+      "page": 52,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=All%20Skyworks%20subsidiaries%20are%20included%20in%20the%20Company%E2%80%99s",
+      "text": "Principles of Consolidation\nAll Skyworks subsidiaries are included in the Company’s consolidated financial statements and all intercompany balances are eliminated in consolidation.\nFiscal Year\nThe Company’s fiscal year ends on the Friday closest to September 30. The fiscal year ended on October 3, 2025 (“fiscal 2025”) consisted of 53 weeks. The fiscal year ended on September 27, 2024 (“fiscal 2024”) and the fiscal year ended on September 29, 2023 (“fiscal 2023”) each consisted of 52 weeks.\nUse of Estimates"
+     },
+     {
+      "id": "SWKS-2025-0044",
+      "section": "Item 1A. Risk factors",
+      "heading": "Risks Associated with the Proposed Transaction with Qorvo",
+      "fiscal_year": 2025,
+      "page": 14,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=Various%20consents%2C%20clearances%2C%20approvals%2C%20authorizations%20and%20declarations%20of",
+      "text": "Various consents, clearances, approvals, authorizations and declarations of non-objection, or expiration of waiting periods (or extensions thereof), from certain regulatory and governmental authorities in the United States and certain other jurisdictions are included in the Merger Agreement as conditions to completing the proposed Mergers. Regulatory and governmental entities may impose conditions on their respective approvals, in which case lengthy negotiations may ensue among such regulatory or governmental entities, the Company and Qorvo. Such conditions, any such negotiations and the process of obtaining such regulatory approvals, consents or clearances, including any potential changes to the terms of the Mergers, could have the effect of delaying or preventing consummation of the proposed Mergers."
+     },
+     {
+      "id": "SWKS-2025-0052",
+      "section": "Item 1A. Risk factors",
+      "heading": "While the Merger Agreement is in effect, we are subject to restrictions on our business activities.",
+      "fiscal_year": 2025,
+      "page": 15,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412725000085/swks-20251003.htm#:~:text=We%20also%20anticipate%20that%20the%20Mergers%20will%20result",
+      "text": "We also anticipate that the Mergers will result in increased competition. Qorvo operates in highly competitive segments and is facing increasing competition for its products and services. These competitive pressures may result in decreased sales volumes, price reductions and/or increased operating costs, and could result in lower revenues, margins and net income for the combined company. The Mergers could also result in our failure to realize expected synergies or cost savings. Our ability to manage our business and growth will require us to continue to improve our operational, financial and management controls, reporting systems and procedures. We may also encounter risks, costs and expenses associated with any undisclosed or other unanticipated liabilities and use more cash and other financial resources on integration and implementation activities than we expect. We may not be able to integrate the Qorvo business into our existing operations on our anticipated timelines or realize the full expected economic benefits of the Mergers, which may have a material adverse effect on our business, operating results and financial condition.\nIn addition, the completion of the Mergers may heighten the potential adverse effects on our business, operating results or financial condition described elsewhere in the Risk Factors in this Annual Report on Form 10-K."
+     }
+    ]
+   },
+   "change": {
+    "label": "gone",
+    "basis": "This year's report has no passage like it",
+    "previous_title": null
+   },
+   "attempt": 1,
+   "first_version": "",
+   "first_rejection": ""
+  }
+ ],
+ "key_figures": [
+  {
+   "metric": "revenue",
+   "label": "Revenue",
+   "current": 3959600000.0,
+   "previous": 4086900000.0,
+   "change_pct": -3.1
+  },
+  {
+   "metric": "gross_profit",
+   "label": "Gross profit",
+   "current": 1614900000.0,
+   "previous": 1682100000.0,
+   "change_pct": -4.0
+  },
+  {
+   "metric": "operating_income",
+   "label": "Operating income",
+   "current": 216700000.0,
+   "previous": 500000000.0,
+   "change_pct": -56.7
+  },
+  {
+   "metric": "net_income",
+   "label": "Net income",
+   "current": 172100000.0,
+   "previous": 477100000.0,
+   "change_pct": -63.9
+  },
+  {
+   "metric": "operating_cash_flow",
+   "label": "Operating cash flow",
+   "current": 549900000.0,
+   "previous": 1300800000.0,
+   "change_pct": -57.7
+  },
+  {
+   "metric": "inventory",
+   "label": "Inventory",
+   "current": 1070000000.0,
+   "previous": 754700000.0,
+   "change_pct": 41.8
+  },
+  {
+   "metric": "long_term_debt",
+   "label": "Long-term debt",
+   "current": 2472800000.0,
+   "previous": 496400000.0,
+   "change_pct": 398.1
+  },
+  {
+   "metric": "cash",
+   "label": "Cash",
+   "current": 2606100000.0,
+   "previous": 1161300000.0,
+   "change_pct": 124.4
+  }
+ ],
+ "notes": [],
+ "usage": {
+  "calls": 72,
+  "input_tokens": 129601,
+  "output_tokens": 17456,
+  "cost_usd": 0.0,
+  "tool_calls": 132,
+  "seconds": 2388.115631500026
+ }
+}
