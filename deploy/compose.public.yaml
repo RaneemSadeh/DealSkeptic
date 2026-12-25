@@ -23,7 +23,7 @@ services:
     image: caddy:2
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS}
-    ports: ["80:80", "443:443"]
+    ports: ["${BIND_ADDRESS:-0.0.0.0}:80:80", "${BIND_ADDRESS:-0.0.0.0}:443:443"]
     volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data"]
     depends_on:
       app: { condition: service_healthy }

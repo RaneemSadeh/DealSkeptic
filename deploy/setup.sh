@@ -65,7 +65,10 @@ elif [ ! -s "$SETTINGS/site" ]; then
   echo "dealskeptic-${ip//./-}.sslip.io" >"$SETTINGS/site"
 fi
 SITE_ADDRESS="$(cat "$SETTINGS/site")"
-export SITE_ADDRESS
+# Listen on every address, unless a test asks for one. Remembered for the updates.
+[ -z "${BIND_ADDRESS:-}" ] || echo "$BIND_ADDRESS" >"$SETTINGS/bind"
+BIND_ADDRESS="$(cat "$SETTINGS/bind" 2>/dev/null || echo 0.0.0.0)"
+export SITE_ADDRESS BIND_ADDRESS
 
 # The timer comes first: if the start below fails, the server tries again by itself.
 cat >/etc/systemd/system/dealskeptic-update.service <<UNIT

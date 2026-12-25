@@ -46,17 +46,16 @@ jobs:
     runs-on: ubuntu-24.04-arm
     steps:
       - uses: actions/checkout@v5
-      - name: Who uses the web ports on GitHub's machine?
-        run: |
-          held="$(sudo ss -ltnpH '( sport = :80 or sport = :443 )' | tr -s ' ' | paste -sd'|')"
-          echo "::notice title=ports before::${held:-nobody}"
       - name: Install it the way the real server does
         run: |
           sudo git config --system --add safe.directory '*'
           git clone -q --bare . /tmp/repo.git
           git -C /tmp/repo.git branch -f live HEAD
           set -o pipefail
-          sudo REPO=file:///tmp/repo.git SITE_ADDRESS=localhost bash deploy/setup.sh 2>&1 \
+          # GitHub's machine has its own network proxy on 127.0.0.2:443. Leave it alone and
+          # listen on 127.0.0.1 only. The real server listens on every address.
+          sudo REPO=file:///tmp/repo.git SITE_ADDRESS=localhost BIND_ADDRESS=127.0.0.1 \
+            bash deploy/setup.sh 2>&1 \
             | tee /tmp/setup.log
       - name: The public page works over HTTPS, and nobody can start a review
         run: |
